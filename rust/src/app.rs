@@ -1248,6 +1248,10 @@ impl TrainerApp {
         out[6] = (qty & 0xFF) as u8;
         out[7] = ((qty >> 8) & 0xFF) as u8;
         out[8] = ((qty >> 16) & 0xFF) as u8;
+        // 固定格写入数量时同步把「已发现」位置 1。
+        if qty > 0 && self.item_cats[c].kind == CatKind::Inline {
+            out[9] |= 1;
+        }
         if !m.write(base + s * data::ITEM_STRIDE, &out) {
             return false;
         }
@@ -1267,6 +1271,11 @@ impl TrainerApp {
                 return;
             }
             slot.qty = qty;
+            // 固定格一旦写入有效数量，就同时标记为已发现；
+            // 否则游戏内仍显示「?」图标。
+            if qty > 0 {
+                slot.raw[9] |= 1;
+            }
             slot.dirty = qty != slot.orig_qty;
         }
         if self.instant && !self.write_item_slot(c, s) {
@@ -2347,7 +2356,7 @@ impl TrainerApp {
                             // 只列出「持有物品」允许放入的普通道具（CT 的 247 项清单），
                             // 避免把武器/装备/材料等塞进随身格导致游戏出错。
                             let mut shown: Vec<(u32, String, bool)> = Vec::new();
-                            for def in data::ITEMS.iter() {
+                            for def in data::ITEMS.iter().filter(|d| is_carryable_item(d.id)) {
                                 let name = self.item_name(def.id);
                                 let mut disp = format!("0x{:05X}  {}", def.id, name);
                                 let used = unique
@@ -3477,7 +3486,7 @@ impl TrainerApp {
         let mut row_toggles: Vec<usize> = Vec::new();
         let mut field_toggles: Vec<(usize, bool)> = Vec::new();
         let mut qty_changes: Vec<(usize, u32)> = Vec::new();
-        let item_row_h = row_height(ui);
+        let item_row_h = tall_row_height(ui);
         egui::ScrollArea::vertical()
             .auto_shrink([false, false])
             .show_rows(ui, item_row_h, count, |ui, range| {
@@ -3490,7 +3499,15 @@ impl TrainerApp {
                     let row_enabled = loaded && (nonempty || any_lock);
                     if kind == CatKind::Inline {
                         // 固定道具格：物品不可换，数量直接在行内编辑；锁定后只读。
-                        let name = self.item_name(s.id);
+                        let mut name = self.item_name(s.id);
+                        if s.id != 0 {
+                            let mark = if item_discovered(&s.raw) {
+                                t!(self, "ui.msg.discovered")
+                            } else {
+                                t!(self, "ui.msg.undiscovered")
+                            };
+                            name = format!("{} ({})", name, mark);
+                        }
                         let id_text = format!("0x{:04X}", s.id);
                         let qty = s.qty;
                         let locked = s.lock_qty;
@@ -3757,7 +3774,7 @@ impl TrainerApp {
         let mut empty_hit = false;
         let mut row_toggles: Vec<usize> = Vec::new();
         let mut field_toggles: Vec<(usize, usize)> = Vec::new();
-        let row_h = row_height(ui) + 4.0;
+        let row_h = tall_row_height(ui) + 2.0;
         egui::ScrollArea::vertical()
             .auto_shrink([false, false])
             .show_rows(ui, row_h, data::MEMBER_COUNT, |ui, range| {
@@ -3975,7 +3992,7 @@ impl TrainerApp {
         let mut empty_hit = false;
         let mut row_toggles: Vec<usize> = Vec::new();
         let mut field_toggles: Vec<(usize, usize)> = Vec::new();
-        let row_h = row_height(ui) + 4.0;
+        let row_h = tall_row_height(ui) + 2.0;
         egui::ScrollArea::vertical()
             .auto_shrink([false, false])
             .show_rows(ui, row_h, data::WEAPON_SLOTS, |ui, range| {
@@ -4220,6 +4237,11 @@ fn row_height(ui: &Ui) -> f32 {
     ui.text_style_height(&egui::TextStyle::Body) + 8.0
 }
 
+/// 两行高度：物品/装备/队士名称可能超出单元格，允许在格内换行。
+fn tall_row_height(ui: &Ui) -> f32 {
+    ui.text_style_height(&egui::TextStyle::Body) * 2.0 + 8.0
+}
+
 /// 无填充、底部下划线的数值输入框：表示此处有数据、可点击修改。
 fn underline_drag(ui: &mut Ui, dv: egui::DragValue<'_>) -> egui::Response {
     ui.scope(|ui| {
@@ -4258,6 +4280,21 @@ fn item_kind(id16: u32) -> Option<u8> {
         .binary_search_by_key(&key, |&(k, _)| k)
         .ok()
         .map(|i| data::ITEM_KINDS[i].1)
+}
+
+/// 该 ID 是否可以放入「持有物品 / 仓库」。
+/// item.bin 的 CARRY_ITEM_COLLECTIBLE_NUM 为 0 的是堂食/商店展示等变体，
+/// 与可携带版本同名但不应出现在随身物品列表中。
+fn is_carryable_item(id: u32) -> bool {
+    u16::try_from(id)
+        .ok()
+        .map_or(false, |key| data::CARRYABLE_ITEMS.binary_search(&key).is_ok())
+}
+
+/// 固定格（农作物/鱼类/装备材料）的「已发现」标记。
+/// item.bin 的固定格记录第 10 字节最低位为 1 时，游戏内图标/名称视为已发现。
+fn item_discovered(raw: &[u8]) -> bool {
+    raw.get(9).map_or(false, |b| b & 1 != 0)
 }
 
 /// 装备页 7 个分类对应的 item.bin KIND。
@@ -4361,7 +4398,10 @@ fn cell_ui(
     } else {
         ui.visuals().text_color()
     };
-    let galley = ui.painter().layout_no_wrap(text.to_owned(), font, color);
+    // 单元格内换行，避免长物品名溢出到相邻列；高度不足时由 clip_rect 裁切。
+    let galley = ui
+        .painter()
+        .layout(text.to_owned(), font, color, (w - 10.0).max(24.0));
     let painter = ui.painter().with_clip_rect(rect);
     painter.galley(
         egui::pos2(
@@ -4664,5 +4704,36 @@ impl eframe::App for TrainerApp {
             });
             self.show_edit_dialog(ui.ctx());
         });
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn category_boundaries_are_correct() {
+        // These were the four false "category mismatch" boundaries: each
+        // category's first item used to inherit the previous category's KIND.
+        assert_eq!(item_kind(0x190), Some(5)); // imported revolver
+        assert_eq!(item_kind(0x1DA), Some(6)); // leather gauntlet
+        assert_eq!(item_kind(0x1E6), Some(7)); // leather chest guard
+        assert_eq!(item_kind(0x1F3), Some(8)); // white headband
+        assert_eq!(item_kind(0x20B), Some(9)); // flame bullet
+        assert_eq!(item_kind(0x218), Some(3)); // wooden sword
+    }
+
+    #[test]
+    fn carryable_filter_removes_dine_in_variants() {
+        assert!(is_carryable_item(0x00C9)); // takeout chicken hotpot
+        assert!(!is_carryable_item(0x00C3)); // dine-in variant
+        assert!(!is_carryable_item(0x00E1)); // alternate wine variant
+    }
+
+    #[test]
+    fn data_tables_are_sorted_for_binary_search() {
+        assert!(data::ITEM_KINDS.windows(2).all(|w| w[0].0 < w[1].0));
+        assert!(data::CARRYABLE_ITEMS.windows(2).all(|w| w[0] < w[1]));
+        assert!(data::WEAPON_SEAL_SLOTS.windows(2).all(|w| w[0].0 < w[1].0));
     }
 }

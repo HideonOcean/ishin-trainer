@@ -42,6 +42,8 @@ SEED = {
     "「{}」中检测到 {} 个分类不符的条目。": "\"{}\" contains {} entries from other categories.",
     "特殊弹：等级固定为粗钝，无印槽位，数量可为 0。": "Special ammo: level is fixed to Blunt, no seal slots, quantity may be 0.",
     "（已存在）": "(exists)",
+    "已发现": "Discovered",
+    "未发现": "Undiscovered",
     "该物品已在第 {} 格存在，不能重复添加。": "This item already exists in slot {}; duplicates are not allowed.",
 }
 LANG_META = {

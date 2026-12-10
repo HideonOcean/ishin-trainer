@@ -216,8 +216,17 @@ w("pub static ITEM_KINDS: &[(u16, u8)] = &[")
 for r in item_categories:
     w("    (%d, %d)," % (r["id"], r["kind"]))
 w("];")
+item_carry = json.load(open(
+    r"D:/Codes/ishin_trainer/research/item_carry.json", encoding="utf-8"))
+w("")
+w("/// 可放入持有物品/仓库的物品 ID（CARRY_ITEM_COLLECTIBLE_NUM > 0）。")
+w("/// 用于过滤菜单/堂食等同名但不可随身携带的变体。")
+w("pub static CARRYABLE_ITEMS: &[u16] = &[")
+for r in item_carry:
+    w("    %d," % r["id"])
+w("];")
 w("pub static WEAPON_SEAL_SLOTS: &[(u16, u8)] = &[")
-for r in weapon_slots:
+for r in sorted(weapon_slots, key=lambda e: e["id"]):
     w("    (%d, %d)," % (r["id"], r["slots"]))
 w("];")
 w("")

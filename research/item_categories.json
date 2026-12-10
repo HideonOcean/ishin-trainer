@@ -421,8 +421,8 @@
 },
 {
 "id": 84,
-"kind": 0,
-"category": "consumable"
+"kind": 1,
+"category": "crop"
 },
 {
 "id": 85,
@@ -556,8 +556,8 @@
 },
 {
 "id": 111,
-"kind": 1,
-"category": "crop"
+"kind": 2,
+"category": "fish"
 },
 {
 "id": 112,
@@ -701,8 +701,8 @@
 },
 {
 "id": 140,
-"kind": 2,
-"category": "fish"
+"kind": 0,
+"category": "consumable"
 },
 {
 "id": 141,
@@ -1641,13 +1641,13 @@
 },
 {
 "id": 328,
-"kind": 0,
-"category": "consumable"
+"kind": 3,
+"category": "katana"
 },
 {
 "id": 329,
-"kind": 3,
-"category": "katana"
+"kind": 4,
+"category": "special"
 },
 {
 "id": 330,
@@ -1681,13 +1681,13 @@
 },
 {
 "id": 336,
-"kind": 4,
-"category": "special"
+"kind": 5,
+"category": "gun"
 },
 {
 "id": 337,
-"kind": 5,
-"category": "gun"
+"kind": 3,
+"category": "katana"
 },
 {
 "id": 338,
@@ -2191,8 +2191,8 @@
 },
 {
 "id": 438,
-"kind": 5,
-"category": "gun"
+"kind": 4,
+"category": "special"
 },
 {
 "id": 439,
@@ -2371,8 +2371,8 @@
 },
 {
 "id": 474,
-"kind": 4,
-"category": "special"
+"kind": 6,
+"category": "gauntlet"
 },
 {
 "id": 475,
@@ -2431,8 +2431,8 @@
 },
 {
 "id": 486,
-"kind": 6,
-"category": "gauntlet"
+"kind": 7,
+"category": "chest"
 },
 {
 "id": 487,
@@ -2496,8 +2496,8 @@
 },
 {
 "id": 499,
-"kind": 7,
-"category": "chest"
+"kind": 8,
+"category": "head"
 },
 {
 "id": 500,
@@ -2616,8 +2616,8 @@
 },
 {
 "id": 523,
-"kind": 8,
-"category": "head"
+"kind": 9,
+"category": "ammo"
 },
 {
 "id": 524,
@@ -2681,13 +2681,13 @@
 },
 {
 "id": 536,
-"kind": 9,
-"category": "ammo"
+"kind": 3,
+"category": "katana"
 },
 {
 "id": 537,
-"kind": 3,
-"category": "katana"
+"kind": 10,
+"category": "tool"
 },
 {
 "id": 538,
@@ -2976,8 +2976,8 @@
 },
 {
 "id": 595,
-"kind": 10,
-"category": "tool"
+"kind": 11,
+"category": "order"
 },
 {
 "id": 596,
@@ -3066,8 +3066,8 @@
 },
 {
 "id": 613,
-"kind": 11,
-"category": "order"
+"kind": 12,
+"category": "material"
 },
 {
 "id": 614,
@@ -3871,13 +3871,13 @@
 },
 {
 "id": 774,
-"kind": 12,
-"category": "material"
+"kind": 0,
+"category": "consumable"
 },
 {
 "id": 775,
-"kind": 0,
-"category": "consumable"
+"kind": 3,
+"category": "katana"
 },
 {
 "id": 776,
