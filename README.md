@@ -1,6 +1,10 @@
-# 《如龙维新！极》物品修改器（Steam / Xbox）
+# 《如龙 维新！极》物品修改器（Steam / Xbox）
 
-面向《如龙维新！极》的单机离线内存修改器，定位为**物品 / 数值编辑器**：
+**简体中文** | [繁體中文](README.zh-Hant.md) | [English](README.en.md) | [日本語](README.ja.md)
+
+[下载最新版本](https://github.com/HideonOcean/ishin-trainer/releases/latest) · [源代码](https://github.com/HideonOcean/ishin-trainer)
+
+面向《如龙 维新！极》的单机离线内存修改器，定位为**物品 / 数值编辑器**：
 
 - 同一个 exe 同时支持 Steam 版 `LikeaDragonIshin-Win64-Shipping.exe` 与 Xbox / WinGDK 版 `LikeaDragonIshin-WinGDK-Shipping.exe`，附加时按进程自动识别并加载对应偏移。
 - 无需 .NET / VC++ Runtime，内嵌中文字体与管理员 manifest。
@@ -14,17 +18,37 @@
 
 ---
 
-## 交付文件
+## 下载
 
-| 文件 | 说明 |
+从 [Releases](https://github.com/HideonOcean/ishin-trainer/releases/latest) 下载 `IshinTrainer-v1.0.0-win64.zip`，解压后保持目录结构：
+
+```text
+IshinTrainer.exe
+Language/
+  UI.db
+  zh-Hans.db
+  zh-Hant.db
+  en.db
+  ja.db
+```
+
+直接双击 `IshinTrainer.exe`（需要管理员权限）。
+
+---
+
+## 仓库内容
+
+| 路径 | 说明 |
 |---|---|
-| `dist_rust/IshinTrainer.exe` | 修改器（Steam / Xbox 通用） |
+| `dist_rust/IshinTrainer.exe` | 修改器成品（Steam / Xbox 通用） |
+| `dist_rust/Language/*.db` | 英/简/繁/日四语 SQLite 文本库 + `UI.db` 文案 ID 注册表 |
 | `rust/` | Rust 源码与构建脚本 |
 | `docs/修改器功能文档.md` | 功能、数据结构、扩展点与需求单模板 |
 | `docs/设计与性能评估.md` | 架构、锁定子系统、性能估算与优化建议 |
 | `docs/数据库设计.md` | 语言槽、UI ID、物品分类表的 v2 Schema 与取舍 |
 | `docs/text/` | 官方简体/繁体明文文本、物品对照表 |
-| `dist_rust/Language/*.db` | 英/简/繁/日四语 SQLite 文本库 + `UI.db` 文案 ID 注册表 |
+| `tools/` | 数据生成脚本与 `Data.cs` 上游数据 |
+| `research/` | 偏移、物品分类、武器槽位等研究数据 |
 
 ---
 
@@ -181,4 +205,10 @@ powershell -ExecutionPolicy Bypass -File build_rust.ps1
 
 SQLite 通过 Rust 的 `rusqlite`（`bundled`）静态编译进 exe，**不需要额外安装 SQLite 或 C 工具**；只想手动查看/编辑库时可选用 DB Browser for SQLite 或 `sqlite3.exe`。
 
-项目已完成清理：旧 C# 版源码与构建产物、临时截图和构建中间目录已移除；构建所需的 `Data.cs` 移至 `tools/Data.cs`，原始 CT 与游戏数据表保存在 `research/` 下。
+---
+
+## 说明
+
+- 仅供学习与单机离线使用，请勿用于联机或商业用途。
+- 修改内存存在风险，请自行备份存档。
+- 本项目与 SEGA / RGG Studio 无关。
