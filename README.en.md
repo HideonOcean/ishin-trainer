@@ -43,7 +43,7 @@ The top bar switches language (简体 / 繁體 / English / 日本語), including
 
 - Warehouse search filters as you type and pins fuzzy matches to the top.
 - The item list is filtered by `CARRY_ITEM_COLLECTIBLE_NUM`, hiding dine-in/shop variants such as the duplicate chicken hotpot entries.
-- Crop / fish / material names show **(discovered) / (undiscovered)**; editing the quantity also marks that slot as discovered.
+- Crop / fish / material names show **(discovered) / (undiscovered)**. Undiscovered entries store only the low 16-bit index (e.g. `0x005A`); editing the quantity adds the `0x10000` base (`0x1005A`), which makes the in-game encyclopedia treat it as known.
 - The same item ID cannot occupy two warehouse or special-ammo slots; existing IDs are greyed out and marked **(already present)**.
 - Special ammo shows only quantity; level is forced to blunt on write, and a quantity of 0 keeps the ID.
 - Seal slots are detected from `slot_num` in `item_weapon_parameter.bin` (0–4); only the slots the weapon actually has are shown.
@@ -90,7 +90,7 @@ Language/
 ### Known limitations
 
 - The 24-byte item stride, u24 quantity and per-category slot counts still need validation against real saves.
-- Crops/fish/materials show (discovered) when quantity > 0; at quantity 0 the low bit of byte 10 is used, pending in-game confirmation.
+- Crop/fish/material discovery is determined by whether the item ID carries the `0x10000` base; a discovered item with quantity 0 still shows (discovered).
 - Entries missing from Simplified Chinese fall back to Japanese; a few missing in Japanese show their internal name.
 - About 40 DLC / internal items have no official name in any language.
 - Simplified crew / skill names were converted with OpenCC and may differ slightly from the official ones.

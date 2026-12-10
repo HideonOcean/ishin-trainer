@@ -1224,7 +1224,7 @@ impl TrainerApp {
     }
 
     fn write_item_slot(&mut self, c: usize, s: usize) -> bool {
-        let (base, raw, id, qty) = {
+        let (base, raw, mut id, qty) = {
             let slot = &self.item_cats[c].slots[s];
             (self.item_cats[c].base, slot.raw, slot.id, slot.qty)
         };
@@ -1244,18 +1244,19 @@ impl TrainerApp {
                 })
                 .unwrap_or(raw)
         };
+        // 固定格写入有效数量时补上 0x10000 高位，让游戏把该物品视为已知。
+        if qty > 0 && self.item_cats[c].kind == CatKind::Inline && id < data::ITEM_HIGH_BASE {
+            id |= data::ITEM_HIGH_BASE;
+        }
         out[0..4].copy_from_slice(&id.to_le_bytes());
         out[6] = (qty & 0xFF) as u8;
         out[7] = ((qty >> 8) & 0xFF) as u8;
         out[8] = ((qty >> 16) & 0xFF) as u8;
-        // 固定格写入数量时同步把「已发现」位置 1。
-        if qty > 0 && self.item_cats[c].kind == CatKind::Inline {
-            out[9] |= 1;
-        }
         if !m.write(base + s * data::ITEM_STRIDE, &out) {
             return false;
         }
         let slot = &mut self.item_cats[c].slots[s];
+        slot.id = id;
         slot.raw = out;
         slot.orig_id = id;
         slot.orig_qty = qty;
@@ -1271,12 +1272,13 @@ impl TrainerApp {
                 return;
             }
             slot.qty = qty;
-            // 固定格一旦写入有效数量，就同时标记为已发现；
-            // 否则游戏内仍显示「?」图标。
-            if qty > 0 {
-                slot.raw[9] |= 1;
+            // 有效数量会把低 16 位索引补成 0x10000 + 索引，
+            // 游戏据此把图鉴标为已知；否则仍显示「?」图标。
+            if qty > 0 && slot.id < data::ITEM_HIGH_BASE {
+                slot.id |= data::ITEM_HIGH_BASE;
+                slot.raw[0..4].copy_from_slice(&slot.id.to_le_bytes());
             }
-            slot.dirty = qty != slot.orig_qty;
+            slot.dirty = qty != slot.orig_qty || slot.id != slot.orig_id;
         }
         if self.instant && !self.write_item_slot(c, s) {
             self.set_msg(
@@ -3501,7 +3503,7 @@ impl TrainerApp {
                         // 固定道具格：物品不可换，数量直接在行内编辑；锁定后只读。
                         let mut name = self.item_name(s.id);
                         if s.id != 0 {
-                            let mark = if item_discovered(&s.raw, s.qty) {
+                            let mark = if item_discovered(s.id) {
                                 t!(self, "ui.msg.discovered")
                             } else {
                                 t!(self, "ui.msg.undiscovered")
@@ -4292,10 +4294,10 @@ fn is_carryable_item(id: u32) -> bool {
 }
 
 /// 固定格（农作物/鱼类/装备材料）的「已发现」标记。
-/// 数量 > 0 一定视为已发现；此外兼容记录第 10 字节最低位的标志位
-/// （部分存档/版本会在数量为 0 时仍保留该位）。
-fn item_discovered(raw: &[u8], qty: u32) -> bool {
-    qty > 0 || raw.get(9).map_or(false, |b| b & 1 != 0)
+/// 有效物品 ID 带 0x10000 高位；未发现/图鉴未知的格子只保存低 16 位索引，
+/// 例如四季豆 0x005A 在游戏中显示「?」，补成 0x1005A 后才是已知物品。
+fn item_discovered(id: u32) -> bool {
+    id & 0xFFFF_0000 != 0
 }
 
 /// 装备页 7 个分类对应的 item.bin KIND。
@@ -4732,13 +4734,10 @@ mod tests {
     }
 
     #[test]
-    fn quantity_implies_discovered() {
-        let raw = [0u8; data::ITEM_STRIDE];
-        assert!(!item_discovered(&raw, 0));
-        assert!(item_discovered(&raw, 1));
-        let mut flagged = [0u8; data::ITEM_STRIDE];
-        flagged[9] = 1;
-        assert!(item_discovered(&flagged, 0));
+    fn high_base_marks_discovered() {
+        assert!(!item_discovered(0x005A)); // broad bean, low-only ID
+        assert!(item_discovered(0x1005A)); // valid crop ID
+        assert!(item_discovered(0x1005B)); // onion, known even at quantity 0
     }
 
     #[test]
