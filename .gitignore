@@ -1,0 +1,7 @@
+/rust/target/
+/temp/
+__pycache__/
+*.pyc
+*.ppm
+*.log
+rust/assets/_static.ttf

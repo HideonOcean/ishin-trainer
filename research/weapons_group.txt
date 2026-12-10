@@ -1,0 +1,715 @@
+<CheatEntry>
+      <ID>222</ID>
+      <Description>"裝備"</Description>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>223</ID>
+          <Description>"刀"</Description>
+          <Options moHideChildren="1" />
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>221</ID>
+              <Description>"武器種類"</Description>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>9</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FB9E4</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>225</ID>
+              <Description>"武器等級(0~4)"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FB9ED</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>224</ID>
+              <Description>"武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)"</Description>
+              <DropDownList>01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+06:玉印:鎧貫
+07:玉印:粉碎
+08:玉印:瘋狂
+09:角印:烈火
+0A:角印:鬥魂
+0B:刀印:全力
+0C:刀印:泰然
+0D:刀印:鬼神
+0E:槍印:二連
+0F:固有印:速射
+10:固有印:閃射
+11:角印:格鬥
+12:角印:激鬥
+13:固有印:握力
+14:玉印:狂醉
+15:玉印:鬥氣
+16:玉印:背水
+17:玉印:絕技
+18:角印:狂醉
+19:角印:鬥氣
+1A:角印:背水
+1B:角印:絕技
+1C:固有印:冷靜
+1D:槍印:強彈
+1E:固有印:虎
+1F:固有印:菊
+20:固有印:氏
+21:玉印:屬性
+22:玉印:妖
+23:固有印:炎
+24:固有印:風
+25:固有印:雷
+26:固有印:光
+27:固有印:毒
+28:角印:反轉
+29:角印:曬布
+2A:角印:鐵鎖
+2B:玉印:忍耐
+2C:玉印:金剛
+2D:固有印:子彈
+2E:固有印:刀
+2F:角印:堅固
+30:角印:防火
+31:角印:抗體
+32:角印:止血
+33:角印:覺醒
+34:玉印:經驗
+35:角印:經驗
+36:玉印:物慾
+37:固有印:束縛
+38:角印:酒豪
+39:角印:信仰
+3A:角印:道德
+3B:固有印:感知
+3C:固有印:察覺
+3D:固有印:偵查
+3E:固有印:遭遇
+3F:固有印:賺錢
+40:玉印:改過
+41:角印:庇護
+42:玉印:極
+43:角印:極
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>14</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FB9EE</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>226</ID>
+          <Description>"特殊武器"</Description>
+          <Options moHideChildren="1" />
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>227</ID>
+              <Description>"武器種類"</Description>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>9</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FCCA4</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>228</ID>
+              <Description>"武器等級(0~4)"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FCCAD</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>229</ID>
+              <Description>"武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)"</Description>
+              <DropDownList>01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+06:玉印:鎧貫
+07:玉印:粉碎
+08:玉印:瘋狂
+09:角印:烈火
+0A:角印:鬥魂
+0B:刀印:全力
+0C:刀印:泰然
+0D:刀印:鬼神
+0E:槍印:二連
+0F:固有印:速射
+10:固有印:閃射
+11:角印:格鬥
+12:角印:激鬥
+13:固有印:握力
+14:玉印:狂醉
+15:玉印:鬥氣
+16:玉印:背水
+17:玉印:絕技
+18:角印:狂醉
+19:角印:鬥氣
+1A:角印:背水
+1B:角印:絕技
+1C:固有印:冷靜
+1D:槍印:強彈
+1E:固有印:虎
+1F:固有印:菊
+20:固有印:氏
+21:玉印:屬性
+22:玉印:妖
+23:固有印:炎
+24:固有印:風
+25:固有印:雷
+26:固有印:光
+27:固有印:毒
+28:角印:反轉
+29:角印:曬布
+2A:角印:鐵鎖
+2B:玉印:忍耐
+2C:玉印:金剛
+2D:固有印:子彈
+2E:固有印:刀
+2F:角印:堅固
+30:角印:防火
+31:角印:抗體
+32:角印:止血
+33:角印:覺醒
+34:玉印:經驗
+35:角印:經驗
+36:玉印:物慾
+37:固有印:束縛
+38:角印:酒豪
+39:角印:信仰
+3A:角印:道德
+3B:固有印:感知
+3C:固有印:察覺
+3D:固有印:偵查
+3E:固有印:遭遇
+3F:固有印:賺錢
+40:玉印:改過
+41:角印:庇護
+42:玉印:極
+43:角印:極
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>14</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FCCAE</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>230</ID>
+          <Description>"槍"</Description>
+          <Options moHideChildren="1" />
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>231</ID>
+              <Description>"武器種類"</Description>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>9</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FDF64</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>232</ID>
+              <Description>"武器等級(0~4)"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FDF6D</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>233</ID>
+              <Description>"武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)"</Description>
+              <DropDownList>01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+06:玉印:鎧貫
+07:玉印:粉碎
+08:玉印:瘋狂
+09:角印:烈火
+0A:角印:鬥魂
+0B:刀印:全力
+0C:刀印:泰然
+0D:刀印:鬼神
+0E:槍印:二連
+0F:固有印:速射
+10:固有印:閃射
+11:角印:格鬥
+12:角印:激鬥
+13:固有印:握力
+14:玉印:狂醉
+15:玉印:鬥氣
+16:玉印:背水
+17:玉印:絕技
+18:角印:狂醉
+19:角印:鬥氣
+1A:角印:背水
+1B:角印:絕技
+1C:固有印:冷靜
+1D:槍印:強彈
+1E:固有印:虎
+1F:固有印:菊
+20:固有印:氏
+21:玉印:屬性
+22:玉印:妖
+23:固有印:炎
+24:固有印:風
+25:固有印:雷
+26:固有印:光
+27:固有印:毒
+28:角印:反轉
+29:角印:曬布
+2A:角印:鐵鎖
+2B:玉印:忍耐
+2C:玉印:金剛
+2D:固有印:子彈
+2E:固有印:刀
+2F:角印:堅固
+30:角印:防火
+31:角印:抗體
+32:角印:止血
+33:角印:覺醒
+34:玉印:經驗
+35:角印:經驗
+36:玉印:物慾
+37:固有印:束縛
+38:角印:酒豪
+39:角印:信仰
+3A:角印:道德
+3B:固有印:感知
+3C:固有印:察覺
+3D:固有印:偵查
+3E:固有印:遭遇
+3F:固有印:賺錢
+40:玉印:改過
+41:角印:庇護
+42:玉印:極
+43:角印:極
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>14</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FDF6E</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>234</ID>
+          <Description>"特殊彈"</Description>
+          <Options moHideChildren="1" />
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>235</ID>
+              <Description>"武器種類"</Description>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>9</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FF224</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>236</ID>
+              <Description>"武器等級(0~4)"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FF22D</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>237</ID>
+              <Description>"武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)"</Description>
+              <DropDownList>01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+06:玉印:鎧貫
+07:玉印:粉碎
+08:玉印:瘋狂
+09:角印:烈火
+0A:角印:鬥魂
+0B:刀印:全力
+0C:刀印:泰然
+0D:刀印:鬼神
+0E:槍印:二連
+0F:固有印:速射
+10:固有印:閃射
+11:角印:格鬥
+12:角印:激鬥
+13:固有印:握力
+14:玉印:狂醉
+15:玉印:鬥氣
+16:玉印:背水
+17:玉印:絕技
+18:角印:狂醉
+19:角印:鬥氣
+1A:角印:背水
+1B:角印:絕技
+1C:固有印:冷靜
+1D:槍印:強彈
+1E:固有印:虎
+1F:固有印:菊
+20:固有印:氏
+21:玉印:屬性
+22:玉印:妖
+23:固有印:炎
+24:固有印:風
+25:固有印:雷
+26:固有印:光
+27:固有印:毒
+28:角印:反轉
+29:角印:曬布
+2A:角印:鐵鎖
+2B:玉印:忍耐
+2C:玉印:金剛
+2D:固有印:子彈
+2E:固有印:刀
+2F:角印:堅固
+30:角印:防火
+31:角印:抗體
+32:角印:止血
+33:角印:覺醒
+34:玉印:經驗
+35:角印:經驗
+36:玉印:物慾
+37:固有印:束縛
+38:角印:酒豪
+39:角印:信仰
+3A:角印:道德
+3B:固有印:感知
+3C:固有印:察覺
+3D:固有印:偵查
+3E:固有印:遭遇
+3F:固有印:賺錢
+40:玉印:改過
+41:角印:庇護
+42:玉印:極
+43:角印:極
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>14</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+66FF22E</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>238</ID>
+          <Description>"護額"</Description>
+          <Options moHideChildren="1" />
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>239</ID>
+              <Description>"武器種類"</Description>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>9</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+67004E4</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>240</ID>
+              <Description>"武器等級(0~4)"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+67004ED</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>241</ID>
+              <Description>"武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)"</Description>
+              <DropDownList>01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+06:玉印:鎧貫
+07:玉印:粉碎
+08:玉印:瘋狂
+09:角印:烈火
+0A:角印:鬥魂
+0B:刀印:全力
+0C:刀印:泰然
+0D:刀印:鬼神
+0E:槍印:二連
+0F:固有印:速射
+10:固有印:閃射
+11:角印:格鬥
+12:角印:激鬥
+13:固有印:握力
+14:玉印:狂醉
+15:玉印:鬥氣
+16:玉印:背水
+17:玉印:絕技
+18:角印:狂醉
+19:角印:鬥氣
+1A:角印:背水
+1B:角印:絕技
+1C:固有印:冷靜
+1D:槍印:強彈
+1E:固有印:虎
+1F:固有印:菊
+20:固有印:氏
+21:玉印:屬性
+22:玉印:妖
+23:固有印:炎
+24:固有印:風
+25:固有印:雷
+26:固有印:光
+27:固有印:毒
+28:角印:反轉
+29:角印:曬布
+2A:角印:鐵鎖
+2B:玉印:忍耐
+2C:玉印:金剛
+2D:固有印:子彈
+2E:固有印:刀
+2F:角印:堅固
+30:角印:防火
+31:角印:抗體
+32:角印:止血
+33:角印:覺醒
+34:玉印:經驗
+35:角印:經驗
+36:玉印:物慾
+37:固有印:束縛
+38:角印:酒豪
+39:角印:信仰
+3A:角印:道德
+3B:固有印:感知
+3C:固有印:察覺
+3D:固有印:偵查
+3E:固有印:遭遇
+3F:固有印:賺錢
+40:玉印:改過
+41:角印:庇護
+42:玉印:極
+43:角印:極
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>14</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+67004EE</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>242</ID>
+          <Description>"護胸"</Description>
+          <Options moHideChildren="1" />
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>243</ID>
+              <Description>"武器種類"</Description>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>9</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+67017A4</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>244</ID>
+              <Description>"武器等級(0~4)"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+67017AD</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>245</ID>
+              <Description>"武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)"</Description>
+              <DropDownList>01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+06:玉印:鎧貫
+07:玉印:粉碎
+08:玉印:瘋狂
+09:角印:烈火
+0A:角印:鬥魂
+0B:刀印:全力
+0C:刀印:泰然
+0D:刀印:鬼神
+0E:槍印:二連
+0F:固有印:速射
+10:固有印:閃射
+11:角印:格鬥
+12:角印:激鬥
+13:固有印:握力
+14:玉印:狂醉
+15:玉印:鬥氣
+16:玉印:背水
+17:玉印:絕技
+18:角印:狂醉
+19:角印:鬥氣
+1A:角印:背水
+1B:角印:絕技
+1C:固有印:冷靜
+1D:槍印:強彈
+1E:固有印:虎
+1F:固有印:菊
+20:固有印:氏
+21:玉印:屬性
+22:玉印:妖
+23:固有印:炎
+24:固有印:風
+25:固有印:雷
+26:固有印:光
+27:固有印:毒
+28:角印:反轉
+29:角印:曬布
+2A:角印:鐵鎖
+2B:玉印:忍耐
+2C:玉印:金剛
+2D:固有印:子彈
+2E:固有印:刀
+2F:角印:堅固
+30:角印:防火
+31:角印:抗體
+32:角印:止血
+33:角印:覺醒
+34:玉印:經驗
+35:角印:經驗
+36:玉印:物慾
+37:固有印:束縛
+38:角印:酒豪
+39:角印:信仰
+3A:角印:道德
+3B:固有印:感知
+3C:固有印:察覺
+3D:固有印:偵查
+3E:固有印:遭遇
+3F:固有印:賺錢
+40:玉印:改過
+41:角印:庇護
+42:玉印:極
+43:角印:極
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>14</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+67017AE</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>246</ID>
+          <Description>"護手"</Description>
+          <Options moHideChildren="1" />
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>247</ID>
+              <Description>"武器種類"</Description>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>9</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+6702A64</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>248</ID>
+              <Description>"武器等級(0~4)"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+6702A6D</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>249</ID>
+              <Description>"武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)"</Description>
+              <DropDownList>01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+06:玉印:鎧貫
+07:玉印:粉碎
+08:玉印:瘋狂
+09:角印:烈火
+0A:角印:鬥魂
+0B:刀印:全力
+0C:刀印:泰然
+0D:刀印:鬼神
+0E:槍印:二連
+0F:固有印:速射
+10:固有印:閃射
+11:角印:格鬥
+12:角印:激鬥
+13:固有印:握力
+14:玉印:狂醉
+15:玉印:鬥氣
+16:玉印:背水
+17:玉印:絕技
+18:角印:狂醉
+19:角印:鬥氣
+1A:角印:背水
+1B:角印:絕技
+1C:固有印:冷靜
+1D:槍印:強彈
+1E:固有印:虎
+1F:固有印:菊
+20:固有印:氏
+21:玉印:屬性
+22:玉印:妖
+23:固有印:炎
+24:固有印:風
+25:固有印:雷
+26:固有印:光
+27:固有印:毒
+28:角印:反轉
+29:角印:曬布
+2A:角印:鐵鎖
+2B:玉印:忍耐
+2C:玉印:金剛
+2D:固有印:子彈
+2E:固有印:刀
+2F:角印:堅固
+30:角印:防火
+31:角印:抗體
+32:角印:止血
+33:角印:覺醒
+34:玉印:經驗
+35:角印:經驗
+36:玉印:物慾
+37:固有印:束縛
+38:角印:酒豪
+39:角印:信仰
+3A:角印:道德
+3B:固有印:感知
+3C:固有印:察覺
+3D:固有印:偵查
+3E:固有印:遭遇
+3F:固有印:賺錢
+40:玉印:改過
+41:角印:庇護
+42:玉印:極
+43:角印:極
+</DropDownList>
+              <ShowAsHex>1</ShowAsHex>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Array of byte</VariableType>
+              <ByteLength>14</ByteLength>
+              <Address>"LikeaDragonIshin-WinGDK-Shipping.exe"+6702A6E</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+  

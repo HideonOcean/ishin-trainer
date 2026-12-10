@@ -1,0 +1,1731 @@
+[
+ {
+  "id": 2,
+  "internal": "drag_life_s",
+  "label": "活力丹",
+  "hant": "活力丹",
+  "hans": "活力丹"
+ },
+ {
+  "id": 3,
+  "internal": "drag_life_m",
+  "label": "活力丹高級",
+  "hant": "活力丹 高級",
+  "hans": "活力丹 高级"
+ },
+ {
+  "id": 4,
+  "internal": "drag_life_l",
+  "label": "活力丹特選",
+  "hant": "活力丹 特選",
+  "hans": "活力丹 特选"
+ },
+ {
+  "id": 5,
+  "internal": "drag_heat_s",
+  "label": "熱血丹",
+  "hant": "熱血丹",
+  "hans": "热血丹"
+ },
+ {
+  "id": 6,
+  "internal": "drag_heat_m",
+  "label": "熱血丹高級",
+  "hant": "熱血丹 高級",
+  "hans": "热血丹 高级"
+ },
+ {
+  "id": 7,
+  "internal": "drag_heat_l",
+  "label": "熱血丹特選",
+  "hant": "熱血丹 特選",
+  "hans": "热血丹 特选"
+ },
+ {
+  "id": 8,
+  "internal": "drag_both_s",
+  "label": "萬能丹",
+  "hant": "萬能丹",
+  "hans": "万能丹"
+ },
+ {
+  "id": 9,
+  "internal": "drag_both_m",
+  "label": "萬能丹高級",
+  "hant": "萬能丹 高級",
+  "hans": "万能丹 高级"
+ },
+ {
+  "id": 10,
+  "internal": "drag_both_l",
+  "label": "萬能丹特選",
+  "hant": "萬能丹 特選",
+  "hans": "万能丹 特选"
+ },
+ {
+  "id": 11,
+  "internal": "drag_max",
+  "label": "萬能丹究極",
+  "hant": "萬能丹 究極",
+  "hans": "万能丹 究极"
+ },
+ {
+  "id": 12,
+  "internal": "drag_dedrunk",
+  "label": "解酒丹",
+  "hant": "解酒丹",
+  "hans": "解酒丹"
+ },
+ {
+  "id": 13,
+  "internal": "drag_hunger",
+  "label": "空腹丹",
+  "hant": "空腹丹",
+  "hans": "空腹丹"
+ },
+ {
+  "id": 15,
+  "internal": "kizugusuri",
+  "label": "傷藥",
+  "hant": "傷藥",
+  "hans": "伤药"
+ },
+ {
+  "id": 16,
+  "internal": "mikan",
+  "label": "蜜柑",
+  "hant": "蜜柑",
+  "hans": "蜜柑"
+ },
+ {
+  "id": 17,
+  "internal": "kaki",
+  "label": "柿子",
+  "hant": "柿子",
+  "hans": "柿子"
+ },
+ {
+  "id": 18,
+  "internal": "ichijiku",
+  "label": "無花果",
+  "hant": "無花果",
+  "hans": "无花果"
+ },
+ {
+  "id": 19,
+  "internal": "yakiguri",
+  "label": "烤栗子",
+  "hant": "烤栗子",
+  "hans": "烤栗子"
+ },
+ {
+  "id": 20,
+  "internal": "item_wine",
+  "label": "紅葡萄酒",
+  "hant": "紅葡萄酒",
+  "hans": "红葡萄酒"
+ },
+ {
+  "id": 21,
+  "internal": "item_shoukoushu",
+  "label": "紹興酒",
+  "hant": "紹興酒",
+  "hans": "绍兴酒"
+ },
+ {
+  "id": 22,
+  "internal": "item_imoshouchuu",
+  "label": "芋燒酒",
+  "hant": "芋燒酒",
+  "hans": "芋烧酒"
+ },
+ {
+  "id": 23,
+  "internal": "item_nada_sake",
+  "label": "灘清酒",
+  "hant": "灘清酒",
+  "hans": "滩清酒"
+ },
+ {
+  "id": 24,
+  "internal": "item_itami_sake",
+  "label": "伊丹清酒",
+  "hant": "伊丹清酒",
+  "hans": "伊丹清酒"
+ },
+ {
+  "id": 25,
+  "internal": "item_itami_morohaku",
+  "label": "伊丹諸白",
+  "hant": "伊丹諸白",
+  "hans": "伊丹诸白"
+ },
+ {
+  "id": 26,
+  "internal": "item_fushimi_sake",
+  "label": "伏見清酒",
+  "hant": "伏見清酒",
+  "hans": "伏见清酒"
+ },
+ {
+  "id": 27,
+  "internal": "item_doburoku",
+  "label": "濁酒",
+  "hant": "濁酒",
+  "hans": "浊酒"
+ },
+ {
+  "id": 28,
+  "internal": "item_daifuku",
+  "label": "大福餅",
+  "hant": "大福餅",
+  "hans": "大福饼"
+ },
+ {
+  "id": 29,
+  "internal": "item_y_manjyu",
+  "label": "艾草饅頭",
+  "hant": "艾草饅頭",
+  "hans": "艾草馒头"
+ },
+ {
+  "id": 30,
+  "internal": "item_konpeito",
+  "label": "金平糖",
+  "hant": "金平糖",
+  "hans": "金平糖"
+ },
+ {
+  "id": 31,
+  "internal": "item_onigiri",
+  "label": "飯糰",
+  "hant": "飯糰",
+  "hans": "饭团"
+ },
+ {
+  "id": 32,
+  "internal": "item_makunouchi",
+  "label": "幕之內便當",
+  "hant": "幕之內便當",
+  "hans": "幕之内便当"
+ },
+ {
+  "id": 33,
+  "internal": "item_kosibento",
+  "label": "隨身便當",
+  "hant": "隨身便當",
+  "hans": "随身便当"
+ },
+ {
+  "id": 34,
+  "internal": "item_inari",
+  "label": "稲皮壽司",
+  "hant": "豆皮壽司",
+  "hans": "豆皮寿司"
+ },
+ {
+  "id": 35,
+  "internal": "item_hosiii",
+  "label": "乾飯",
+  "hant": "乾飯",
+  "hans": "干饭"
+ },
+ {
+  "id": 36,
+  "internal": "item_hattai",
+  "label": "麨餅",
+  "hant": "麨餅",
+  "hans": "麸饼"
+ },
+ {
+  "id": 37,
+  "internal": "item_ohagi",
+  "label": "荻餅",
+  "hant": "萩餅",
+  "hans": "萩饼"
+ },
+ {
+  "id": 38,
+  "internal": "item_rakugan",
+  "label": "落雁",
+  "hant": "落雁",
+  "hans": "落雁"
+ },
+ {
+  "id": 39,
+  "internal": "item_youkan",
+  "label": "羊羹",
+  "hant": "羊羹",
+  "hans": "羊羹"
+ },
+ {
+  "id": 40,
+  "internal": "event_omusubi",
+  "label": "朱裡的飯糰",
+  "hant": "朱里的飯糰",
+  "hans": "朱里的饭团"
+ },
+ {
+  "id": 41,
+  "internal": "event_choumeigan",
+  "label": "長命丸",
+  "hant": "長命丸",
+  "hans": "长命丸"
+ },
+ {
+  "id": 42,
+  "internal": "event_natto",
+  "label": "納豆",
+  "hant": "納豆",
+  "hans": "纳豆"
+ },
+ {
+  "id": 43,
+  "internal": "event_hone",
+  "label": "骨頭",
+  "hant": "骨頭",
+  "hans": "骨头"
+ },
+ {
+  "id": 44,
+  "internal": "event_shunga",
+  "label": "春宮畫",
+  "hant": "春宮畫",
+  "hans": "春宫画"
+ },
+ {
+  "id": 45,
+  "internal": "item_chiri",
+  "label": "草紙",
+  "hant": "草紙",
+  "hans": "草纸"
+ },
+ {
+  "id": 46,
+  "internal": "item_dangomushi",
+  "label": "鼠婦",
+  "hant": "鼠婦",
+  "hans": "西瓜虫"
+ },
+ {
+  "id": 47,
+  "internal": "item_mimizu",
+  "label": "蚯蚓",
+  "hant": "蚯蚓",
+  "hans": "蚯蚓"
+ },
+ {
+  "id": 48,
+  "internal": "item_haruka_cas",
+  "label": "遙的蜂蜜蛋糕",
+  "hant": "遙的蜂蜜蛋糕",
+  "hans": "遥的蜂蜜蛋糕"
+ },
+ {
+  "id": 49,
+  "internal": "item_haruka_oni",
+  "label": "遙的飯糰",
+  "hant": "遙的飯糰",
+  "hans": "遥的饭团"
+ },
+ {
+  "id": 50,
+  "internal": "item_water_red",
+  "label": "紅水",
+  "hant": "紅水",
+  "hans": "红水"
+ },
+ {
+  "id": 51,
+  "internal": "item_water_yellow",
+  "label": "黃水",
+  "hant": "黃水",
+  "hans": "黄水"
+ },
+ {
+  "id": 52,
+  "internal": "item_water_blue",
+  "label": "藍水",
+  "hant": "藍水",
+  "hans": "蓝水"
+ },
+ {
+  "id": 53,
+  "internal": "item_water_green",
+  "label": "綠水",
+  "hant": "綠水",
+  "hans": "绿水"
+ },
+ {
+  "id": 54,
+  "internal": "item_water_clear",
+  "label": "修練水",
+  "hant": "修練水",
+  "hans": "修练水"
+ },
+ {
+  "id": 55,
+  "internal": "item_dango_red",
+  "label": "紅糰子",
+  "hant": "紅糰子",
+  "hans": "红团子"
+ },
+ {
+  "id": 56,
+  "internal": "item_dango_yellow",
+  "label": "黃糰子",
+  "hant": "黃糰子",
+  "hans": "黄团子"
+ },
+ {
+  "id": 57,
+  "internal": "item_dango_blue",
+  "label": "藍糰子",
+  "hant": "藍糰子",
+  "hans": "蓝团子"
+ },
+ {
+  "id": 58,
+  "internal": "item_dango_green",
+  "label": "綠糰子",
+  "hant": "綠糰子",
+  "hans": "绿团子"
+ },
+ {
+  "id": 59,
+  "internal": "item_dango_clear",
+  "label": "修練糰子",
+  "hant": "修練糰子",
+  "hans": "修练团子"
+ },
+ {
+  "id": 60,
+  "internal": "item_daifuku_red",
+  "label": "紅大福",
+  "hant": "紅大福",
+  "hans": "红大福"
+ },
+ {
+  "id": 61,
+  "internal": "item_daifuku_yellow",
+  "label": "黃大福",
+  "hant": "黃大福",
+  "hans": "黄大福"
+ },
+ {
+  "id": 62,
+  "internal": "item_daifuku_blue",
+  "label": "藍大福",
+  "hant": "藍大福",
+  "hans": "蓝大福"
+ },
+ {
+  "id": 63,
+  "internal": "item_daifuku_green",
+  "label": "綠大福",
+  "hant": "綠大福",
+  "hans": "绿大福"
+ },
+ {
+  "id": 64,
+  "internal": "item_daifuku_clear",
+  "label": "修練大福",
+  "hant": "修練大福",
+  "hans": "修练大福"
+ },
+ {
+  "id": 65,
+  "internal": "item_kannushi_1",
+  "label": "神主的飯糰",
+  "hant": "神主的飯糰",
+  "hans": "神官的饭团"
+ },
+ {
+  "id": 66,
+  "internal": "item_kannushi_2",
+  "label": "神主的飯糰",
+  "hant": "神主的飯糰",
+  "hans": "神官的饭团"
+ },
+ {
+  "id": 67,
+  "internal": "item_kannushi_3",
+  "label": "神主的飯糰",
+  "hant": "神主的飯糰",
+  "hans": "神官的饭团"
+ },
+ {
+  "id": 68,
+  "internal": "item_kannushi_4",
+  "label": "神主的飯糰",
+  "hant": "神主的飯糰",
+  "hans": "神官的饭团"
+ },
+ {
+  "id": 69,
+  "internal": "item_kannushi_5",
+  "label": "神主的飯糰",
+  "hant": "神主的飯糰",
+  "hans": "神官的饭团"
+ },
+ {
+  "id": 70,
+  "internal": "item_kannushi_6",
+  "label": "神主的飯糰",
+  "hant": "神主的飯糰",
+  "hans": "神官的饭团"
+ },
+ {
+  "id": 71,
+  "internal": "ido_water",
+  "label": "井裡的清水",
+  "hant": "井裡的清水",
+  "hans": "井里的清水"
+ },
+ {
+  "id": 72,
+  "internal": "exp_water",
+  "label": "清淨的水",
+  "hant": "清淨的水",
+  "hans": "清净的水"
+ },
+ {
+  "id": 73,
+  "internal": "exp_sake",
+  "label": "御靈酒",
+  "hant": "御靈酒",
+  "hans": "御灵酒"
+ },
+ {
+  "id": 74,
+  "internal": "exp_manju",
+  "label": "頓悟饅頭",
+  "hant": "頓悟饅頭",
+  "hans": "顿悟馒头"
+ },
+ {
+  "id": 75,
+  "internal": "jyouren_ticket",
+  "label": "常客券",
+  "hant": "常客券",
+  "hans": "常客券"
+ },
+ {
+  "id": 76,
+  "internal": "migawariishi",
+  "label": "替身石",
+  "hant": "替身石",
+  "hans": "替身石"
+ },
+ {
+  "id": 77,
+  "internal": "najimi_ganyaku",
+  "label": "熟悉藥丸",
+  "hant": "熟悉藥丸",
+  "hans": "熟悉药丸"
+ },
+ {
+  "id": 78,
+  "internal": "najimi_yakutou",
+  "label": "熟悉湯藥",
+  "hant": "熟悉藥湯",
+  "hans": "熟悉药汤"
+ },
+ {
+  "id": 79,
+  "internal": "shogoin_yatsuhashi",
+  "label": "聖護院八橋 手提袋裝",
+  "hant": "聖護院八橋 手提袋裝",
+  "hans": "圣护院八桥 手提袋装"
+ },
+ {
+  "id": 80,
+  "internal": "shogoin_yatsuhashi54",
+  "label": "聖護院八橋 ４８片裝",
+  "hant": "聖護院八橋 ４８片裝",
+  "hans": "圣护院八桥 ４８片装"
+ },
+ {
+  "id": 81,
+  "internal": "shogoin_shimonohashi",
+  "label": "聖護院霜橋 手提袋裝",
+  "hant": "聖護院 霜橋 手提袋裝",
+  "hans": "圣护院霜桥 手提袋装"
+ },
+ {
+  "id": 82,
+  "internal": "shogoin_manjyu",
+  "label": "聖護院饅頭 ６個裝",
+  "hant": "聖護院饅頭 ６個裝",
+  "hans": "圣护院馒头 ６个装"
+ },
+ {
+  "id": 83,
+  "internal": "item_otoko_bento",
+  "label": "男人的愛情便當",
+  "hant": "男人的愛情便當",
+  "hans": "男人的爱情便当"
+ },
+ {
+  "id": 140,
+  "internal": "hudon_kamaage",
+  "label": "鍋燒烏龍麵",
+  "hant": "鍋燒烏龍麵",
+  "hans": "锅烧乌冬面"
+ },
+ {
+  "id": 141,
+  "internal": "hudon_bukkake",
+  "label": "蘿蔔泥清湯烏龍麵",
+  "hant": "蘿蔔泥清湯烏龍麵",
+  "hans": "萝卜泥清汤乌冬面"
+ },
+ {
+  "id": 142,
+  "internal": "hudon_ot_bukkake",
+  "label": "溫泉蛋清湯烏龍麵",
+  "hant": "溫泉蛋清湯烏龍麵",
+  "hans": "温泉蛋清汤乌冬面"
+ },
+ {
+  "id": 143,
+  "internal": "hudon_kake",
+  "label": "清湯烏龍麵",
+  "hant": "清湯烏龍麵",
+  "hans": "清汤乌冬面"
+ },
+ {
+  "id": 144,
+  "internal": "hudon_kitsune",
+  "label": "豆皮烏龍麵",
+  "hant": "豆皮烏龍麵",
+  "hans": "狐狸乌冬面"
+ },
+ {
+  "id": 145,
+  "internal": "hudon_oroshi",
+  "label": "蘿蔔泥醬油烏龍麵",
+  "hant": "蘿蔔泥醬油烏龍麵",
+  "hans": "萝卜泥酱油乌冬面"
+ },
+ {
+  "id": 146,
+  "internal": "hudon_inari",
+  "label": "芝麻豆皮壽司",
+  "hant": "芝麻豆皮壽司",
+  "hans": "芝麻豆皮寿司"
+ },
+ {
+  "id": 147,
+  "internal": "hudon_special",
+  "label": "牛肉烏龍麵",
+  "hant": "牛肉烏龍麵",
+  "hans": "牛肉乌冬面"
+ },
+ {
+  "id": 148,
+  "internal": "fsoba_kake",
+  "label": "紅富士蕎麥麵",
+  "hant": "紅富士蕎麥麵",
+  "hans": "红富士荞麦面"
+ },
+ {
+  "id": 149,
+  "internal": "fsoba_mori",
+  "label": "咖哩豬排飯",
+  "hant": "咖哩豬排飯",
+  "hans": "咖哩猪排饭"
+ },
+ {
+  "id": 150,
+  "internal": "fsoba_h_tanuki",
+  "label": "炸紅生薑蕎麥麵",
+  "hant": "炸紅生薑蕎麥麵",
+  "hans": "炸红生姜荞麦面"
+ },
+ {
+  "id": 151,
+  "internal": "fsoba_h_kitsune",
+  "label": "可樂餅蕎麥麵",
+  "hant": "可樂餅蕎麥麵",
+  "hans": "可乐饼荞麦面"
+ },
+ {
+  "id": 152,
+  "internal": "fsoba_tentama",
+  "label": "天婦羅",
+  "hant": "天婦羅",
+  "hans": "天妇罗"
+ },
+ {
+  "id": 153,
+  "internal": "fsoba_tokusei",
+  "label": "特級富士蕎麥麵",
+  "hant": "特極富士蕎麥麵",
+  "hans": "特极富士荞麦面"
+ },
+ {
+  "id": 154,
+  "internal": "fsoba_yuzutori",
+  "label": "煮干拉麵",
+  "hant": "煮干拉麵",
+  "hans": "煮干拉面"
+ },
+ {
+  "id": 155,
+  "internal": "fsoba_katsudon",
+  "label": "豬排飯",
+  "hant": "豬排飯",
+  "hans": "猪排饭"
+ },
+ {
+  "id": 156,
+  "internal": "udon_tenpura",
+  "label": "天婦羅烏龍麵",
+  "hant": "天婦羅烏龍麵",
+  "hans": "天妇罗乌冬面"
+ },
+ {
+  "id": 157,
+  "internal": "udon_tsukimi",
+  "label": "月見烏龍麵",
+  "hant": "月見烏龍麵",
+  "hans": "月见乌冬面"
+ },
+ {
+  "id": 158,
+  "internal": "udon_kitsune",
+  "label": "豆皮烏龍麵",
+  "hant": "豆皮烏龍麵",
+  "hans": "狐狸乌冬面"
+ },
+ {
+  "id": 159,
+  "internal": "udon_tanuki",
+  "label": "狸貓烏龍麵",
+  "hant": "狸貓烏龍麵",
+  "hans": "狸猫乌冬面"
+ },
+ {
+  "id": 160,
+  "internal": "sushiz_magurosankan",
+  "label": "特級鮪魚五貫握壽司",
+  "hant": "特級鮪魚五貫握壽司",
+  "hans": "顶级鲔鱼五贯握寿司"
+ },
+ {
+  "id": 161,
+  "internal": "sushiz_chirashi",
+  "label": "海鮮散壽司丼",
+  "hant": "海鮮散壽司丼",
+  "hans": "上等什锦寿司盖饭"
+ },
+ {
+  "id": 162,
+  "internal": "sushiz_magurodon",
+  "label": "特製本鮪丼",
+  "hant": "特製本鮪丼",
+  "hans": "特制本鲔盖饭"
+ },
+ {
+  "id": 163,
+  "internal": "sushiz_tokusen",
+  "label": "特選壽司三昧",
+  "hant": "特選壽司三昧",
+  "hans": "特选寿司三昧"
+ },
+ {
+  "id": 164,
+  "internal": "sushiz_magurozm",
+  "label": "鮪魚三昧",
+  "hant": "鮪魚三昧",
+  "hans": "鲔鱼三昧"
+ },
+ {
+  "id": 165,
+  "internal": "sushiz_kashimori",
+  "label": "河岸碗 一人份",
+  "hant": "河岸碗 一人份",
+  "hans": "河岸碗 一人份"
+ },
+ {
+  "id": 166,
+  "internal": "sushiz_gindara",
+  "label": "銀鱈西京燒",
+  "hant": "銀鱈西京燒",
+  "hans": "银鳕西京烧"
+ },
+ {
+  "id": 167,
+  "internal": "sushiz_chawan",
+  "label": "蒸蛋",
+  "hant": "蒸蛋",
+  "hans": "蒸蛋"
+ },
+ {
+  "id": 168,
+  "internal": "sushiz_kabuto",
+  "label": "醬煮紅金眼鯛",
+  "hant": "醬煮紅金眼鯛",
+  "hans": "酱煮红金眼鲷"
+ },
+ {
+  "id": 169,
+  "internal": "wtm_beer",
+  "label": "生麥酒",
+  "hant": "生麥酒",
+  "hans": "生麦酒"
+ },
+ {
+  "id": 170,
+  "internal": "wtm_ume",
+  "label": "梅酒",
+  "hant": "梅酒",
+  "hans": "梅酒"
+ },
+ {
+  "id": 171,
+  "internal": "wtm_sake",
+  "label": "和民 日本酒",
+  "hant": "和民 日本酒",
+  "hans": "和民 日本酒"
+ },
+ {
+  "id": 172,
+  "internal": "wtm_shochu",
+  "label": "特製燒酒 和民",
+  "hant": "特製燒酒 和民",
+  "hans": "特制烧酒 和民"
+ },
+ {
+  "id": 173,
+  "internal": "wtm_tea",
+  "label": "綠茶",
+  "hant": "綠茶",
+  "hans": "绿茶"
+ },
+ {
+  "id": 174,
+  "internal": "wtm_saba",
+  "label": "豪爽 桌上炙烤醋醃青花魚",
+  "hant": "豪爽 桌上炙烤醋醃青花魚",
+  "hans": "豪爽 桌上炙烤醋腌青花鱼"
+ },
+ {
+  "id": 175,
+  "internal": "wtm_sashimi9",
+  "label": "９道生魚片組合",
+  "hant": "９道生魚片組合",
+  "hans": "９道生鱼片组合"
+ },
+ {
+  "id": 176,
+  "internal": "wtm_ika",
+  "label": "烤魷魚",
+  "hant": "烤魷魚",
+  "hans": "烤乌贼"
+ },
+ {
+  "id": 177,
+  "internal": "wtm_kyuuri",
+  "label": "芥末章魚小黃瓜",
+  "hant": "芥末章魚小黃瓜",
+  "hans": "芥末章鱼小黄瓜"
+ },
+ {
+  "id": 178,
+  "internal": "wtm_atsuage",
+  "label": "頑固不化！炸豆腐",
+  "hant": "頑固不化！炸豆腐",
+  "hans": "顽固不化！炸豆腐"
+ },
+ {
+  "id": 179,
+  "internal": "wtm_yasai",
+  "label": "新鮮蔬菜搭配特製芥末味噌",
+  "hant": "新鮮蔬菜搭配特製芥末味噌",
+  "hans": "新鲜蔬菜搭配特制芥末味噌"
+ },
+ {
+  "id": 180,
+  "internal": "wtm_tamago",
+  "label": "高湯蛋卷",
+  "hant": "高湯蛋卷",
+  "hans": "高汤蛋卷"
+ },
+ {
+  "id": 181,
+  "internal": "wtm_kushi",
+  "label": "串烤雞肉組合",
+  "hant": "串烤雞肉組合",
+  "hans": "串烤鸡肉组合"
+ },
+ {
+  "id": 182,
+  "internal": "hnk_beer",
+  "label": "生麥酒",
+  "hant": "生麥酒",
+  "hans": "生麦酒"
+ },
+ {
+  "id": 183,
+  "internal": "hnk_sake",
+  "label": "清酒 花子無雙",
+  "hant": "清酒 花子無雙",
+  "hans": "清酒 花子无双"
+ },
+ {
+  "id": 184,
+  "internal": "hnk_wine",
+  "label": "加冰紅葡萄酒",
+  "hant": "加冰紅葡萄酒",
+  "hans": "加冰红葡萄酒"
+ },
+ {
+  "id": 185,
+  "internal": "hnk_tea",
+  "label": "綠茶",
+  "hant": "綠茶",
+  "hans": "绿茶"
+ },
+ {
+  "id": 186,
+  "internal": "hnk_hocke",
+  "label": "香烤花魚",
+  "hant": "香烤花魚",
+  "hans": "香烤花鱼"
+ },
+ {
+  "id": 187,
+  "internal": "hnk_saketoba",
+  "label": "炙燒鮭魚乾",
+  "hant": "炙燒鮭魚乾",
+  "hans": "炙烧鲑鱼干"
+ },
+ {
+  "id": 188,
+  "internal": "hnk_komai",
+  "label": "炙燒冰下魚",
+  "hant": "炙燒冰下魚",
+  "hans": "炙烧冰下鱼"
+ },
+ {
+  "id": 189,
+  "internal": "hnk_onigiri",
+  "label": "醬油柴魚烤飯糰",
+  "hant": "醬油柴魚烤飯糰",
+  "hans": "酱油柴鱼烤饭团"
+ },
+ {
+  "id": 190,
+  "internal": "hnk_tofu",
+  "label": "山葵竹籃豆腐",
+  "hant": "山葵竹籃豆腐",
+  "hans": "山葵竹篮豆腐"
+ },
+ {
+  "id": 191,
+  "internal": "hnk_asari",
+  "label": "酒蒸蛤蜊",
+  "hant": "酒蒸蛤蜊",
+  "hans": "酒蒸蛤蜊"
+ },
+ {
+  "id": 192,
+  "internal": "hnk_ikura",
+  "label": "鮭魚卵丼",
+  "hant": "鮭魚卵丼",
+  "hans": "鲑鱼卵盖饭"
+ },
+ {
+  "id": 193,
+  "internal": "hnk_tamago",
+  "label": "高湯蛋卷",
+  "hant": "高湯蛋卷",
+  "hans": "高汤蛋卷"
+ },
+ {
+  "id": 194,
+  "internal": "kama_gomoku",
+  "label": "釜寅 五目",
+  "hant": "“釜寅”五目",
+  "hans": "“釜寅”五目"
+ },
+ {
+  "id": 195,
+  "internal": "kama_tori",
+  "label": "雞肉鍋飯",
+  "hant": "雞肉鍋飯",
+  "hans": "鸡肉锅饭"
+ },
+ {
+  "id": 196,
+  "internal": "kama_kaisen",
+  "label": "特級鍋飯",
+  "hant": "特級鍋飯",
+  "hans": "顶级锅饭"
+ },
+ {
+  "id": 197,
+  "internal": "kama_unagi",
+  "label": "鰻魚飯三吃",
+  "hant": "鰻魚飯三吃",
+  "hans": "鳗鱼饭三吃"
+ },
+ {
+  "id": 198,
+  "internal": "kama_asari",
+  "label": "蛤蜊鍋飯",
+  "hant": "蛤蜊鍋飯",
+  "hans": "蛤蜊锅饭"
+ },
+ {
+  "id": 199,
+  "internal": "kama_tai",
+  "label": "鯛魚鍋飯",
+  "hant": "鯛魚鍋飯",
+  "hans": "鲷鱼锅饭"
+ },
+ {
+  "id": 200,
+  "internal": "kama_item_gomoku",
+  "label": "釜寅 五目",
+  "hant": "“釜寅”五目",
+  "hans": "“釜寅”五目"
+ },
+ {
+  "id": 201,
+  "internal": "kama_item_tori",
+  "label": "雞肉鍋飯",
+  "hant": "雞肉鍋飯",
+  "hans": "鸡肉锅饭"
+ },
+ {
+  "id": 202,
+  "internal": "kama_item_kaisen",
+  "label": "特級鍋飯",
+  "hant": "特級鍋飯",
+  "hans": "顶级锅饭"
+ },
+ {
+  "id": 203,
+  "internal": "kama_item_unagi",
+  "label": "鰻魚飯三吃",
+  "hant": "鰻魚飯三吃",
+  "hans": "鳗鱼饭三吃"
+ },
+ {
+  "id": 204,
+  "internal": "kama_item_asari",
+  "label": "蛤蜊鍋飯",
+  "hant": "蛤蜊鍋飯",
+  "hans": "蛤蜊锅饭"
+ },
+ {
+  "id": 205,
+  "internal": "kama_item_tai",
+  "label": "鯛魚鍋飯",
+  "hant": "鯛魚鍋飯",
+  "hans": "鲷鱼锅饭"
+ },
+ {
+  "id": 206,
+  "internal": "meal_amazake",
+  "label": "甘酒",
+  "hant": "甜酒",
+  "hans": "甜酒"
+ },
+ {
+  "id": 207,
+  "internal": "meal_doburoku",
+  "label": "濁酒",
+  "hant": "濁酒",
+  "hans": "浊酒"
+ },
+ {
+  "id": 208,
+  "internal": "meal_zenzai",
+  "label": "白玉紅豆湯",
+  "hant": "白玉紅豆湯",
+  "hans": "白玉红豆汤"
+ },
+ {
+  "id": 209,
+  "internal": "meal_3dango",
+  "label": "三色糰子",
+  "hant": "三色糰子",
+  "hans": "三色团子"
+ },
+ {
+  "id": 210,
+  "internal": "meal_yaki_dango",
+  "label": "烤糰子",
+  "hant": "烤糰子",
+  "hans": "烤团子"
+ },
+ {
+  "id": 211,
+  "internal": "meal_y_manjyu",
+  "label": "艾草饅頭",
+  "hant": "艾草饅頭",
+  "hans": "艾草馒头"
+ },
+ {
+  "id": 212,
+  "internal": "meal_chazuke",
+  "label": "茶泡飯",
+  "hant": "茶泡飯",
+  "hans": "茶泡饭"
+ },
+ {
+  "id": 213,
+  "internal": "meal_ohagi",
+  "label": "荻餅",
+  "hant": "萩餅",
+  "hans": "萩饼"
+ },
+ {
+  "id": 214,
+  "internal": "meal_tokoroten",
+  "label": "涼粉",
+  "hant": "涼粉",
+  "hans": "凉粉"
+ },
+ {
+  "id": 215,
+  "internal": "meal_kuzukiri",
+  "label": "葛粉條",
+  "hant": "葛粉條",
+  "hans": "葛粉条"
+ },
+ {
+  "id": 216,
+  "internal": "meal_warabi",
+  "label": "蕨餅",
+  "hant": "蕨餅",
+  "hans": "蕨饼"
+ },
+ {
+  "id": 217,
+  "internal": "shippoku_matsu",
+  "label": "桌袱 松",
+  "hant": "桌袱 松膳",
+  "hans": "桌袱 松膳"
+ },
+ {
+  "id": 218,
+  "internal": "shippoku_take",
+  "label": "桌袱 竹",
+  "hant": "桌袱 竹膳",
+  "hans": "桌袱 竹膳"
+ },
+ {
+  "id": 219,
+  "internal": "shippoku_ume",
+  "label": "桌袱 梅",
+  "hant": "桌袱 梅膳",
+  "hans": "桌袱 梅膳"
+ },
+ {
+  "id": 220,
+  "internal": "shippoku_hiru",
+  "label": "桌袱 午膳",
+  "hant": "桌袱 午膳",
+  "hans": "桌袱 午膳"
+ },
+ {
+  "id": 221,
+  "internal": "meal_fushimi_sake",
+  "label": "伏見之酒",
+  "hant": "伏見之酒",
+  "hans": "伏见酒"
+ },
+ {
+  "id": 222,
+  "internal": "meal_nada_sake",
+  "label": "灘酒",
+  "hant": "灘酒",
+  "hans": "滩酒"
+ },
+ {
+  "id": 223,
+  "internal": "meal_saijyou_sake",
+  "label": "西條酒",
+  "hant": "西條酒",
+  "hans": "西条酒"
+ },
+ {
+  "id": 224,
+  "internal": "meal_satsuma_shochu",
+  "label": "薩摩燒酒",
+  "hant": "薩摩燒酒",
+  "hans": "萨摩烧酒"
+ },
+ {
+  "id": 225,
+  "internal": "meal_redwine",
+  "label": "紅葡萄酒",
+  "hant": "紅葡萄酒",
+  "hans": "红葡萄酒"
+ },
+ {
+  "id": 226,
+  "internal": "meal_tofu_dengaku",
+  "label": "豆腐田樂",
+  "hant": "豆腐田樂",
+  "hans": "豆腐田乐"
+ },
+ {
+  "id": 227,
+  "internal": "meal_imoni",
+  "label": "芋頭鍋",
+  "hant": "芋頭鍋",
+  "hans": "芋头锅"
+ },
+ {
+  "id": 228,
+  "internal": "meal_inari",
+  "label": "豆皮壽司",
+  "hant": "豆皮壽司",
+  "hans": "豆皮寿司"
+ },
+ {
+  "id": 229,
+  "internal": "meal_yakihamo",
+  "label": "烤海鰻",
+  "hant": "烤海鰻",
+  "hans": "烤海鳗"
+ },
+ {
+  "id": 230,
+  "internal": "meal_tsukemono",
+  "label": "醬菜",
+  "hant": "醬菜",
+  "hans": "酱菜"
+ },
+ {
+  "id": 231,
+  "internal": "meal_yudofu",
+  "label": "湯豆腐",
+  "hant": "湯豆腐",
+  "hans": "汤豆腐"
+ },
+ {
+  "id": 232,
+  "internal": "meal_imozake",
+  "label": "山藥酒",
+  "hant": "山藥酒",
+  "hans": "山药酒"
+ },
+ {
+  "id": 233,
+  "internal": "meal_sobagaki",
+  "label": "蕎麥糰",
+  "hant": "蕎麥糰",
+  "hans": "荞麦团"
+ },
+ {
+  "id": 234,
+  "internal": "tosa_manjyu",
+  "label": "栗子饅頭",
+  "hant": "栗子饅頭",
+  "hans": "栗子馒头"
+ },
+ {
+  "id": 235,
+  "internal": "tosa_sabasusi",
+  "label": "鯖姿壽司",
+  "hant": "鯖姿壽司",
+  "hans": "鲭姿寿司"
+ },
+ {
+  "id": 236,
+  "internal": "tosa_sake",
+  "label": "土佐酒",
+  "hant": "土佐酒",
+  "hans": "土佐酒"
+ },
+ {
+  "id": 237,
+  "internal": "tosa_shochu",
+  "label": "栗燒酒",
+  "hant": "栗燒酒",
+  "hans": "栗烧酒"
+ },
+ {
+  "id": 238,
+  "internal": "tosa_katsuo",
+  "label": "鰹魚半敲燒",
+  "hant": "鰹魚半敲燒",
+  "hans": "鲣鱼半敲烧"
+ },
+ {
+  "id": 239,
+  "internal": "tosa_sahachi",
+  "label": "皿缽料理",
+  "hant": "皿缽料理",
+  "hans": "皿钵料理"
+ },
+ {
+  "id": 240,
+  "internal": "tosa_syutou",
+  "label": "酒盜",
+  "hant": "酒盜",
+  "hans": "酒盗"
+ },
+ {
+  "id": 241,
+  "internal": "tosa_nasu",
+  "label": "醃茄子",
+  "hant": "醃茄子",
+  "hans": "腌茄子"
+ },
+ {
+  "id": 242,
+  "internal": "yami_awasesake",
+  "label": "混酒",
+  "hant": "混酒",
+  "hans": "混酒"
+ },
+ {
+  "id": 243,
+  "internal": "yami_saruzake",
+  "label": "猿酒",
+  "hant": "猿酒",
+  "hans": "猿酒"
+ },
+ {
+  "id": 244,
+  "internal": "yami_bijin",
+  "label": "美人酒",
+  "hant": "美人酒",
+  "hans": "美人酒"
+ },
+ {
+  "id": 245,
+  "internal": "yami_nikomi",
+  "label": "某種燉物",
+  "hant": "某種燉物",
+  "hans": "某种炖物"
+ },
+ {
+  "id": 246,
+  "internal": "yami_kurodango",
+  "label": "黑糰子",
+  "hant": "黑糰子",
+  "hans": "黑团子"
+ },
+ {
+  "id": 247,
+  "internal": "yami_musiyaki",
+  "label": "烤蟲子",
+  "hant": "烤蟲子",
+  "hans": "烤虫子"
+ },
+ {
+  "id": 248,
+  "internal": "yami_hetani",
+  "label": "跪地燉物",
+  "hant": "跪地燉物",
+  "hans": "跪地炖物"
+ },
+ {
+  "id": 249,
+  "internal": "yami_yaminabe",
+  "label": "黑暗鍋",
+  "hant": "黑暗鍋",
+  "hans": "黑暗锅"
+ },
+ {
+  "id": 250,
+  "internal": "statue_gold",
+  "label": "純金像",
+  "hant": "純金像",
+  "hans": "纯金像"
+ },
+ {
+  "id": 251,
+  "internal": "dish_platinum",
+  "label": "白金盤",
+  "hant": "白金盤",
+  "hans": "白金盘"
+ },
+ {
+  "id": 252,
+  "internal": "dish_gold",
+  "label": "金盤",
+  "hant": "金盤",
+  "hans": "金盘"
+ },
+ {
+  "id": 253,
+  "internal": "dish_silver",
+  "label": "銀盤",
+  "hant": "銀盤",
+  "hans": "银盘"
+ },
+ {
+  "id": 254,
+  "internal": "dish_copper",
+  "label": "銅盤",
+  "hant": "銅盤",
+  "hans": "铜盘"
+ },
+ {
+  "id": 255,
+  "internal": "dish_iron",
+  "label": "鐵盤",
+  "hant": "鐵盤",
+  "hans": "铁盘"
+ },
+ {
+  "id": 262,
+  "internal": "cooking_tedukuri_asaduke",
+  "label": "手工淡漬",
+  "hant": "手工淡漬",
+  "hans": "手工腌菜"
+ },
+ {
+  "id": 263,
+  "internal": "cooking_tedukuri_asaduke_s",
+  "label": "手工淡漬[頂級]",
+  "hant": "手工淡漬[頂級]",
+  "hans": "手工腌菜[特上]"
+ },
+ {
+  "id": 264,
+  "internal": "cooking_kate_mesi",
+  "label": "雜糧飯",
+  "hant": "雜糧飯",
+  "hans": "杂粮饭"
+ },
+ {
+  "id": 265,
+  "internal": "cooking_kate_mesi_s",
+  "label": "雜糧飯[頂級]",
+  "hant": "雜糧飯[頂級]",
+  "hans": "杂粮饭[特上]"
+ },
+ {
+  "id": 266,
+  "internal": "cooking_hokkori_misosiru",
+  "label": "暖心味噌湯",
+  "hant": "暖心味噌湯",
+  "hans": "暖心味噌汤"
+ },
+ {
+  "id": 267,
+  "internal": "cooking_hokkori_misosiru_s",
+  "label": "暖心味噌湯[頂級]",
+  "hant": "暖心味噌湯[頂級]",
+  "hans": "暖心味噌汤[特上]"
+ },
+ {
+  "id": 268,
+  "internal": "cooking_genki_omusubi",
+  "label": "元氣飯糰",
+  "hant": "元氣飯糰",
+  "hans": "元气饭团"
+ },
+ {
+  "id": 269,
+  "internal": "cooking_genki_omusubi_s",
+  "label": "元氣飯糰[頂級]",
+  "hant": "元氣飯糰[頂級]",
+  "hans": "元气饭团[特上]"
+ },
+ {
+  "id": 270,
+  "internal": "cooking_minagiru_omisosiru",
+  "label": "活力味噌湯",
+  "hant": "活力味噌湯",
+  "hans": "活力味噌汤"
+ },
+ {
+  "id": 271,
+  "internal": "cooking_minagiru_omisosiru_s",
+  "label": "活力味噌湯[頂級]",
+  "hant": "活力味噌湯[頂級]",
+  "hans": "活力味噌汤[特上]"
+ },
+ {
+  "id": 272,
+  "internal": "cooking_chikaramochi_nikomi",
+  "label": "強力燉鍋",
+  "hant": "強力燉鍋",
+  "hans": "强力炖物"
+ },
+ {
+  "id": 273,
+  "internal": "cooking_chikaramochi_nikomi_s",
+  "label": "強力燉鍋[頂級]",
+  "hant": "強力燉鍋[頂級]",
+  "hans": "强力炖物[特上]"
+ },
+ {
+  "id": 274,
+  "internal": "cooking_gyokai_tappuri_karamisonabe",
+  "label": "辣味噌豐盛海鮮鍋",
+  "hant": "辣味噌豐盛海鮮鍋",
+  "hans": "辣味噌丰盛海鲜锅"
+ },
+ {
+  "id": 275,
+  "internal": "cooking_gyokai_tappuri_karamisonabe_s",
+  "label": "辣味噌豐盛海鮮鍋[頂級]",
+  "hant": "辣味噌豐盛海鮮鍋[頂級]",
+  "hans": "辣味噌丰盛海鲜锅[特上]"
+ },
+ {
+  "id": 276,
+  "internal": "cooking_konjyo_chirasi_zusi",
+  "label": "毅力散壽司",
+  "hant": "毅力散壽司",
+  "hans": "毅力什锦寿司"
+ },
+ {
+  "id": 277,
+  "internal": "cooking_konjyo_chirasi_zusi_s",
+  "label": "毅力散壽司[頂級]",
+  "hant": "毅力散壽司[頂級]",
+  "hans": "毅力什锦寿司[特上]"
+ },
+ {
+  "id": 278,
+  "internal": "cooking_soukai_koumi_kakiage",
+  "label": "爽快香味炸什錦",
+  "hant": "爽快香味炸什錦",
+  "hans": "爽快香味炸什锦"
+ },
+ {
+  "id": 279,
+  "internal": "cooking_soukai_koumi_kakiage_s",
+  "label": "爽快香味炸什錦[頂級]",
+  "hant": "爽快香味炸什錦[頂級]",
+  "hans": "爽快香味炸什锦[特上]"
+ },
+ {
+  "id": 280,
+  "internal": "cooking_tekka_ni",
+  "label": "紅味噌燉物",
+  "hant": "紅味噌燉物",
+  "hans": "铁火煮"
+ },
+ {
+  "id": 281,
+  "internal": "cooking_tekka_ni_s",
+  "label": "紅味噌燉物[頂級]",
+  "hant": "紅味噌燉物[頂級]",
+  "hans": "铁火煮[特上]"
+ },
+ {
+  "id": 282,
+  "internal": "cooking_sukkiri_yasai_no_aemono",
+  "label": "爽口涼拌蔬菜",
+  "hant": "爽口涼拌蔬菜",
+  "hans": "爽口凉拌蔬菜"
+ },
+ {
+  "id": 283,
+  "internal": "cooking_sukkiri_yasai_no_aemono_s",
+  "label": "爽口涼拌蔬菜[頂級]",
+  "hant": "爽口涼拌蔬菜[頂級]",
+  "hans": "爽口凉拌蔬菜[特上]"
+ },
+ {
+  "id": 284,
+  "internal": "cooking_sikkari_yakizakana",
+  "label": "炙燒烤魚",
+  "hant": "炙燒烤魚",
+  "hans": "炙烧烤鱼"
+ },
+ {
+  "id": 285,
+  "internal": "cooking_sikkari_yakizakana_s",
+  "label": "炙燒烤魚[頂級]",
+  "hant": "炙燒烤魚[頂級]",
+  "hans": "炙烧烤鱼[特上]"
+ },
+ {
+  "id": 286,
+  "internal": "cooking_ryousi_no_teppou_yaki",
+  "label": "漁夫鐵炮燒",
+  "hant": "漁夫鐵砲燒",
+  "hans": "渔夫铁炮烧"
+ },
+ {
+  "id": 287,
+  "internal": "cooking_ryousi_no_teppou_yaki_s",
+  "label": "漁夫鐵炮燒[頂級]",
+  "hant": "漁夫鐵砲燒[頂級]",
+  "hans": "渔夫铁炮烧[特上]"
+ },
+ {
+  "id": 288,
+  "internal": "cooking_tukaresirazu_no_jiyounabe",
+  "label": "消除疲勞的滋養鍋",
+  "hant": "消除疲勞的滋養鍋",
+  "hans": "消除疲劳的滋养锅"
+ },
+ {
+  "id": 289,
+  "internal": "cooking_tukaresirazu_no_jiyounabe_s",
+  "label": "消除疲勞的滋養鍋[頂級]",
+  "hant": "消除疲勞的滋養鍋[頂級]",
+  "hans": "消除疲劳的滋养锅[特上]"
+ },
+ {
+  "id": 290,
+  "internal": "cooking_siawase_udon",
+  "label": "幸福烏龍麵",
+  "hant": "幸福烏龍麵",
+  "hans": "幸福乌冬面"
+ },
+ {
+  "id": 291,
+  "internal": "cooking_siawase_udon_s",
+  "label": "幸福烏龍麵[頂級]",
+  "hant": "幸福烏龍麵[頂級]",
+  "hans": "幸福乌冬面[特上]"
+ },
+ {
+  "id": 292,
+  "internal": "cooking_chakkari_kasuteira",
+  "label": "機靈蜂蜜蛋糕",
+  "hant": "機靈蜂蜜蛋糕",
+  "hans": "机灵蜂蜜蛋糕"
+ },
+ {
+  "id": 293,
+  "internal": "cooking_chakkari_kasuteira_s",
+  "label": "機靈蜂蜜蛋糕[頂級]",
+  "hant": "機靈蜂蜜蛋糕[頂級]",
+  "hans": "机灵蜂蜜蛋糕[特上]"
+ },
+ {
+  "id": 294,
+  "internal": "cooking_hanamaru_jyuu",
+  "label": "花丸飯盒",
+  "hant": "花丸飯盒",
+  "hans": "花丸饭盒"
+ },
+ {
+  "id": 295,
+  "internal": "cooking_hanamaru_jyuu_s",
+  "label": "花丸飯盒[頂級]",
+  "hant": "花丸飯盒[頂級]",
+  "hans": "花丸饭盒[特上]"
+ },
+ {
+  "id": 296,
+  "internal": "cooking_kisin_bentou",
+  "label": "鬼神便當",
+  "hant": "鬼神便當",
+  "hans": "鬼神便当"
+ },
+ {
+  "id": 297,
+  "internal": "cooking_kisin_bentou_s",
+  "label": "鬼神便當[頂級]",
+  "hant": "鬼神便當[頂級]",
+  "hans": "鬼神便当[特上]"
+ },
+ {
+  "id": 298,
+  "internal": "cooking_sukoyaka_yakkouzen",
+  "label": "強健藥效膳",
+  "hant": "強健藥效膳",
+  "hans": "强健药效膳"
+ },
+ {
+  "id": 299,
+  "internal": "cooking_sukoyaka_yakkouzen_s",
+  "label": "強健藥效膳[頂級]",
+  "hant": "強健藥效膳[頂級]",
+  "hans": "强健药效膳[特上]"
+ },
+ {
+  "id": 300,
+  "internal": "cooking_chougekikara_chankonabe",
+  "label": "超辣相撲鍋",
+  "hant": "超辣相撲鍋",
+  "hans": "超辣相扑锅"
+ },
+ {
+  "id": 301,
+  "internal": "cooking_chougekikara_chankonabe_s",
+  "label": "超辣相撲鍋[頂級]",
+  "hant": "超辣相撲鍋[頂級]",
+  "hans": "超辣相扑锅[特上]"
+ },
+ {
+  "id": 302,
+  "internal": "cooking_croquette",
+  "label": "革命炸薯塊",
+  "hant": "革命炸薯塊",
+  "hans": "革命炸薯块"
+ },
+ {
+  "id": 303,
+  "internal": "cooking_croquette_s",
+  "label": "革命炸薯塊[頂級]",
+  "hant": "革命炸薯塊[頂級]",
+  "hans": "革命炸薯块[特上]"
+ },
+ {
+  "id": 304,
+  "internal": "umeboshi",
+  "label": "酸梅",
+  "hant": "酸梅",
+  "hans": "梅干"
+ },
+ {
+  "id": 306,
+  "internal": "makie",
+  "label": "撒餌",
+  "hant": "撒餌",
+  "hans": "撒饵"
+ },
+ {
+  "id": 307,
+  "internal": "makie_m",
+  "label": "高級撒餌",
+  "hant": "高級撒餌",
+  "hans": "高级撒饵"
+ },
+ {
+  "id": 308,
+  "internal": "makie_l",
+  "label": "特選撒餌",
+  "hant": "特選撒餌",
+  "hans": "特选撒饵"
+ },
+ {
+  "id": 309,
+  "internal": "makie_ll",
+  "label": "究極撒餌",
+  "hant": "究極撒餌",
+  "hans": "究极撒饵"
+ },
+ {
+  "id": 310,
+  "internal": "fertilizer",
+  "label": "肥料",
+  "hant": "肥料",
+  "hans": "肥料"
+ },
+ {
+  "id": 311,
+  "internal": "kakasi_no_netuke",
+  "label": "稻草人吊飾",
+  "hant": "稻草人吊飾",
+  "hans": "稻草人吊饰"
+ },
+ {
+  "id": 774,
+  "internal": "tensei_hogyoku",
+  "label": "轉生龍玉",
+  "hant": "轉生龍玉",
+  "hans": "转生龙玉"
+ }
+]

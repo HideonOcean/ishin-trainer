@@ -1,0 +1,873 @@
+index	internal	hant	hans
+0	none	none	none
+1	empty	empty	empty
+2	drag_life_s	活力丹	活力丹
+3	drag_life_m	活力丹 高級	活力丹 高级
+4	drag_life_l	活力丹 特選	活力丹 特选
+5	drag_heat_s	熱血丹	热血丹
+6	drag_heat_m	熱血丹 高級	热血丹 高级
+7	drag_heat_l	熱血丹 特選	热血丹 特选
+8	drag_both_s	萬能丹	万能丹
+9	drag_both_m	萬能丹 高級	万能丹 高级
+10	drag_both_l	萬能丹 特選	万能丹 特选
+11	drag_max	萬能丹 究極	万能丹 究极
+12	drag_dedrunk	解酒丹	解酒丹
+13	drag_hunger	drag_hunger	drag_hunger
+14	staminan_a	活力飲料Ｘ（暫）	活力饮料Ｘ（暂）
+15	kizugusuri	傷藥	伤药
+16	mikan	mikan	mikan
+17	kaki	柿子	柿子
+18	ichijiku	無花果	无花果
+19	yakiguri	烤栗子	烤栗子
+20	item_wine	紅葡萄酒	红葡萄酒
+21	item_shoukoushu	紹興酒	绍兴酒
+22	item_imoshouchuu	芋燒酒	芋烧酒
+23	item_nada_sake	灘清酒	滩清酒
+24	item_itami_sake	伊丹清酒	伊丹清酒
+25	item_itami_morohaku	伊丹諸白	伊丹诸白
+26	item_fushimi_sake	伏見清酒	伏见清酒
+27	item_doburoku	濁酒	浊酒
+28	item_daifuku	大福餅	大福饼
+29	item_y_manjyu	艾草饅頭	艾草馒头
+30	item_konpeito	item_konpeito	item_konpeito
+31	item_onigiri	飯糰	饭团
+32	item_makunouchi	幕之內便當	幕之内便当
+33	item_kosibento	隨身便當	随身便当
+34	item_inari	豆皮壽司	豆皮寿司
+35	item_hosiii	乾飯	干饭
+36	item_hattai	麨餅	麸饼
+37	item_ohagi	萩餅	萩饼
+38	item_rakugan	item_rakugan	item_rakugan
+39	item_youkan	羊羹	羊羹
+40	event_omusubi	朱里的飯糰	朱里的饭团
+41	event_choumeigan	長命丸	长命丸
+42	event_natto	納豆	纳豆
+43	event_hone	骨頭	骨头
+44	event_shunga	春宮畫	春宫画
+45	item_chiri	草紙	草纸
+46	item_dangomushi	鼠婦	西瓜虫
+47	item_mimizu	蚯蚓	蚯蚓
+48	item_haruka_cas	遙的蜂蜜蛋糕	遥的蜂蜜蛋糕
+49	item_haruka_oni	遙的飯糰	遥的饭团
+50	item_water_red	紅水	红水
+51	item_water_yellow	黃水	黄水
+52	item_water_blue	藍水	蓝水
+53	item_water_green	綠水	绿水
+54	item_water_clear	修練水	修练水
+55	item_dango_red	紅糰子	红团子
+56	item_dango_yellow	黃糰子	黄团子
+57	item_dango_blue	藍糰子	蓝团子
+58	item_dango_green	綠糰子	绿团子
+59	item_dango_clear	修練糰子	修练团子
+60	item_daifuku_red	紅大福	红大福
+61	item_daifuku_yellow	黃大福	黄大福
+62	item_daifuku_blue	藍大福	蓝大福
+63	item_daifuku_green	綠大福	绿大福
+64	item_daifuku_clear	修練大福	修练大福
+65	item_kannushi_1	神主的飯糰	神官的饭团
+66	item_kannushi_2	神主的飯糰	神官的饭团
+67	item_kannushi_3	神主的飯糰	神官的饭团
+68	item_kannushi_4	神主的飯糰	神官的饭团
+69	item_kannushi_5	神主的飯糰	神官的饭团
+70	item_kannushi_6	神主的飯糰	神官的饭团
+71	ido_water	井裡的清水	井里的清水
+72	exp_water	清淨的水	清净的水
+73	exp_sake	御靈酒	御灵酒
+74	exp_manju	頓悟饅頭	顿悟馒头
+75	jyouren_ticket	常客券	常客券
+76	migawariishi	替身石	替身石
+77	najimi_ganyaku	熟悉藥丸	熟悉药丸
+78	najimi_yakutou	熟悉藥湯	熟悉药汤
+79	shogoin_yatsuhashi	聖護院八橋 手提袋裝	圣护院八桥 手提袋装
+80	shogoin_yatsuhashi54	聖護院八橋 ４８片裝	圣护院八桥 ４８片装
+81	shogoin_shimonohashi	聖護院 霜橋 手提袋裝	圣护院霜桥 手提袋装
+82	shogoin_manjyu	聖護院饅頭 ６個裝	圣护院馒头 ６个装
+83	item_otoko_bento	男人的愛情便當	男人的爱情便当
+84	farm_kyuuri	小黃瓜	小黄瓜
+85	farm_potato	馬鈴薯	马铃薯
+86	farm_daikon	白蘿蔔	白萝卜
+87	farm_ninjin	紅蘿蔔	胡萝卜
+88	farm_hourensou	菠菜	菠菜
+89	farm_satsuma	地瓜	地瓜
+90	farm_soramame	蠶豆	蚕豆
+91	farm_onion	洋蔥	洋葱
+92	farm_nasu	茄子	茄子
+93	farm_negi	蔥	葱
+94	farm_kabu	蕪菁	芜菁
+95	farm_kabocha	南瓜	南瓜
+96	farm_gobou	牛蒡	牛蒡
+97	farm_ginger	生薑	生姜
+98	farm_garlic	大蒜	大蒜
+99	farm_hakusai	farm_hakusai	farm_hakusai
+100	farm_togarashi	辣椒	辣椒
+101	farm_ichigo	草莓	草莓
+102	farm_kyabetsu	高麗菜	卷心菜
+103	farm_satoimo	芋頭	芋头
+104	farm_tomato	番茄	西红柿
+105	farm_tyousenninjin	人蔘	高丽参
+106	egg	雞蛋	鸡蛋
+107	flour	麵粉	面粉
+108	honey	蜂蜜	蜂蜜
+109	ginnan	銀杏	银杏
+110	aoume	酸澀青梅	酸涩青梅
+111	fish_zarigani	螯蝦	小龙虾
+112	fish_shirasu	吻仔魚	吻仔鱼
+113	fish_haze	蝦虎魚	虾虎鱼
+114	fish_abasah	刺魨	刺鲀
+115	fish_funa	鯽魚	鲫鱼
+116	fish_ayu	香魚	香鱼
+117	fish_ika	烏賊	乌贼
+118	fish_unagi	鰻魚	鳗鱼
+119	fish_namazu	電鯰	电鲶
+120	fish_kawahagi	剝皮魚	剥皮鱼
+121	fish_kurumaebi	日本對蝦	日本对虾
+122	fish_koi	鯉魚	鲤鱼
+123	fish_octopus	章魚	章鱼
+124	fish_anago	星鰻	星鳗
+125	fish_kasago	鬼石狗公	红鲉
+126	fish_karei	鰈魚	鲽鱼
+127	fish_suppon	鱉	甲鱼
+128	fish_club	巨螯蟹	甘氏巨螯蟹
+129	fish_nishiki	錦鯉	锦鲤
+130	fish_masu	虹鱒	虹鳟
+131	fish_sake	鮭魚	鲑鱼
+132	fish_torafugu	虎河豚	红鳍东方鲀
+133	fish_shark	大白鯊	大白鲨
+134	fish_madai	真鯛	真鲷
+135	fish_itou	伊富魚	远东哲罗鱼
+136	fish_kajiki	旗魚	旗鱼
+137	fish_jinmen	人面魚	人面鱼
+138	fish_maguro	鮪魚	鲔鱼
+139	fish_ryugu	皇帶魚	龙宫使者
+140	hudon_kamaage	鍋燒烏龍麵	锅烧乌冬面
+141	hudon_bukkake	蘿蔔泥清湯烏龍麵	萝卜泥清汤乌冬面
+142	hudon_ot_bukkake	溫泉蛋清湯烏龍麵	温泉蛋清汤乌冬面
+143	hudon_kake	清湯烏龍麵	清汤乌冬面
+144	hudon_kitsune	豆皮烏龍麵	狐狸乌冬面
+145	hudon_oroshi	蘿蔔泥醬油烏龍麵	萝卜泥酱油乌冬面
+146	hudon_inari	芝麻豆皮壽司	芝麻豆皮寿司
+147	hudon_special	牛肉烏龍麵	牛肉乌冬面
+148	fsoba_kake	紅富士蕎麥麵	红富士荞麦面
+149	fsoba_mori	咖哩豬排飯	咖哩猪排饭
+150	fsoba_h_tanuki	炸紅生薑蕎麥麵	炸红生姜荞麦面
+151	fsoba_h_kitsune	可樂餅蕎麥麵	可乐饼荞麦面
+152	fsoba_tentama	天婦羅	天妇罗
+153	fsoba_tokusei	特極富士蕎麥麵	特极富士荞麦面
+154	fsoba_yuzutori	煮干拉麵	煮干拉面
+155	fsoba_katsudon	豬排飯	猪排饭
+156	udon_tenpura	天婦羅烏龍麵	天妇罗乌冬面
+157	udon_tsukimi	月見烏龍麵	月见乌冬面
+158	udon_kitsune	豆皮烏龍麵	狐狸乌冬面
+159	udon_tanuki	狸貓烏龍麵	狸猫乌冬面
+160	sushiz_magurosankan	特級鮪魚五貫握壽司	顶级鲔鱼五贯握寿司
+161	sushiz_chirashi	海鮮散壽司丼	上等什锦寿司盖饭
+162	sushiz_magurodon	特製本鮪丼	特制本鲔盖饭
+163	sushiz_tokusen	特選壽司三昧	特选寿司三昧
+164	sushiz_magurozm	鮪魚三昧	鲔鱼三昧
+165	sushiz_kashimori	河岸碗 一人份	河岸碗 一人份
+166	sushiz_gindara	銀鱈西京燒	银鳕西京烧
+167	sushiz_chawan	蒸蛋	蒸蛋
+168	sushiz_kabuto	醬煮紅金眼鯛	酱煮红金眼鲷
+169	wtm_beer	生麥酒	生麦酒
+170	wtm_ume	wtm_ume	wtm_ume
+171	wtm_sake	和民 日本酒	和民 日本酒
+172	wtm_shochu	特製燒酒 和民	特制烧酒 和民
+173	wtm_tea	綠茶	绿茶
+174	wtm_saba	豪爽 桌上炙烤醋醃青花魚	豪爽 桌上炙烤醋腌青花鱼
+175	wtm_sashimi9	９道生魚片組合	９道生鱼片组合
+176	wtm_ika	烤魷魚	烤乌贼
+177	wtm_kyuuri	芥末章魚小黃瓜	芥末章鱼小黄瓜
+178	wtm_atsuage	頑固不化！炸豆腐	顽固不化！炸豆腐
+179	wtm_yasai	新鮮蔬菜搭配特製芥末味噌	新鲜蔬菜搭配特制芥末味噌
+180	wtm_tamago	高湯蛋卷	高汤蛋卷
+181	wtm_kushi	串烤雞肉組合	串烤鸡肉组合
+182	hnk_beer	生麥酒	生麦酒
+183	hnk_sake	清酒 花子無雙	清酒 花子无双
+184	hnk_wine	加冰紅葡萄酒	加冰红葡萄酒
+185	hnk_tea	綠茶	绿茶
+186	hnk_hocke	香烤花魚	香烤花鱼
+187	hnk_saketoba	炙燒鮭魚乾	炙烧鲑鱼干
+188	hnk_komai	炙燒冰下魚	炙烧冰下鱼
+189	hnk_onigiri	醬油柴魚烤飯糰	酱油柴鱼烤饭团
+190	hnk_tofu	山葵竹籃豆腐	山葵竹篮豆腐
+191	hnk_asari	酒蒸蛤蜊	酒蒸蛤蜊
+192	hnk_ikura	鮭魚卵丼	鲑鱼卵盖饭
+193	hnk_tamago	高湯蛋卷	高汤蛋卷
+194	kama_gomoku	“釜寅”五目	“釜寅”五目
+195	kama_tori	雞肉鍋飯	鸡肉锅饭
+196	kama_kaisen	特級鍋飯	顶级锅饭
+197	kama_unagi	鰻魚飯三吃	鳗鱼饭三吃
+198	kama_asari	蛤蜊鍋飯	蛤蜊锅饭
+199	kama_tai	鯛魚鍋飯	鲷鱼锅饭
+200	kama_item_gomoku	“釜寅”五目	“釜寅”五目
+201	kama_item_tori	雞肉鍋飯	鸡肉锅饭
+202	kama_item_kaisen	特級鍋飯	顶级锅饭
+203	kama_item_unagi	鰻魚飯三吃	鳗鱼饭三吃
+204	kama_item_asari	蛤蜊鍋飯	蛤蜊锅饭
+205	kama_item_tai	鯛魚鍋飯	鲷鱼锅饭
+206	meal_amazake	甜酒	甜酒
+207	meal_doburoku	濁酒	浊酒
+208	meal_zenzai	白玉紅豆湯	白玉红豆汤
+209	meal_3dango	三色糰子	三色团子
+210	meal_yaki_dango	烤糰子	烤团子
+211	meal_y_manjyu	艾草饅頭	艾草馒头
+212	meal_chazuke	茶泡飯	茶泡饭
+213	meal_ohagi	萩餅	萩饼
+214	meal_tokoroten	涼粉	凉粉
+215	meal_kuzukiri	葛粉條	葛粉条
+216	meal_warabi	蕨餅	蕨饼
+217	shippoku_matsu	桌袱 松膳	桌袱 松膳
+218	shippoku_take	桌袱 竹膳	桌袱 竹膳
+219	shippoku_ume	桌袱 梅膳	桌袱 梅膳
+220	shippoku_hiru	桌袱 午膳	桌袱 午膳
+221	meal_fushimi_sake	伏見之酒	伏见酒
+222	meal_nada_sake	灘酒	滩酒
+223	meal_saijyou_sake	西條酒	西条酒
+224	meal_satsuma_shochu	薩摩燒酒	萨摩烧酒
+225	meal_redwine	紅葡萄酒	红葡萄酒
+226	meal_tofu_dengaku	豆腐田樂	豆腐田乐
+227	meal_imoni	芋頭鍋	芋头锅
+228	meal_inari	豆皮壽司	豆皮寿司
+229	meal_yakihamo	烤海鰻	烤海鳗
+230	meal_tsukemono	醬菜	酱菜
+231	meal_yudofu	湯豆腐	汤豆腐
+232	meal_imozake	山藥酒	山药酒
+233	meal_sobagaki	蕎麥糰	荞麦团
+234	tosa_manjyu	栗子饅頭	栗子馒头
+235	tosa_sabasusi	鯖姿壽司	鲭姿寿司
+236	tosa_sake	tosa_sake	tosa_sake
+237	tosa_shochu	栗燒酒	栗烧酒
+238	tosa_katsuo	鰹魚半敲燒	鲣鱼半敲烧
+239	tosa_sahachi	皿缽料理	皿钵料理
+240	tosa_syutou	酒盜	酒盗
+241	tosa_nasu	醃茄子	腌茄子
+242	yami_awasesake	混酒	混酒
+243	yami_saruzake	yami_saruzake	yami_saruzake
+244	yami_bijin	yami_bijin	yami_bijin
+245	yami_nikomi	某種燉物	某种炖物
+246	yami_kurodango	黑糰子	黑团子
+247	yami_musiyaki	烤蟲子	烤虫子
+248	yami_hetani	跪地燉物	跪地炖物
+249	yami_yaminabe	黑暗鍋	黑暗锅
+250	statue_gold	純金像	纯金像
+251	dish_platinum	白金盤	白金盘
+252	dish_gold	金盤	金盘
+253	dish_silver	銀盤	银盘
+254	dish_copper	銅盤	铜盘
+255	dish_iron	鐵盤	铁盘
+256	1000pts	現金１０００文	现金１０００文
+257	10000pts	現金１兩	现金１两
+258	1000mon	下注點數１０點	下注点数１０点
+259	10000mon	下注點數１００點	下注点数１００点
+260	tenbou1000	換取１千點	换取１千点
+261	tenbou10000	換取１萬點	换取１万点
+262	cooking_tedukuri_asaduke	手工淡漬	手工腌菜
+263	cooking_tedukuri_asaduke_s	手工淡漬[頂級]	手工腌菜[特上]
+264	cooking_kate_mesi	雜糧飯	杂粮饭
+265	cooking_kate_mesi_s	雜糧飯[頂級]	杂粮饭[特上]
+266	cooking_hokkori_misosiru	暖心味噌湯	暖心味噌汤
+267	cooking_hokkori_misosiru_s	暖心味噌湯[頂級]	暖心味噌汤[特上]
+268	cooking_genki_omusubi	元氣飯糰	元气饭团
+269	cooking_genki_omusubi_s	元氣飯糰[頂級]	元气饭团[特上]
+270	cooking_minagiru_omisosiru	活力味噌湯	活力味噌汤
+271	cooking_minagiru_omisosiru_s	活力味噌湯[頂級]	活力味噌汤[特上]
+272	cooking_chikaramochi_nikomi	強力燉鍋	强力炖物
+273	cooking_chikaramochi_nikomi_s	強力燉鍋[頂級]	强力炖物[特上]
+274	cooking_gyokai_tappuri_karamisonabe	辣味噌豐盛海鮮鍋	辣味噌丰盛海鲜锅
+275	cooking_gyokai_tappuri_karamisonabe_s	辣味噌豐盛海鮮鍋[頂級]	辣味噌丰盛海鲜锅[特上]
+276	cooking_konjyo_chirasi_zusi	毅力散壽司	毅力什锦寿司
+277	cooking_konjyo_chirasi_zusi_s	毅力散壽司[頂級]	毅力什锦寿司[特上]
+278	cooking_soukai_koumi_kakiage	爽快香味炸什錦	爽快香味炸什锦
+279	cooking_soukai_koumi_kakiage_s	爽快香味炸什錦[頂級]	爽快香味炸什锦[特上]
+280	cooking_tekka_ni	紅味噌燉物	铁火煮
+281	cooking_tekka_ni_s	紅味噌燉物[頂級]	铁火煮[特上]
+282	cooking_sukkiri_yasai_no_aemono	爽口涼拌蔬菜	爽口凉拌蔬菜
+283	cooking_sukkiri_yasai_no_aemono_s	爽口涼拌蔬菜[頂級]	爽口凉拌蔬菜[特上]
+284	cooking_sikkari_yakizakana	炙燒烤魚	炙烧烤鱼
+285	cooking_sikkari_yakizakana_s	炙燒烤魚[頂級]	炙烧烤鱼[特上]
+286	cooking_ryousi_no_teppou_yaki	漁夫鐵砲燒	渔夫铁炮烧
+287	cooking_ryousi_no_teppou_yaki_s	漁夫鐵砲燒[頂級]	渔夫铁炮烧[特上]
+288	cooking_tukaresirazu_no_jiyounabe	消除疲勞的滋養鍋	消除疲劳的滋养锅
+289	cooking_tukaresirazu_no_jiyounabe_s	消除疲勞的滋養鍋[頂級]	消除疲劳的滋养锅[特上]
+290	cooking_siawase_udon	幸福烏龍麵	幸福乌冬面
+291	cooking_siawase_udon_s	幸福烏龍麵[頂級]	幸福乌冬面[特上]
+292	cooking_chakkari_kasuteira	機靈蜂蜜蛋糕	机灵蜂蜜蛋糕
+293	cooking_chakkari_kasuteira_s	機靈蜂蜜蛋糕[頂級]	机灵蜂蜜蛋糕[特上]
+294	cooking_hanamaru_jyuu	花丸飯盒	花丸饭盒
+295	cooking_hanamaru_jyuu_s	花丸飯盒[頂級]	花丸饭盒[特上]
+296	cooking_kisin_bentou	鬼神便當	鬼神便当
+297	cooking_kisin_bentou_s	鬼神便當[頂級]	鬼神便当[特上]
+298	cooking_sukoyaka_yakkouzen	強健藥效膳	强健药效膳
+299	cooking_sukoyaka_yakkouzen_s	強健藥效膳[頂級]	强健药效膳[特上]
+300	cooking_chougekikara_chankonabe	超辣相撲鍋	超辣相扑锅
+301	cooking_chougekikara_chankonabe_s	超辣相撲鍋[頂級]	超辣相扑锅[特上]
+302	cooking_croquette	革命炸薯塊	革命炸薯块
+303	cooking_croquette_s	革命炸薯塊[頂級]	革命炸薯块[特上]
+304	umeboshi	酸梅	梅干
+305	powder_soba	powder_soba	powder_soba
+306	makie	撒餌	撒饵
+307	makie_m	高級撒餌	高级撒饵
+308	makie_l	特選撒餌	特选撒饵
+309	makie_ll	究極撒餌	究极撒饵
+310	fertilizer	肥料	肥料
+311	kakasi_no_netuke	稻草人吊飾	稻草人吊饰
+312	extra_itempack01	新選組．享受生活組	新选组·享受生活组合
+313	extra_itempack02	龍馬．成長支援套組	龙马·成长支援套装
+314	extra_itempack03	刀強化．材料套組	刀强化·材料套装
+315	extra_itempack04	火槍強化．材料套組	火枪强化·材料套装
+316	extra_itempack05	第三隊．擴張軍備套組	第三队·扩张军备套装
+317	extra_itempack06	<數位豪華版限定>龍馬外觀「堂島之龍」	<数字豪华版限定>龙马外观“堂岛之龙”
+318	extra_itempack07	日本刀＆大砲組合	日本刀＆大炮组合
+319	extra_itempack08	菁英隊士卡牌套組	精英队士卡牌套装
+320	extra_S_itempack01	extra_S_itempack01	extra_S_itempack01
+321	extra_S_itempack02	extra_S_itempack02	extra_S_itempack02
+322	extra_S_itempack03	extra_S_itempack03	extra_S_itempack03
+323	extra_S_itempack04	extra_S_itempack04	extra_S_itempack04
+324	extra_S_itempack05	extra_S_itempack05	extra_S_itempack05
+325	extra_S_itempack06	extra_S_itempack06	extra_S_itempack06
+326	extra_S_itempack07	extra_S_itempack07	extra_S_itempack07
+327	extra_S_itempack08	extra_S_itempack08	extra_S_itempack08
+328	test_katana	test_katana	test_katana
+329	test_dos	test_dos	test_dos
+330	test_tonfa	test_tonfa	test_tonfa
+331	test_karistick	test_karistick	test_karistick
+332	test_bou	test_bou	test_bou
+333	test_hammer	test_hammer	test_hammer
+334	test_nunchack	test_nunchack	test_nunchack
+335	test_bat	test_bat	test_bat
+336	test_gun	test_gun	test_gun
+337	test_jyuuken	test_jyuuken	test_jyuuken
+338	tabagatana	tabagatana	tabagatana
+339	mumeitou	無銘刀	无铭刀
+340	kutitaturugi	腐朽的劍	腐朽的剑
+341	kutitayoutou	腐朽妖刀	腐朽妖刀
+342	kuroganemaru	黑鐵丸	黑铁丸
+343	hakujinnmaru	hakujinnmaru	hakujinnmaru
+344	sabitaseiiken	生鏽的征夷劍	生锈的征夷剑
+345	sabitasinken	生鏽的神劍	生锈的神剑
+346	sabitayamatoken	生鏽的大和劍	生锈的大和剑
+347	taihoumaru	taihoumaru	taihoumaru
+348	matukaze	松風	松风
+349	yosiyuki	yosiyuki	yosiyuki
+350	yashamaru	yashamaru	yashamaru
+351	miyabimaru	miyabimaru	miyabimaru
+352	isikirimaru	isikirimaru	isikirimaru
+353	kogitunemaru	kogitunemaru	kogitunemaru
+354	magurogiri	鮪切	鲔切
+355	hikariuemonnji	輝上文字	辉上文字
+356	hoekurenai	艷薄紅	艳薄红
+357	kurohunegiri	黑船切	黑船切
+358	teppougiri	鐵砲切	铁炮切
+359	sisiou	獅子王	狮子王
+360	tiyoganemaru	tiyoganemaru	tiyoganemaru
+361	youkou	陽光	阳光
+362	siranui	siranui	siranui
+363	himeturuitimonnji	姬鶴一文字	姬鹤一文字
+364	sakurahubuki	櫻吹雪	樱吹雪
+365	kogarasumaru	小烏丸	小乌丸
+366	tokagemaru	tokagemaru	tokagemaru
+367	samonnji	samonnji	samonnji
+368	tennkoumaru	tennkoumaru	tennkoumaru
+369	hotarumaru	螢丸	萤丸
+370	daikonnmaru	daikonnmaru	daikonnmaru
+371	konnnyakumaru	konnnyakumaru	konnnyakumaru
+372	juzumaru	念珠丸	念珠丸
+373	doutanuki	同田貫	同田贯
+374	higekiri	鬍子切	胡子切
+375	suijinngiri	suijinngiri	suijinngiri
+376	kaitennmaru	kaitennmaru	kaitennmaru
+377	kotetu	虎鐵	虎铁
+378	kikuitimonnji	kikuitimonnji	kikuitimonnji
+379	ujisige	ujisige	ujisige
+380	asaarasi	朝嵐	朝岚
+381	masamune	masamune	masamune
+382	muramasa	muramasa	muramasa
+383	sennninngiri	sennninngiri	sennninngiri
+384	raikiri	raikiri	raikiri
+385	kiramekikonnnyaku	kiramekikonnnyaku	kiramekikonnnyaku
+386	kijinmarukunisige	鬼神丸國重	鬼神丸国重
+387	mikadukimunetika	mikadukimunetika	mikadukimunetika
+388	ookanehira	ookanehira	ookanehira
+389	onimaru	onimaru	onimaru
+390	ootennta	ootennta	ootennta
+391	murasame	murasame	murasame
+392	hanazakari	hanazakari	hanazakari
+393	tennryuujinnba	天龍神馬	天龙神马
+394	doujigiri	doujigiri	doujigiri
+395	amenomurakumo	天叢雲	天丛云
+396	hutunomitama	hutunomitama	hutunomitama
+397	sohayanoturugi	素早丸	素早丸
+398	ougonnoturugi	黃金劍	黄金剑
+399	yumenotatukudaki	夢龍碎	梦龙碎
+400	yunyuuukaitennsikikennjuu	進口左輪手槍	进口左轮手枪
+401	kokusannkaitennsikikennjuu	國產左輪手槍	国产左轮手枪
+402	kutitakennjuu	腐朽手槍	腐朽手枪
+403	high_revolver	high_revolver	high_revolver
+404	ryuusui	ryuusui	ryuusui
+405	huuunn	風雲	风云
+406	sabitakennjuu	生鏽的手槍	生锈的手枪
+407	mokuhou	木炮	木炮
+408	model2	model2	model2
+409	iron_grinder	iron_grinder	iron_grinder
+410	quick_fire	quick_fire	quick_fire
+411	mikagami	水鏡	水镜
+412	kogarasi	秋風	秋风
+413	mamedeppou	玩具槍	玩具枪
+414	hasideppou	竹筷槍	竹筷枪
+415	model3	model3	model3
+416	amor_breaker	amor_breaker	amor_breaker
+417	double_strike	double_strike	double_strike
+418	heart_beat	heart_beat	heart_beat
+419	sword_crasher	sword_crasher	sword_crasher
+420	hayate	疾風	疾风
+421	ouka	櫻花	樱花
+422	meikyou	明鏡	明镜
+423	niou	niou	niou
+424	huhityou	不飛鳥	不飞鸟
+425	Model10	Model10	Model10
+426	raging_bullet	raging_bullet	raging_bullet
+427	soul_beat	soul_beat	soul_beat
+428	spirit_smasher	spirit_smasher	spirit_smasher
+429	sidarezakura	枝垂櫻	枝垂樱
+430	nitirinn	日輪	日轮
+431	konngou	金剛	金刚
+432	harurannmann	春爛漫	春烂漫
+433	double_flash	double_flash	double_flash
+434	tumujikaze	旋風	旋风
+435	model14	model14	model14
+436	dragon_hawk	dragon_hawk	dragon_hawk
+437	ougonnojyuu	黃金槍	黄金枪
+438	tyokusou	直槍	直枪
+439	sennbonnyari	千本槍	千本枪
+440	nagakokesi	長木牌子	长木牌子
+441	oomiyari	大身槍	大身枪
+442	jyuumonnjiyari	十文字槍	十文字枪
+443	oofude	大筆	大笔
+444	houtennsou	崩天槍	崩天枪
+445	yamatomaru	yamatomaru	yamatomaru
+446	raikousin	雷光針	雷光针
+447	gorinnkudaki	五輪碎	五轮碎
+448	ootikuwa	大竹輪	大竹轮
+449	otekine	otekine	otekine
+450	nihonngou	日本號	日本号
+451	tonnbokiri	tonnbokiri	tonnbokiri
+452	hakuryuu	白龍	白龙
+453	nodati	nodati	nodati
+454	nakamakinodati	中卷野太刀	中卷野太刀
+455	zannbatou	斬馬刀	斩马刀
+456	ikusaono	戰斧	战斧
+457	yagyuuootati	yagyuuootati	yagyuuootati
+458	ookanaduti	大鎚子	大铁锤
+459	kazarihagoita	擺設用羽子板	摆设用羽子板
+460	oonokogiri	大鋸	大锯
+461	bonnbori	bonnbori	bonnbori
+462	tenntikudaki	天地碎	天地碎
+463	hajyanomitati	hajyanomitati	hajyanomitati
+464	yayakirimaru	禰禰切丸	祢祢切丸
+465	oodutu	大砲	大炮
+466	seidouhou	青銅炮	青铜炮
+467	kyuuhou	臼炮	臼炮
+468	hatohou	鴿子砲	鸽子炮
+469	karakurihou	機關砲	机关炮
+470	kunikuzusi	國崩	国崩
+471	dennjihou	電磁炮	电磁炮
+472	houou	鳳凰	凤凰
+473	kurofunetaihou	黑船大砲	黑船大炮
+474	kawakote	皮革護手	皮革护手
+475	kikote	木製護手	木制护手
+476	tetukote	鐵製護手	铁制护手
+477	sinnjyukote	神木護手	神木护手
+478	koutetukote	鋼鐵護手	钢铁护手
+479	reppuu	烈風	烈风
+480	oroti	oroti	oroti
+481	kakureyaiba	隱刃	隐刃
+482	togegumo	togegumo	togegumo
+483	usuzakura	薄櫻	薄樱
+484	gekkoujinn	激昂陣	激昂阵
+485	kennroujinn	堅固陣	坚固阵
+486	kawaseimuneate	皮革護胸	皮革护胸
+487	mokuseimuneate	木製護胸	木制护胸
+488	tetuseimuneate	鐵製護胸	铁制护胸
+489	kennkayasarasi	幹架束腹	干架裹布
+490	boujinnmuneate	防刃護胸	防刃护胸
+491	teppougaesi	鐵砲返	铁炮返
+492	hikesimuneate	滅火護胸	灭火护胸
+493	yakusousarasi	藥草束腹	药草裹布
+494	toukennsarasi	鬥拳束腹	斗拳裹布
+495	tennnohagoromo	tennnohagoromo	tennnohagoromo
+496	renngoku	煉獄	炼狱
+497	fuurinnkazann	風林火山	风林火山
+498	event_fundoshi	兜襠布	兜裆布
+499	sirohatimaki	白色護額	白色头带
+500	mokuseihatigane	木製護額	木制护额
+501	konnjyoujirusi	毅力印	毅力印
+502	tetuseihatigane	鐵製護額	铁制护额
+503	sisyuuhatimaki	刺繡護額	刺绣头带
+504	akahatimaki	紅色護額	红色头带
+505	gourikijirusi	剛力印	刚力印
+506	kakuseizukin	醒酒頭巾	醒酒头巾
+507	gyakkyoujirusi	gyakkyoujirusi	gyakkyoujirusi
+508	mikaminogofu	御神護符	御神护符
+509	tousijirusi	鬥志印	斗志印
+510	hanagarahatimaki	花紋護額	花纹头带
+511	tubonariki	壺鳴機	壶鸣机
+512	gionnozukin	祗園頭巾	祗园头巾
+513	heijyousinnotenugui	平常心手帕	平常心手帕
+514	oyobarebousi	呼喚帽子	呼唤帽子
+515	kusemonokabuto	可疑頭盔	可疑头盔
+516	tokuzukin	德頭巾	德头巾
+517	baimoudenoofuda	雙倍參拜神符	双倍参拜神符
+518	tennryuujirusi	天龍印	天龙印
+519	ebisunokarasubousi	惠比壽的烏紗帽	惠比寿的乌纱帽
+520	haisuinoofuda	背水神符	背水神符
+521	nisikigoinoomamori	錦鯉護身符	锦鲤护身符
+522	tousinnogofu	鬥神護符	斗神护符
+523	kaendan	火焰彈	火焰弹
+524	raigekidan	雷擊彈	雷击弹
+525	kyoukadan	強化彈	强化弹
+526	senkoudan	閃光彈	闪光弹
+527	dokudan	毒彈	毒弹
+528	sanseidan	酸性彈	酸性弹
+529	kaendan_getbtl	火焰彈	火焰弹
+530	raigekidan_getbtl	雷擊彈	雷击弹
+531	kyoukadan_getbtl	強化彈	强化弹
+532	senkoudan_getbtl	閃光彈	闪光弹
+533	dokudan_getbtl	毒彈	毒弹
+534	sanseidan_getbtl	酸性彈	酸性弹
+535	tuujoudan	一般彈	普通弹
+536	bokutou	bokutou	bokutou
+537	toba_kifuda	木牌	木牌
+538	mjn_tenbou	點棒	点棒
+539	casino_chip	博弈籌碼	博弈筹码
+540	shogi_point	將棋點數	将棋点数
+541	fukubikiken	抽獎券	抽奖券
+542	cooking_def	不便的廚房	不便的厨房
+543	cooking_Lv1	cooking_Lv1	cooking_Lv1
+544	cooking_Lv2	cooking_Lv2	cooking_Lv2
+545	cooking_Lv3	cooking_Lv3	cooking_Lv3
+546	tenkei_book_00	天啟書 閃	天启书 闪
+547	tenkei_book_01	天啟書 跑	天启书 跑
+548	tenkei_book_02	天啟書 亂	天启书 乱
+549	tenkei_book_03	天啟書 避	天启书 避
+550	tenkei_book_04	天啟書 風	天启书 风
+551	tenkei_book_05	天啟書 破	天启书 破
+552	tenkei_book_06	天啟書 投	天启书 投
+553	tenkei_book_07	天啟書 擊	天启书 击
+554	shoujin_mokuroku	精進目錄	精进目录
+555	makimono_ootati	大太刀的卷軸	大太刀的卷轴
+556	makimono_yari	長槍的卷軸	长枪的卷轴
+557	makimono_oodutu	大砲的卷軸	大炮的卷轴
+558	hikyaku_nimotsu	信差的貨物	信差的货物
+559	hikyaku_nimotsu_00	信差的貨物	信差的货物
+560	hikyaku_nimotsu_01	信差的貨物	信差的货物
+561	hikyaku_nimotsu_02	信差的貨物	信差的货物
+562	hikyaku_nimotsu_03	信差的貨物	信差的货物
+563	hikyaku_nimotsu_04	信差的貨物	信差的货物
+564	hikyaku_nimotsu_05	信差的貨物	信差的货物
+565	hikyaku_nimotsu_06	信差的貨物	信差的货物
+566	hikyaku_nimotsu_07	信差的貨物	信差的货物
+567	hikyaku_nimotsu_08	信差的貨物	信差的货物
+568	hikyaku_nimotsu_09	信差的貨物	信差的货物
+569	hikyaku_nimotsu_10	信差的貨物	信差的货物
+570	hikyaku_nimotsu_11	信差的貨物	信差的货物
+571	hikyaku_nimotsu_12	信差的貨物	信差的货物
+572	hikyaku_nimotsu_13	信差的貨物	信差的货物
+573	hikyaku_nimotsu_14	信差的貨物	信差的货物
+574	hikyaku_nimotsu_15	信差的貨物	信差的货物
+575	hikyaku_nimotsu_16	信差的貨物	信差的货物
+576	hikyaku_nimotsu_17	信差的貨物	信差的货物
+577	hikyaku_nimotsu_18	信差的貨物	信差的货物
+578	hikyaku_nimotsu_19	信差的貨物	信差的货物
+579	hikyaku_nimotsu_20	信差的貨物	信差的货物
+580	hikyaku_nimotsu_21	信差的貨物	信差的货物
+581	hikyaku_nimotsu_22	信差的貨物	信差的货物
+582	hikyaku_nimotsu_23	信差的貨物	信差的货物
+583	hikyaku_nimotsu_24	信差的貨物	信差的货物
+584	hikyaku_nimotsu_25	信差的貨物	信差的货物
+585	hikyaku_nimotsu_26	信差的貨物	信差的货物
+586	hikyaku_nimotsu_27	信差的貨物	信差的货物
+587	hikyaku_nimotsu_28	信差的貨物	信差的货物
+588	hikyaku_nimotsu_29	信差的貨物	信差的货物
+589	hikyaku_nimotsu_30	信差的貨物	信差的货物
+590	toku_haruka_cloth_1	和服 元黃娘	和服 元黄娘
+591	toku_haruka_cloth_2	高級和服 深凜綠	高级和服 深凛绿
+592	toku_haruka_cloth_3	高級和服 癒清水	高级和服 愈清水
+593	toku_haruka_cloth_4	高級和服 滿天櫻	高级和服 满天樱
+594	toku_haruka_cloth_5	最頂級和服 紫豔星	最顶级和服 紫艳星
+595	itemicon_money	金錢	金钱
+596	itemicon_exp	經驗值	经验值
+597	commerce_num	訂貨：任意（項目數量）	订货：任意（项目数量）
+598	commerce_kind	訂貨：任意（種類數量）	订货：任意（种类数量）
+599	commerce_uri	訂貨：瓜	订货：瓜
+600	commerce_imo	訂貨：芋	订货：芋
+601	commerce_recover_num	訂貨：回復（項目數量）	订货：恢复（项目数量）
+602	commerce_recover_kind	訂貨：回復（種類數量）	订货：恢复（种类数量）
+603	commerce_blade_num	訂貨：刀（項目數量）	订货：刀（项目数量）
+604	commerce_blade_kind	訂貨：刀（種類數量）	订货：刀（种类数量）
+605	commerce_gun_num	訂貨：槍（項目數量）	订货：枪（项目数量）
+606	commerce_gun_kind	訂貨：槍（種類數量）	订货：枪（种类数量）
+607	commerce_bullet_num	訂貨：子彈（項目數量）	订货：子弹（项目数量）
+608	commerce_bullet_kind	訂貨：子彈（種類數量）	订货：子弹（种类数量）
+609	commerce_lance_num	訂貨：長槍（項目數量）	订货：长枪（项目数量）
+610	commerce_lance_kind	訂貨：長槍（種類數量）	订货：长枪（种类数量）
+611	commerce_longsword_num	訂貨：大太刀（項目數量）	订货：大太刀（项目数量）
+612	commerce_longsword_kind	訂貨：大太刀（種類數量）	订货：大太刀（种类数量）
+613	tetukuzu	廢鐵	废铁
+614	haganenoita	鋼板	钢板
+615	tamahagane	玉鋼	玉钢
+616	ginnnokakera	銀色碎片	银色碎片
+617	tiisanakinnkai	小金塊	小金块
+618	ookinakinnkai	大金塊	大金块
+619	hakkinnnotubu	白金顆粒	白金颗粒
+620	hakkinnnokatamari	白金塊	白金块
+621	nijiironokakera	虹色碎片	虹色碎片
+622	ibitunaneji	扭曲的螺絲	扭曲的螺丝
+623	sinnpinnnoneji	全新的螺絲	全新的螺丝
+624	gatagatanohaguruma	難以咬合的齒輪	难以咬合的齿轮
+625	seikounahaguruma	精巧的齒輪	精巧的齿轮
+626	sabitabane	生鏽的彈簧	生锈的弹簧
+627	tiisanazennmai	小型發條	小型发条
+628	karakurizaiku	機關裝置	机关装置
+629	kowaretarasinnbann	損壞的羅盤	损坏的罗盘
+630	seimitukikai	精密機械	精密机械
+631	karekinoeda	枯樹枝	枯树枝
+632	ryousitunakigire	優質木片	优质木片
+633	yawarakaimokuzai	柔軟木材	柔软木材
+634	jyoubunamokuzai	堅固木材	坚固木材
+635	ryuubokunohahenn	漂流木的碎片	漂流木的碎片
+636	sennnennjyunoeda	千年樹樹枝	千年树树枝
+637	sinnbokunokigire	神木木片	神木木片
+638	jyousitunahikaku	高級皮革	高级皮革
+639	kireinakegawa	漂亮的毛皮	漂亮的毛皮
+640	tennsannsi	柞蠶絲	天蚕丝
+641	kemononosippo	獸尾	兽尾
+642	meibanotategami	名馬鬃毛	名马鬃毛
+643	syuzomenonuno	紅色布料	红色布料
+644	kireinakinuorimono	美麗的綢緞	漂亮的绸缎
+645	nannbanntorainotannmono	南蠻進口的布匹	南蛮进口的布匹
+646	nijiironoorimono	虹色綢緞	虹色绸缎
+647	tetunokanaduti	鐵鎚	铁锤
+648	dounokanaduti	銅鎚	铜锤
+649	ginnnokanaduti	銀鎚	银锤
+650	kinnnokanaduti	金鎚	金锤
+651	kiwaminokanaduti	極鎚	极锤
+652	tyaironokinnzokufunn	棕色金屬粉末	棕色金属粉末
+653	aomidoriironokinnzokufunn	青綠色金屬粉末	青绿色金属粉末
+654	haiironokinnzokufunn	灰色金屬粉末	灰色金属粉末
+655	kokusyokunokinnzokufunn	黑色金屬粉末	黑色金属粉末
+656	hakusyokunokinnzokufunn	白色金屬粉末	白色金属粉末
+657	kassyokunokinnzokufunn	褐色金屬粉末	褐色金属粉末
+658	ginnironokinnzokufunn	銀色金屬粉末	银色金属粉末
+659	kinnironokinnzokufunn	金色金屬粉末	金色金属粉末
+660	kennmaisi	磨刀石	磨刀石
+661	mokutann	mokutann	mokutann
+662	kazanngannnokakera	火山岩碎片	火山岩碎片
+663	toukinosakabinn	陶製酒瓶	陶制酒瓶
+664	ibitunajisyaku	扭曲的磁石	扭曲的磁石
+665	kumottatekagami	斑駁的小鏡子	起雾的小镜子
+666	waretamanaita	裂開的砧板	裂开的砧板
+667	sekkainokona	石灰粉	石灰粉
+668	kireinakonoha	美麗的葉子	美丽的叶子
+669	kohaku	琥珀	琥珀
+670	youkainokaiga	妖怪繪畫	妖怪绘画
+671	sakinn	砂金	砂金
+672	namarinokatamari	鉛塊	铅块
+673	suigyoku	suigyoku	suigyoku
+674	sinnjyu	珍珠	珍珠
+675	miyabinakamikazari	典雅髮飾	典雅发饰
+676	kokuyouseki	黑曜石	黑曜石
+677	kiborinokuma	熊的木雕	木雕熊
+678	magamagasiijyuzu	不祥念珠	不祥念珠
+679	hotaruisi	螢石	萤石
+680	oretasennmaidoosi	斷掉的錐子	断掉的锥子
+681	rouninnnokamihimo	浪人的髮帶	浪人的发带
+682	waraninngyou	草人	草人
+683	suijinnseki	suijinnseki	suijinnseki
+684	hiutiisi	打火石	打火石
+685	sikkokunoobi	漆黑腰帶	漆黑腰带
+686	hitokirinotekase	劊子手手銬	刽子手手铐
+687	hinomarusennsu	射手扇子	射手扇子
+688	tizomenonuno	染血的布	染血的布
+689	raigyoku	藍玉	蓝玉
+690	kinninn	kinninn	kinninn
+691	namamekasiininngyou	妖豔的人偶	妖艳的人偶
+692	ryuunonamida	龍之淚	龙之泪
+693	suisyou	suisyou	suisyou
+694	houounohane	鳳凰羽毛	凤凰羽毛
+695	taikonoomamori	遠古護身符	远古护身符
+696	sinnkunomagatama	鮮紅勾玉	鲜红勾玉
+697	ryuunohitomi	龍瞳	龙瞳
+698	kinnnoinnrou	金色印盒	金色印盒
+699	orotinonukegara	大蛇脫下來的皮	大蛇蜕下来的皮
+700	kamigorosinofuda	殺神符	杀神符
+701	ryuunohige	龍鬚	龙须
+702	ryuunokiba	龍牙	龙牙
+703	inakaryuuhanomokuroku	鄉下流派的目錄	乡下流派的目录
+704	hebigaranogantai	蛇紋眼帶	蛇纹眼带
+705	sodenoyaburetahaori	袖子破掉的外掛	袖子破掉的羽织
+706	hanabidama	煙火彈	烟花弹
+707	mark_ball_kyouiku	mark_ball_kyouiku	mark_ball_kyouiku
+708	mark_ball_chusei	玉印：忠誠	玉印：忠诚
+709	mark_ball_gocho	玉印：伍長	玉印：伍长
+710	mark_ball_kougeki	玉印：攻擊	玉印：攻击
+711	mark_ball_moukou	mark_ball_moukou	mark_ball_moukou
+712	mark_ball_yoriduki	玉印：鎧貫	玉印：铠贯
+713	mark_ball_hunsai	玉印：粉碎	玉印：粉碎
+714	mark_ball_kyouki	玉印：瘋狂	玉印：疯狂
+715	mark_square_rekka	mark_square_rekka	mark_square_rekka
+716	mark_square_toukon	角印：鬥魂	角印：斗魂
+717	mark_sword_konshin	刀印：全力	刀印：全力
+718	mark_sword_taizen	mark_sword_taizen	mark_sword_taizen
+719	mark_sword_kishin	mark_sword_kishin	mark_sword_kishin
+720	mark_gun_niren	槍印：二連	枪印：二连
+721	mark_unique_sokusya	mark_unique_sokusya	mark_unique_sokusya
+722	mark_unique_sensya	固有印：閃射	固有印：闪射
+723	mark_square_kakutou	角印：格鬥	角印：格斗
+724	mark_square_gekito	角印：激鬥	角印：激斗
+725	mark_unique_akuryoku	mark_unique_akuryoku	mark_unique_akuryoku
+726	mark_ball_suikyou	玉印：醉狂	玉印：醉狂
+727	mark_ball_touki	玉印：鬥氣	玉印：斗气
+728	mark_ball_haisui	mark_ball_haisui	mark_ball_haisui
+729	mark_ball_zetugi	玉印：絕技	玉印：绝技
+730	mark_square_suikyou	角印：醉狂	角印：醉狂
+731	mark_square_touki	角印：鬥氣	角印：斗气
+732	mark_square_haisui	mark_square_haisui	mark_square_haisui
+733	mark_square_zetugi	角印：絕技	角印：绝技
+734	mark_unique_reisei	固有印：冷靜	固有印：冷静
+735	mark_gun_kyoudan	槍印：強彈	枪印：强弹
+736	mark_unique_tora	mark_unique_tora	mark_unique_tora
+737	mark_unique_kiku	mark_unique_kiku	mark_unique_kiku
+738	mark_unique_uji	mark_unique_uji	mark_unique_uji
+739	mark_ball_zokusei	玉印：屬性	玉印：属性
+740	mark_ball_ayakashi	mark_ball_ayakashi	mark_ball_ayakashi
+741	mark_unique_honoo	mark_unique_honoo	mark_unique_honoo
+742	mark_unique_kaze	固有印：風	固有印：风
+743	mark_unique_kaminari	mark_unique_kaminari	mark_unique_kaminari
+744	mark_unique_hikari	mark_unique_hikari	mark_unique_hikari
+745	mark_unique_doku	mark_unique_doku	mark_unique_doku
+746	mark_square_hanten	角印：反轉	角印：反转
+747	mark_square_sarashi	角印：曬布	角印：晒布
+748	mark_square_tessa	角印：鐵鎖	角印：铁锁
+749	mark_ball_nintai	mark_ball_nintai	mark_ball_nintai
+750	mark_ball_kongou	玉印：金剛	玉印：金刚
+751	mark_unique_tama	固有印：子彈	固有印：子弹
+752	mark_unique_yaiba	mark_unique_yaiba	mark_unique_yaiba
+753	mark_square_kenrou	角印：堅固	角印：坚固
+754	mark_square_bouen	角印：防火	角印：防火
+755	mark_square_koutai	角印：抗體	角印：抗体
+756	mark_square_siketu	mark_square_siketu	mark_square_siketu
+757	mark_square_kakusei	角印：覺醒	角印：觉醒
+758	mark_ball_keiken	玉印：經驗	玉印：经验
+759	mark_square_keiken	角印：經驗	角印：经验
+760	mark_ball_butuyoku	玉印：物慾	玉印：物欲
+761	mark_square_jubaku	角印：束縛	角印：束缚
+762	mark_square_syugou	mark_square_syugou	mark_square_syugou
+763	mark_square_sinkou	mark_square_sinkou	mark_square_sinkou
+764	mark_square_doutoku	角印：道德	角印：道德
+765	mark_unique_kanchi	mark_unique_kanchi	mark_unique_kanchi
+766	mark_unique_sacchi	固有印：察覺	固有印：察觉
+767	mark_unique_teisatu	固有印：偵查	固有印：侦查
+768	mark_unique_sougu	mark_unique_sougu	mark_unique_sougu
+769	mark_unique_kinsaku	固有印：賺錢	固有印：赚钱
+770	mark_ball_toku	玉印：改過	玉印：改过
+771	mark_square_toku	角印：庇護	角印：加护
+772	mark_ball_kiwami	玉印：極	玉印：极
+773	mark_square_kiwami	角印：極	角印：极
+774	tensei_hogyoku	轉生龍玉	转生龙玉
+775	honebami	骨碎	骨碎
+776	samidare	samidare	samidare
+777	koryu	小龍	小龙
+778	kasen	kasen	kasen
+779	sasameyuki	細雪	细雪
+780			
+781	����	����	����
+782	�_��	�_��	�_��
+783	��	��	��
+784	����(��)	����(��)	����(��)
+785	����(��)	����(��)	����(��)
+786	����(�e)	����(�e)	����(�e)
+787	�h��(�r)	�h��(�r)	�h��(�r)
+788	�h��(��)	�h��(��)	�h��(��)
+789	�h��(��)	�h��(��)	�h��(��)
+790	����(�e)	����(�e)	����(�e)
+791	�d�v	�d�v	�d�v
+792	����	����	����
+793	�f��	�f��	�f��
+794			
+795			
+796			
+797			
+798			
+799			
+800			
+801			
+802			
+803			
+804			
+805			
+806			
+807			
+808			
+809			
+810			
+811			
+812			
+813			
+814			
+815			
+816			
+817			
+818			
+819			
+820			
+821			
+822			
+823			
+824			
+825			
+826			
+827			
+828			
+829			
+830			
+831			
+832			
+833			
+834			
+835			
+836			
+837			
+838			
+839			
+840			
+841			
+842			
+843			
+844			
+845			
+846			
+847			
+848			
+849			
+850			
+851			
+852			
+853			
+854			
+855			
+856			
+857			
+858			
+859			
+860			
+861			
+862			
+863			
+864			
+865			
+866			
+867			
+868			
+869			
+870			
+871			

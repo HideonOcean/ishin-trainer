@@ -1,0 +1,940 @@
+﻿path,type,steam_offset,xbox_offset
+"金錢",4 Bytes,0x6708DD8,0x616F148
+"德(目前)",4 Bytes,0x6708E08,0x616F178
+"木牌",4 Bytes,0x6708DE8,0x616F158
+"將棋點數",4 Bytes,0x6708DF4,0x616F164
+"鬥玉",4 Bytes,0x6708E00,0x616F170
+"熱血值",Float,0x66F89EC,0x615ED5C
+"體力",2 Bytes,0x66F89E6,0x615ED56
+"體力(MAX)",2 Bytes,0x66F89E8,0x615ED58
+"持有物品(第一格)",Array of byte,0x66F8DD4,0x615F144
+"持有物品-農作物",4 Bytes,0x6703D2A,0x616A09A
+"持有物品-魚",4 Bytes,0x670402A,0x616A39A
+"抽獎券",2 Bytes,0x6708E14,0x616F184
+"持有物品-裝備材料",4 Bytes,0x67044AA,0x616A81A
+"隊員數",Byte,0x6714FD8,0x617B348
+"倉庫",4 Bytes,0x66F919A,0x615F50A
+"第一位隊員(4bytes 隊員號 人物編號 ? 等級 經驗值 技能發動時間 ? ? 轉生 隊員技能等級 伍長技能等級？）",Byte,0x6714FE8,0x617B358
+"等級(一刀 短槍 亂舞 格鬥 修練)",Array of byte,0x66F8A0C,0x615ED7C
+"魂珠數(一刀 短槍 亂舞 格鬥 修練)",Array of byte,0x66F8AF8,0x615EE68
+"隊員技能槽(非戰鬥中) / 1",4 Bytes,0x6714FFC,0x617B36C
+"隊員技能槽(非戰鬥中) / 2",4 Bytes,0x671502C,0x617B39C
+"隊員技能槽(非戰鬥中) / 3",4 Bytes,0x671505C,0x617B3CC
+"隊員技能槽(非戰鬥中) / 4",4 Bytes,0x671508C,0x617B3FC
+"隊員技能槽(非戰鬥中) / 5",4 Bytes,0x67150BC,0x617B42C
+"隊員技能槽(非戰鬥中) / 6",4 Bytes,0x67150EC,0x617B45C
+"隊員技能槽(非戰鬥中) / 7",4 Bytes,0x671511C,0x617B48C
+"隊員技能槽(非戰鬥中) / 8",4 Bytes,0x671514C,0x617B4BC
+"隊員技能槽(非戰鬥中) / 9",4 Bytes,0x671517C,0x617B4EC
+"隊員技能槽(非戰鬥中) / 10",4 Bytes,0x67151AC,0x617B51C
+"隊員技能槽(非戰鬥中) / 11",4 Bytes,0x67151DC,0x617B54C
+"隊員技能槽(非戰鬥中) / 12",4 Bytes,0x671520C,0x617B57C
+"隊員技能槽(非戰鬥中) / 13",4 Bytes,0x671523C,0x617B5AC
+"隊員技能槽(非戰鬥中) / 14",4 Bytes,0x671526C,0x617B5DC
+"隊員技能槽(非戰鬥中) / 15",4 Bytes,0x671529C,0x617B60C
+"隊員技能槽(非戰鬥中) / 16",4 Bytes,0x67152CC,0x617B63C
+"隊員技能槽(非戰鬥中) / 17",4 Bytes,0x67152FC,0x617B66C
+"隊員技能槽(非戰鬥中) / 18",4 Bytes,0x671532C,0x617B69C
+"隊員技能槽(非戰鬥中) / 19",4 Bytes,0x671535C,0x617B6CC
+"隊員技能槽(非戰鬥中) / 20",4 Bytes,0x671538C,0x617B6FC
+"隊員技能槽(非戰鬥中) / 21",4 Bytes,0x67153BC,0x617B72C
+"隊員技能槽(非戰鬥中) / 22",4 Bytes,0x67153EC,0x617B75C
+"隊員技能槽(非戰鬥中) / 23",4 Bytes,0x671541C,0x617B78C
+"隊員技能槽(非戰鬥中) / 24",4 Bytes,0x671544C,0x617B7BC
+"隊員技能槽(非戰鬥中) / 25",4 Bytes,0x671547C,0x617B7EC
+"隊員技能槽(非戰鬥中) / 26",4 Bytes,0x67154AC,0x617B81C
+"隊員技能槽(非戰鬥中) / 27",4 Bytes,0x67154DC,0x617B84C
+"隊員技能槽(非戰鬥中) / 28",4 Bytes,0x671550C,0x617B87C
+"隊員技能槽(非戰鬥中) / 29",4 Bytes,0x671553C,0x617B8AC
+"隊員技能槽(非戰鬥中) / 30",4 Bytes,0x671556C,0x617B8DC
+"隊員技能槽(非戰鬥中) / 31",4 Bytes,0x671559C,0x617B90C
+"隊員技能槽(非戰鬥中) / 32",4 Bytes,0x67155CC,0x617B93C
+"隊員技能槽(非戰鬥中) / 33",4 Bytes,0x67155FC,0x617B96C
+"隊員技能槽(非戰鬥中) / 34",4 Bytes,0x671562C,0x617B99C
+"隊員技能槽(非戰鬥中) / 35",4 Bytes,0x671565C,0x617B9CC
+"隊員技能槽(非戰鬥中) / 36",4 Bytes,0x671568C,0x617B9FC
+"隊員技能槽(非戰鬥中) / 37",4 Bytes,0x67156BC,0x617BA2C
+"隊員技能槽(非戰鬥中) / 38",4 Bytes,0x67156EC,0x617BA5C
+"隊員技能槽(非戰鬥中) / 39",4 Bytes,0x671571C,0x617BA8C
+"隊員技能槽(非戰鬥中) / 40",4 Bytes,0x671574C,0x617BABC
+"隊員技能槽(非戰鬥中) / 41",4 Bytes,0x671577C,0x617BAEC
+"隊員技能槽(非戰鬥中) / 42",4 Bytes,0x67157AC,0x617BB1C
+"隊員技能槽(非戰鬥中) / 43",4 Bytes,0x67157DC,0x617BB4C
+"隊員技能槽(非戰鬥中) / 44",4 Bytes,0x671580C,0x617BB7C
+"隊員技能槽(非戰鬥中) / 45",4 Bytes,0x671583C,0x617BBAC
+"隊員技能槽(非戰鬥中) / 46",4 Bytes,0x671586C,0x617BBDC
+"隊員技能槽(非戰鬥中) / 47",4 Bytes,0x671589C,0x617BC0C
+"隊員技能槽(非戰鬥中) / 48",4 Bytes,0x67158CC,0x617BC3C
+"隊員技能槽(非戰鬥中) / 49",4 Bytes,0x67158FC,0x617BC6C
+"隊員技能槽(非戰鬥中) / 50",4 Bytes,0x671592C,0x617BC9C
+"隊員技能槽(非戰鬥中) / 51",4 Bytes,0x671595C,0x617BCCC
+"隊員技能槽(非戰鬥中) / 52",4 Bytes,0x671598C,0x617BCFC
+"隊員技能槽(非戰鬥中) / 53",4 Bytes,0x67159BC,0x617BD2C
+"隊員技能槽(非戰鬥中) / 54",4 Bytes,0x67159EC,0x617BD5C
+"隊員技能槽(非戰鬥中) / 55",4 Bytes,0x6715A1C,0x617BD8C
+"隊員技能槽(非戰鬥中) / 56",4 Bytes,0x6715A4C,0x617BDBC
+"隊員技能槽(非戰鬥中) / 57",4 Bytes,0x6715A7C,0x617BDEC
+"隊員技能槽(非戰鬥中) / 58",4 Bytes,0x6715AAC,0x617BE1C
+"隊員技能槽(非戰鬥中) / 59",4 Bytes,0x6715ADC,0x617BE4C
+"隊員技能槽(非戰鬥中) / 60",4 Bytes,0x6715B0C,0x617BE7C
+"隊員技能槽(非戰鬥中) / 61",4 Bytes,0x6715B3C,0x617BEAC
+"隊員技能槽(非戰鬥中) / 62",4 Bytes,0x6715B6C,0x617BEDC
+"隊員技能槽(非戰鬥中) / 63",4 Bytes,0x6715B9C,0x617BF0C
+"隊員技能槽(非戰鬥中) / 64",4 Bytes,0x6715BCC,0x617BF3C
+"隊員技能槽(非戰鬥中) / 65",4 Bytes,0x6715BFC,0x617BF6C
+"隊員技能槽(非戰鬥中) / 66",4 Bytes,0x6715C2C,0x617BF9C
+"隊員技能槽(非戰鬥中) / 67",4 Bytes,0x6715C5C,0x617BFCC
+"隊員技能槽(非戰鬥中) / 68",4 Bytes,0x6715C8C,0x617BFFC
+"隊員技能槽(非戰鬥中) / 69",4 Bytes,0x6715CBC,0x617C02C
+"隊員技能槽(非戰鬥中) / 70",4 Bytes,0x6715CEC,0x617C05C
+"隊員技能槽(非戰鬥中) / 71",4 Bytes,0x6715D1C,0x617C08C
+"隊員技能槽(非戰鬥中) / 72",4 Bytes,0x6715D4C,0x617C0BC
+"隊員技能槽(非戰鬥中) / 73",4 Bytes,0x6715D7C,0x617C0EC
+"隊員技能槽(非戰鬥中) / 74",4 Bytes,0x6715DAC,0x617C11C
+"隊員技能槽(非戰鬥中) / 75",4 Bytes,0x6715DDC,0x617C14C
+"隊員技能槽(非戰鬥中) / 76",4 Bytes,0x6715E0C,0x617C17C
+"隊員技能槽(非戰鬥中) / 77",4 Bytes,0x6715E3C,0x617C1AC
+"隊員技能槽(非戰鬥中) / 78",4 Bytes,0x6715E6C,0x617C1DC
+"隊員技能槽(非戰鬥中) / 79",4 Bytes,0x6715E9C,0x617C20C
+"隊員技能槽(非戰鬥中) / 80",4 Bytes,0x6715ECC,0x617C23C
+"隊員技能槽(非戰鬥中) / 81",4 Bytes,0x6715EFC,0x617C26C
+"隊員技能槽(非戰鬥中) / 82",4 Bytes,0x6715F2C,0x617C29C
+"隊員技能槽(非戰鬥中) / 83",4 Bytes,0x6715F5C,0x617C2CC
+"隊員技能槽(非戰鬥中) / 84",4 Bytes,0x6715F8C,0x617C2FC
+"隊員技能槽(非戰鬥中) / 85",4 Bytes,0x6715FBC,0x617C32C
+"隊員技能槽(非戰鬥中) / 86",4 Bytes,0x6715FEC,0x617C35C
+"隊員技能槽(非戰鬥中) / 87",4 Bytes,0x671601C,0x617C38C
+"隊員技能槽(非戰鬥中) / 88",4 Bytes,0x671604C,0x617C3BC
+"隊員技能槽(非戰鬥中) / 89",4 Bytes,0x671607C,0x617C3EC
+"隊員技能槽(非戰鬥中) / 90",4 Bytes,0x67160AC,0x617C41C
+"隊員技能槽(非戰鬥中) / 91",4 Bytes,0x67160DC,0x617C44C
+"隊員技能槽(非戰鬥中) / 92",4 Bytes,0x671610C,0x617C47C
+"隊員技能槽(非戰鬥中) / 93",4 Bytes,0x671613C,0x617C4AC
+"隊員技能槽(非戰鬥中) / 94",4 Bytes,0x671616C,0x617C4DC
+"隊員技能槽(非戰鬥中) / 95",4 Bytes,0x671619C,0x617C50C
+"隊員技能槽(非戰鬥中) / 96",4 Bytes,0x67161CC,0x617C53C
+"隊員技能槽(非戰鬥中) / 97",4 Bytes,0x67161FC,0x617C56C
+"隊員技能槽(非戰鬥中) / 98",4 Bytes,0x671622C,0x617C59C
+"隊員技能槽(非戰鬥中) / 99",4 Bytes,0x671625C,0x617C5CC
+"隊員技能槽(非戰鬥中) / 100",4 Bytes,0x671628C,0x617C5FC
+"隊員技能槽(非戰鬥中) / 1",4 Bytes,0x67162BC,0x617C62C
+"隊員技能槽(非戰鬥中) / 2",4 Bytes,0x67162EC,0x617C65C
+"隊員技能槽(非戰鬥中) / 3",4 Bytes,0x671631C,0x617C68C
+"隊員技能槽(非戰鬥中) / 4",4 Bytes,0x671634C,0x617C6BC
+"隊員技能槽(非戰鬥中) / 5",4 Bytes,0x671637C,0x617C6EC
+"隊員技能槽(非戰鬥中) / 6",4 Bytes,0x67163AC,0x617C71C
+"隊員技能槽(非戰鬥中) / 7",4 Bytes,0x67163DC,0x617C74C
+"隊員技能槽(非戰鬥中) / 8",4 Bytes,0x671640C,0x617C77C
+"隊員技能槽(非戰鬥中) / 9",4 Bytes,0x671643C,0x617C7AC
+"隊員技能槽(非戰鬥中) / 10",4 Bytes,0x671646C,0x617C7DC
+"隊員技能槽(非戰鬥中) / 11",4 Bytes,0x671649C,0x617C80C
+"隊員技能槽(非戰鬥中) / 12",4 Bytes,0x67164CC,0x617C83C
+"隊員技能槽(非戰鬥中) / 13",4 Bytes,0x67164FC,0x617C86C
+"隊員技能槽(非戰鬥中) / 14",4 Bytes,0x671652C,0x617C89C
+"隊員技能槽(非戰鬥中) / 15",4 Bytes,0x671655C,0x617C8CC
+"隊員技能槽(非戰鬥中) / 16",4 Bytes,0x671658C,0x617C8FC
+"隊員技能槽(非戰鬥中) / 17",4 Bytes,0x67165BC,0x617C92C
+"隊員技能槽(非戰鬥中) / 18",4 Bytes,0x67165EC,0x617C95C
+"隊員技能槽(非戰鬥中) / 19",4 Bytes,0x671661C,0x617C98C
+"隊員技能槽(非戰鬥中) / 20",4 Bytes,0x671664C,0x617C9BC
+"隊員技能槽(非戰鬥中) / 21",4 Bytes,0x671667C,0x617C9EC
+"隊員技能槽(非戰鬥中) / 22",4 Bytes,0x67166AC,0x617CA1C
+"隊員技能槽(非戰鬥中) / 23",4 Bytes,0x67166DC,0x617CA4C
+"隊員技能槽(非戰鬥中) / 24",4 Bytes,0x671670C,0x617CA7C
+"隊員技能槽(非戰鬥中) / 25",4 Bytes,0x671673C,0x617CAAC
+"隊員技能槽(非戰鬥中) / 26",4 Bytes,0x671676C,0x617CADC
+"隊員技能槽(非戰鬥中) / 27",4 Bytes,0x671679C,0x617CB0C
+"隊員技能槽(非戰鬥中) / 28",4 Bytes,0x67167CC,0x617CB3C
+"隊員技能槽(非戰鬥中) / 29",4 Bytes,0x67167FC,0x617CB6C
+"隊員技能槽(非戰鬥中) / 30",4 Bytes,0x671682C,0x617CB9C
+"隊員技能槽(非戰鬥中) / 31",4 Bytes,0x671685C,0x617CBCC
+"隊員技能槽(非戰鬥中) / 32",4 Bytes,0x671688C,0x617CBFC
+"隊員技能槽(非戰鬥中) / 33",4 Bytes,0x67168BC,0x617CC2C
+"隊員技能槽(非戰鬥中) / 34",4 Bytes,0x67168EC,0x617CC5C
+"隊員技能槽(非戰鬥中) / 35",4 Bytes,0x671691C,0x617CC8C
+"隊員技能槽(非戰鬥中) / 36",4 Bytes,0x671694C,0x617CCBC
+"隊員技能槽(非戰鬥中) / 37",4 Bytes,0x671697C,0x617CCEC
+"隊員技能槽(非戰鬥中) / 38",4 Bytes,0x67169AC,0x617CD1C
+"隊員技能槽(非戰鬥中) / 39",4 Bytes,0x67169DC,0x617CD4C
+"隊員技能槽(非戰鬥中) / 40",4 Bytes,0x6716A0C,0x617CD7C
+"隊員技能槽(非戰鬥中) / 41",4 Bytes,0x6716A3C,0x617CDAC
+"隊員技能槽(非戰鬥中) / 42",4 Bytes,0x6716A6C,0x617CDDC
+"隊員技能槽(非戰鬥中) / 43",4 Bytes,0x6716A9C,0x617CE0C
+"隊員技能槽(非戰鬥中) / 44",4 Bytes,0x6716ACC,0x617CE3C
+"隊員技能槽(非戰鬥中) / 45",4 Bytes,0x6716AFC,0x617CE6C
+"隊員技能槽(非戰鬥中) / 46",4 Bytes,0x6716B2C,0x617CE9C
+"隊員技能槽(非戰鬥中) / 47",4 Bytes,0x6716B5C,0x617CECC
+"隊員技能槽(非戰鬥中) / 48",4 Bytes,0x6716B8C,0x617CEFC
+"隊員技能槽(非戰鬥中) / 49",4 Bytes,0x6716BBC,0x617CF2C
+"隊員技能槽(非戰鬥中) / 50",4 Bytes,0x6716BEC,0x617CF5C
+"隊員技能槽(非戰鬥中) / 51",4 Bytes,0x6716C1C,0x617CF8C
+"隊員技能槽(非戰鬥中) / 52",4 Bytes,0x6716C4C,0x617CFBC
+"隊員技能槽(非戰鬥中) / 53",4 Bytes,0x6716C7C,0x617CFEC
+"隊員技能槽(非戰鬥中) / 54",4 Bytes,0x6716CAC,0x617D01C
+"隊員技能槽(非戰鬥中) / 55",4 Bytes,0x6716CDC,0x617D04C
+"隊員技能槽(非戰鬥中) / 56",4 Bytes,0x6716D0C,0x617D07C
+"隊員技能槽(非戰鬥中) / 57",4 Bytes,0x6716D3C,0x617D0AC
+"隊員技能槽(非戰鬥中) / 58",4 Bytes,0x6716D6C,0x617D0DC
+"隊員技能槽(非戰鬥中) / 59",4 Bytes,0x6716D9C,0x617D10C
+"隊員技能槽(非戰鬥中) / 60",4 Bytes,0x6716DCC,0x617D13C
+"隊員技能槽(非戰鬥中) / 61",4 Bytes,0x6716DFC,0x617D16C
+"隊員技能槽(非戰鬥中) / 62",4 Bytes,0x6716E2C,0x617D19C
+"隊員技能槽(非戰鬥中) / 63",4 Bytes,0x6716E5C,0x617D1CC
+"隊員技能槽(非戰鬥中) / 64",4 Bytes,0x6716E8C,0x617D1FC
+"隊員技能槽(非戰鬥中) / 65",4 Bytes,0x6716EBC,0x617D22C
+"隊員技能槽(非戰鬥中) / 66",4 Bytes,0x6716EEC,0x617D25C
+"隊員技能槽(非戰鬥中) / 67",4 Bytes,0x6716F1C,0x617D28C
+"隊員技能槽(非戰鬥中) / 68",4 Bytes,0x6716F4C,0x617D2BC
+"隊員技能槽(非戰鬥中) / 69",4 Bytes,0x6716F7C,0x617D2EC
+"隊員技能槽(非戰鬥中) / 70",4 Bytes,0x6716FAC,0x617D31C
+"隊員技能槽(非戰鬥中) / 71",4 Bytes,0x6716FDC,0x617D34C
+"隊員技能槽(非戰鬥中) / 72",4 Bytes,0x671700C,0x617D37C
+"隊員技能槽(非戰鬥中) / 73",4 Bytes,0x671703C,0x617D3AC
+"隊員技能槽(非戰鬥中) / 74",4 Bytes,0x671706C,0x617D3DC
+"隊員技能槽(非戰鬥中) / 75",4 Bytes,0x671709C,0x617D40C
+"隊員技能槽(非戰鬥中) / 76",4 Bytes,0x67170CC,0x617D43C
+"隊員技能槽(非戰鬥中) / 77",4 Bytes,0x67170FC,0x617D46C
+"隊員技能槽(非戰鬥中) / 78",4 Bytes,0x671712C,0x617D49C
+"隊員技能槽(非戰鬥中) / 79",4 Bytes,0x671715C,0x617D4CC
+"隊員技能槽(非戰鬥中) / 80",4 Bytes,0x671718C,0x617D4FC
+"隊員技能槽(非戰鬥中) / 81",4 Bytes,0x67171BC,0x617D52C
+"隊員技能槽(非戰鬥中) / 82",4 Bytes,0x67171EC,0x617D55C
+"隊員技能槽(非戰鬥中) / 83",4 Bytes,0x671721C,0x617D58C
+"隊員技能槽(非戰鬥中) / 84",4 Bytes,0x671724C,0x617D5BC
+"隊員技能槽(非戰鬥中) / 85",4 Bytes,0x671727C,0x617D5EC
+"隊員技能槽(非戰鬥中) / 86",4 Bytes,0x67172AC,0x617D61C
+"隊員技能槽(非戰鬥中) / 87",4 Bytes,0x67172DC,0x617D64C
+"隊員技能槽(非戰鬥中) / 88",4 Bytes,0x671730C,0x617D67C
+"隊員技能槽(非戰鬥中) / 89",4 Bytes,0x671733C,0x617D6AC
+"隊員技能槽(非戰鬥中) / 90",4 Bytes,0x671736C,0x617D6DC
+"隊員技能槽(非戰鬥中) / 91",4 Bytes,0x671739C,0x617D70C
+"隊員技能槽(非戰鬥中) / 92",4 Bytes,0x67173CC,0x617D73C
+"隊員技能槽(非戰鬥中) / 93",4 Bytes,0x67173FC,0x617D76C
+"隊員技能槽(非戰鬥中) / 94",4 Bytes,0x671742C,0x617D79C
+"隊員技能槽(非戰鬥中) / 95",4 Bytes,0x671745C,0x617D7CC
+"隊員技能槽(非戰鬥中) / 96",4 Bytes,0x671748C,0x617D7FC
+"隊員技能槽(非戰鬥中) / 97",4 Bytes,0x67174BC,0x617D82C
+"隊員技能槽(非戰鬥中) / 98",4 Bytes,0x67174EC,0x617D85C
+"隊員技能槽(非戰鬥中) / 99",4 Bytes,0x671751C,0x617D88C
+"隊員技能槽(非戰鬥中) / 100",4 Bytes,0x671754C,0x617D8BC
+"隊員技能槽(非戰鬥中) / 1",4 Bytes,0x671757C,0x617D8EC
+"隊員技能槽(非戰鬥中) / 2",4 Bytes,0x67175AC,0x617D91C
+"隊員技能槽(非戰鬥中) / 3",4 Bytes,0x67175DC,0x617D94C
+"隊員技能槽(非戰鬥中) / 4",4 Bytes,0x671760C,0x617D97C
+"隊員技能槽(非戰鬥中) / 5",4 Bytes,0x671763C,0x617D9AC
+"隊員技能槽(非戰鬥中) / 6",4 Bytes,0x671766C,0x617D9DC
+"隊員技能槽(非戰鬥中) / 7",4 Bytes,0x671769C,0x617DA0C
+"隊員技能槽(非戰鬥中) / 8",4 Bytes,0x67176CC,0x617DA3C
+"隊員技能槽(非戰鬥中) / 9",4 Bytes,0x67176FC,0x617DA6C
+"隊員技能槽(非戰鬥中) / 10",4 Bytes,0x671772C,0x617DA9C
+"隊員技能槽(非戰鬥中) / 11",4 Bytes,0x671775C,0x617DACC
+"隊員技能槽(非戰鬥中) / 12",4 Bytes,0x671778C,0x617DAFC
+"隊員技能槽(非戰鬥中) / 13",4 Bytes,0x67177BC,0x617DB2C
+"隊員技能槽(非戰鬥中) / 14",4 Bytes,0x67177EC,0x617DB5C
+"隊員技能槽(非戰鬥中) / 15",4 Bytes,0x671781C,0x617DB8C
+"隊員技能槽(非戰鬥中) / 16",4 Bytes,0x671784C,0x617DBBC
+"隊員技能槽(非戰鬥中) / 17",4 Bytes,0x671787C,0x617DBEC
+"隊員技能槽(非戰鬥中) / 18",4 Bytes,0x67178AC,0x617DC1C
+"隊員技能槽(非戰鬥中) / 19",4 Bytes,0x67178DC,0x617DC4C
+"隊員技能槽(非戰鬥中) / 20",4 Bytes,0x671790C,0x617DC7C
+"隊員技能槽(非戰鬥中) / 21",4 Bytes,0x671793C,0x617DCAC
+"隊員技能槽(非戰鬥中) / 22",4 Bytes,0x671796C,0x617DCDC
+"隊員技能槽(非戰鬥中) / 23",4 Bytes,0x671799C,0x617DD0C
+"隊員技能槽(非戰鬥中) / 24",4 Bytes,0x67179CC,0x617DD3C
+"隊員技能槽(非戰鬥中) / 25",4 Bytes,0x67179FC,0x617DD6C
+"隊員技能槽(非戰鬥中) / 26",4 Bytes,0x6717A2C,0x617DD9C
+"隊員技能槽(非戰鬥中) / 27",4 Bytes,0x6717A5C,0x617DDCC
+"隊員技能槽(非戰鬥中) / 28",4 Bytes,0x6717A8C,0x617DDFC
+"隊員技能槽(非戰鬥中) / 29",4 Bytes,0x6717ABC,0x617DE2C
+"隊員技能槽(非戰鬥中) / 30",4 Bytes,0x6717AEC,0x617DE5C
+"隊員技能槽(非戰鬥中) / 31",4 Bytes,0x6717B1C,0x617DE8C
+"隊員技能槽(非戰鬥中) / 32",4 Bytes,0x6717B4C,0x617DEBC
+"隊員技能槽(非戰鬥中) / 33",4 Bytes,0x6717B7C,0x617DEEC
+"隊員技能槽(非戰鬥中) / 34",4 Bytes,0x6717BAC,0x617DF1C
+"隊員技能槽(非戰鬥中) / 35",4 Bytes,0x6717BDC,0x617DF4C
+"隊員技能槽(非戰鬥中) / 36",4 Bytes,0x6717C0C,0x617DF7C
+"隊員技能槽(非戰鬥中) / 37",4 Bytes,0x6717C3C,0x617DFAC
+"隊員技能槽(非戰鬥中) / 38",4 Bytes,0x6717C6C,0x617DFDC
+"隊員技能槽(非戰鬥中) / 39",4 Bytes,0x6717C9C,0x617E00C
+"隊員技能槽(非戰鬥中) / 40",4 Bytes,0x6717CCC,0x617E03C
+"隊員技能槽(非戰鬥中) / 41",4 Bytes,0x6717CFC,0x617E06C
+"隊員技能槽(非戰鬥中) / 42",4 Bytes,0x6717D2C,0x617E09C
+"隊員技能槽(非戰鬥中) / 43",4 Bytes,0x6717D5C,0x617E0CC
+"隊員技能槽(非戰鬥中) / 44",4 Bytes,0x6717D8C,0x617E0FC
+"隊員技能槽(非戰鬥中) / 45",4 Bytes,0x6717DBC,0x617E12C
+"隊員技能槽(非戰鬥中) / 46",4 Bytes,0x6717DEC,0x617E15C
+"隊員技能槽(非戰鬥中) / 47",4 Bytes,0x6717E1C,0x617E18C
+"隊員技能槽(非戰鬥中) / 48",4 Bytes,0x6717E4C,0x617E1BC
+"隊員技能槽(非戰鬥中) / 49",4 Bytes,0x6717E7C,0x617E1EC
+"隊員技能槽(非戰鬥中) / 50",4 Bytes,0x6717EAC,0x617E21C
+"隊員技能槽(非戰鬥中) / 51",4 Bytes,0x6717EDC,0x617E24C
+"隊員技能槽(非戰鬥中) / 52",4 Bytes,0x6717F0C,0x617E27C
+"隊員技能槽(非戰鬥中) / 53",4 Bytes,0x6717F3C,0x617E2AC
+"隊員技能槽(非戰鬥中) / 54",4 Bytes,0x6717F6C,0x617E2DC
+"隊員技能槽(非戰鬥中) / 55",4 Bytes,0x6717F9C,0x617E30C
+"隊員技能槽(非戰鬥中) / 56",4 Bytes,0x6717FCC,0x617E33C
+"隊員技能槽(非戰鬥中) / 57",4 Bytes,0x6717FFC,0x617E36C
+"隊員技能槽(非戰鬥中) / 58",4 Bytes,0x671802C,0x617E39C
+"隊員技能槽(非戰鬥中) / 59",4 Bytes,0x671805C,0x617E3CC
+"隊員技能槽(非戰鬥中) / 60",4 Bytes,0x671808C,0x617E3FC
+"隊員技能槽(非戰鬥中) / 61",4 Bytes,0x67180BC,0x617E42C
+"隊員技能槽(非戰鬥中) / 62",4 Bytes,0x67180EC,0x617E45C
+"隊員技能槽(非戰鬥中) / 63",4 Bytes,0x671811C,0x617E48C
+"隊員技能槽(非戰鬥中) / 64",4 Bytes,0x671814C,0x617E4BC
+"隊員技能槽(非戰鬥中) / 65",4 Bytes,0x671817C,0x617E4EC
+"隊員技能槽(非戰鬥中) / 66",4 Bytes,0x67181AC,0x617E51C
+"隊員技能槽(非戰鬥中) / 67",4 Bytes,0x67181DC,0x617E54C
+"隊員技能槽(非戰鬥中) / 68",4 Bytes,0x671820C,0x617E57C
+"隊員技能槽(非戰鬥中) / 69",4 Bytes,0x671823C,0x617E5AC
+"隊員技能槽(非戰鬥中) / 70",4 Bytes,0x671826C,0x617E5DC
+"隊員技能槽(非戰鬥中) / 71",4 Bytes,0x671829C,0x617E60C
+"隊員技能槽(非戰鬥中) / 72",4 Bytes,0x67182CC,0x617E63C
+"隊員技能槽(非戰鬥中) / 73",4 Bytes,0x67182FC,0x617E66C
+"隊員技能槽(非戰鬥中) / 74",4 Bytes,0x671832C,0x617E69C
+"隊員技能槽(非戰鬥中) / 75",4 Bytes,0x671835C,0x617E6CC
+"隊員技能槽(非戰鬥中) / 76",4 Bytes,0x671838C,0x617E6FC
+"隊員技能槽(非戰鬥中) / 77",4 Bytes,0x67183BC,0x617E72C
+"隊員技能槽(非戰鬥中) / 78",4 Bytes,0x67183EC,0x617E75C
+"隊員技能槽(非戰鬥中) / 79",4 Bytes,0x671841C,0x617E78C
+"隊員技能槽(非戰鬥中) / 80",4 Bytes,0x671844C,0x617E7BC
+"隊員技能槽(非戰鬥中) / 81",4 Bytes,0x671847C,0x617E7EC
+"隊員技能槽(非戰鬥中) / 82",4 Bytes,0x67184AC,0x617E81C
+"隊員技能槽(非戰鬥中) / 83",4 Bytes,0x67184DC,0x617E84C
+"隊員技能槽(非戰鬥中) / 84",4 Bytes,0x671850C,0x617E87C
+"隊員技能槽(非戰鬥中) / 85",4 Bytes,0x671853C,0x617E8AC
+"隊員技能槽(非戰鬥中) / 86",4 Bytes,0x671856C,0x617E8DC
+"隊員技能槽(非戰鬥中) / 87",4 Bytes,0x671859C,0x617E90C
+"隊員技能槽(非戰鬥中) / 88",4 Bytes,0x67185CC,0x617E93C
+"隊員技能槽(非戰鬥中) / 89",4 Bytes,0x67185FC,0x617E96C
+"隊員技能槽(非戰鬥中) / 90",4 Bytes,0x671862C,0x617E99C
+"隊員技能槽(非戰鬥中) / 91",4 Bytes,0x671865C,0x617E9CC
+"隊員技能槽(非戰鬥中) / 92",4 Bytes,0x671868C,0x617E9FC
+"隊員技能槽(非戰鬥中) / 93",4 Bytes,0x67186BC,0x617EA2C
+"隊員技能槽(非戰鬥中) / 94",4 Bytes,0x67186EC,0x617EA5C
+"隊員技能槽(非戰鬥中) / 95",4 Bytes,0x671871C,0x617EA8C
+"隊員技能槽(非戰鬥中) / 96",4 Bytes,0x671874C,0x617EABC
+"隊員技能槽(非戰鬥中) / 97",4 Bytes,0x671877C,0x617EAEC
+"隊員技能槽(非戰鬥中) / 98",4 Bytes,0x67187AC,0x617EB1C
+"隊員技能槽(非戰鬥中) / 99",4 Bytes,0x67187DC,0x617EB4C
+"隊員技能槽(非戰鬥中) / 100",4 Bytes,0x671880C,0x617EB7C
+"隊員技能槽(非戰鬥中) / 1",4 Bytes,0x671883C,0x617EBAC
+"隊員技能槽(非戰鬥中) / 2",4 Bytes,0x671886C,0x617EBDC
+"隊員技能槽(非戰鬥中) / 3",4 Bytes,0x671889C,0x617EC0C
+"隊員技能槽(非戰鬥中) / 4",4 Bytes,0x67188CC,0x617EC3C
+"隊員技能槽(非戰鬥中) / 5",4 Bytes,0x67188FC,0x617EC6C
+"隊員技能槽(非戰鬥中) / 6",4 Bytes,0x671892C,0x617EC9C
+"隊員技能槽(非戰鬥中) / 7",4 Bytes,0x671895C,0x617ECCC
+"隊員技能槽(非戰鬥中) / 8",4 Bytes,0x671898C,0x617ECFC
+"隊員技能槽(非戰鬥中) / 9",4 Bytes,0x67189BC,0x617ED2C
+"隊員技能槽(非戰鬥中) / 10",4 Bytes,0x67189EC,0x617ED5C
+"隊員技能槽(非戰鬥中) / 11",4 Bytes,0x6718A1C,0x617ED8C
+"隊員技能槽(非戰鬥中) / 12",4 Bytes,0x6718A4C,0x617EDBC
+"隊員技能槽(非戰鬥中) / 13",4 Bytes,0x6718A7C,0x617EDEC
+"隊員技能槽(非戰鬥中) / 14",4 Bytes,0x6718AAC,0x617EE1C
+"隊員技能槽(非戰鬥中) / 15",4 Bytes,0x6718ADC,0x617EE4C
+"隊員技能槽(非戰鬥中) / 16",4 Bytes,0x6718B0C,0x617EE7C
+"隊員技能槽(非戰鬥中) / 17",4 Bytes,0x6718B3C,0x617EEAC
+"隊員技能槽(非戰鬥中) / 18",4 Bytes,0x6718B6C,0x617EEDC
+"隊員技能槽(非戰鬥中) / 19",4 Bytes,0x6718B9C,0x617EF0C
+"隊員技能槽(非戰鬥中) / 20",4 Bytes,0x6718BCC,0x617EF3C
+"隊員技能槽(非戰鬥中) / 21",4 Bytes,0x6718BFC,0x617EF6C
+"隊員技能槽(非戰鬥中) / 22",4 Bytes,0x6718C2C,0x617EF9C
+"隊員技能槽(非戰鬥中) / 23",4 Bytes,0x6718C5C,0x617EFCC
+"隊員技能槽(非戰鬥中) / 24",4 Bytes,0x6718C8C,0x617EFFC
+"隊員技能槽(非戰鬥中) / 25",4 Bytes,0x6718CBC,0x617F02C
+"隊員技能槽(非戰鬥中) / 26",4 Bytes,0x6718CEC,0x617F05C
+"隊員技能槽(非戰鬥中) / 27",4 Bytes,0x6718D1C,0x617F08C
+"隊員技能槽(非戰鬥中) / 28",4 Bytes,0x6718D4C,0x617F0BC
+"隊員技能槽(非戰鬥中) / 29",4 Bytes,0x6718D7C,0x617F0EC
+"隊員技能槽(非戰鬥中) / 30",4 Bytes,0x6718DAC,0x617F11C
+"隊員技能槽(非戰鬥中) / 31",4 Bytes,0x6718DDC,0x617F14C
+"隊員技能槽(非戰鬥中) / 32",4 Bytes,0x6718E0C,0x617F17C
+"隊員技能槽(非戰鬥中) / 33",4 Bytes,0x6718E3C,0x617F1AC
+"隊員技能槽(非戰鬥中) / 34",4 Bytes,0x6718E6C,0x617F1DC
+"隊員技能槽(非戰鬥中) / 35",4 Bytes,0x6718E9C,0x617F20C
+"隊員技能槽(非戰鬥中) / 36",4 Bytes,0x6718ECC,0x617F23C
+"隊員技能槽(非戰鬥中) / 37",4 Bytes,0x6718EFC,0x617F26C
+"隊員技能槽(非戰鬥中) / 38",4 Bytes,0x6718F2C,0x617F29C
+"隊員技能槽(非戰鬥中) / 39",4 Bytes,0x6718F5C,0x617F2CC
+"隊員技能槽(非戰鬥中) / 40",4 Bytes,0x6718F8C,0x617F2FC
+"隊員技能槽(非戰鬥中) / 41",4 Bytes,0x6718FBC,0x617F32C
+"隊員技能槽(非戰鬥中) / 42",4 Bytes,0x6718FEC,0x617F35C
+"隊員技能槽(非戰鬥中) / 43",4 Bytes,0x671901C,0x617F38C
+"隊員技能槽(非戰鬥中) / 44",4 Bytes,0x671904C,0x617F3BC
+"隊員技能槽(非戰鬥中) / 45",4 Bytes,0x671907C,0x617F3EC
+"隊員技能槽(非戰鬥中) / 46",4 Bytes,0x67190AC,0x617F41C
+"隊員技能槽(非戰鬥中) / 47",4 Bytes,0x67190DC,0x617F44C
+"隊員技能槽(非戰鬥中) / 48",4 Bytes,0x671910C,0x617F47C
+"隊員技能槽(非戰鬥中) / 49",4 Bytes,0x671913C,0x617F4AC
+"隊員技能槽(非戰鬥中) / 50",4 Bytes,0x671916C,0x617F4DC
+"隊員技能槽(非戰鬥中) / 51",4 Bytes,0x671919C,0x617F50C
+"隊員技能槽(非戰鬥中) / 52",4 Bytes,0x67191CC,0x617F53C
+"隊員技能槽(非戰鬥中) / 53",4 Bytes,0x67191FC,0x617F56C
+"隊員技能槽(非戰鬥中) / 54",4 Bytes,0x671922C,0x617F59C
+"隊員技能槽(非戰鬥中) / 55",4 Bytes,0x671925C,0x617F5CC
+"隊員技能槽(非戰鬥中) / 56",4 Bytes,0x671928C,0x617F5FC
+"隊員技能槽(非戰鬥中) / 57",4 Bytes,0x67192BC,0x617F62C
+"隊員技能槽(非戰鬥中) / 58",4 Bytes,0x67192EC,0x617F65C
+"隊員技能槽(非戰鬥中) / 59",4 Bytes,0x671931C,0x617F68C
+"隊員技能槽(非戰鬥中) / 60",4 Bytes,0x671934C,0x617F6BC
+"隊員技能槽(非戰鬥中) / 61",4 Bytes,0x671937C,0x617F6EC
+"隊員技能槽(非戰鬥中) / 62",4 Bytes,0x67193AC,0x617F71C
+"隊員技能槽(非戰鬥中) / 63",4 Bytes,0x67193DC,0x617F74C
+"隊員技能槽(非戰鬥中) / 64",4 Bytes,0x671940C,0x617F77C
+"隊員技能槽(非戰鬥中) / 65",4 Bytes,0x671943C,0x617F7AC
+"隊員技能槽(非戰鬥中) / 66",4 Bytes,0x671946C,0x617F7DC
+"隊員技能槽(非戰鬥中) / 67",4 Bytes,0x671949C,0x617F80C
+"隊員技能槽(非戰鬥中) / 68",4 Bytes,0x67194CC,0x617F83C
+"隊員技能槽(非戰鬥中) / 69",4 Bytes,0x67194FC,0x617F86C
+"隊員技能槽(非戰鬥中) / 70",4 Bytes,0x671952C,0x617F89C
+"隊員技能槽(非戰鬥中) / 71",4 Bytes,0x671955C,0x617F8CC
+"隊員技能槽(非戰鬥中) / 72",4 Bytes,0x671958C,0x617F8FC
+"隊員技能槽(非戰鬥中) / 73",4 Bytes,0x67195BC,0x617F92C
+"隊員技能槽(非戰鬥中) / 74",4 Bytes,0x67195EC,0x617F95C
+"隊員技能槽(非戰鬥中) / 75",4 Bytes,0x671961C,0x617F98C
+"隊員技能槽(非戰鬥中) / 76",4 Bytes,0x671964C,0x617F9BC
+"隊員技能槽(非戰鬥中) / 77",4 Bytes,0x671967C,0x617F9EC
+"隊員技能槽(非戰鬥中) / 78",4 Bytes,0x67196AC,0x617FA1C
+"隊員技能槽(非戰鬥中) / 79",4 Bytes,0x67196DC,0x617FA4C
+"隊員技能槽(非戰鬥中) / 80",4 Bytes,0x671970C,0x617FA7C
+"隊員技能槽(非戰鬥中) / 81",4 Bytes,0x671973C,0x617FAAC
+"隊員技能槽(非戰鬥中) / 82",4 Bytes,0x671976C,0x617FADC
+"隊員技能槽(非戰鬥中) / 83",4 Bytes,0x671979C,0x617FB0C
+"隊員技能槽(非戰鬥中) / 84",4 Bytes,0x67197CC,0x617FB3C
+"隊員技能槽(非戰鬥中) / 85",4 Bytes,0x67197FC,0x617FB6C
+"隊員技能槽(非戰鬥中) / 86",4 Bytes,0x671982C,0x617FB9C
+"隊員技能槽(非戰鬥中) / 87",4 Bytes,0x671985C,0x617FBCC
+"隊員技能槽(非戰鬥中) / 88",4 Bytes,0x671988C,0x617FBFC
+"隊員技能槽(非戰鬥中) / 89",4 Bytes,0x67198BC,0x617FC2C
+"隊員技能槽(非戰鬥中) / 90",4 Bytes,0x67198EC,0x617FC5C
+"隊員技能槽(非戰鬥中) / 91",4 Bytes,0x671991C,0x617FC8C
+"隊員技能槽(非戰鬥中) / 92",4 Bytes,0x671994C,0x617FCBC
+"隊員技能槽(非戰鬥中) / 93",4 Bytes,0x671997C,0x617FCEC
+"隊員技能槽(非戰鬥中) / 94",4 Bytes,0x67199AC,0x617FD1C
+"隊員技能槽(非戰鬥中) / 95",4 Bytes,0x67199DC,0x617FD4C
+"隊員技能槽(非戰鬥中) / 96",4 Bytes,0x6719A0C,0x617FD7C
+"隊員技能槽(非戰鬥中) / 97",4 Bytes,0x6719A3C,0x617FDAC
+"隊員技能槽(非戰鬥中) / 98",4 Bytes,0x6719A6C,0x617FDDC
+"隊員技能槽(非戰鬥中) / 99",4 Bytes,0x6719A9C,0x617FE0C
+"隊員技能槽(非戰鬥中) / 100",4 Bytes,0x6719ACC,0x617FE3C
+"隊員技能槽(非戰鬥中) / 1",4 Bytes,0x6719AFC,0x617FE6C
+"隊員技能槽(非戰鬥中) / 2",4 Bytes,0x6719B2C,0x617FE9C
+"隊員技能槽(非戰鬥中) / 3",4 Bytes,0x6719B5C,0x617FECC
+"隊員技能槽(非戰鬥中) / 4",4 Bytes,0x6719B8C,0x617FEFC
+"隊員技能槽(非戰鬥中) / 5",4 Bytes,0x6719BBC,0x617FF2C
+"隊員技能槽(非戰鬥中) / 6",4 Bytes,0x6719BEC,0x617FF5C
+"隊員技能槽(非戰鬥中) / 7",4 Bytes,0x6719C1C,0x617FF8C
+"隊員技能槽(非戰鬥中) / 8",4 Bytes,0x6719C4C,0x617FFBC
+"隊員技能槽(非戰鬥中) / 9",4 Bytes,0x6719C7C,0x617FFEC
+"隊員技能槽(非戰鬥中) / 10",4 Bytes,0x6719CAC,0x618001C
+"隊員技能槽(非戰鬥中) / 11",4 Bytes,0x6719CDC,0x618004C
+"隊員技能槽(非戰鬥中) / 12",4 Bytes,0x6719D0C,0x618007C
+"隊員技能槽(非戰鬥中) / 13",4 Bytes,0x6719D3C,0x61800AC
+"隊員技能槽(非戰鬥中) / 14",4 Bytes,0x6719D6C,0x61800DC
+"隊員技能槽(非戰鬥中) / 15",4 Bytes,0x6719D9C,0x618010C
+"隊員技能槽(非戰鬥中) / 16",4 Bytes,0x6719DCC,0x618013C
+"隊員技能槽(非戰鬥中) / 17",4 Bytes,0x6719DFC,0x618016C
+"隊員技能槽(非戰鬥中) / 18",4 Bytes,0x6719E2C,0x618019C
+"隊員技能槽(非戰鬥中) / 19",4 Bytes,0x6719E5C,0x61801CC
+"隊員技能槽(非戰鬥中) / 20",4 Bytes,0x6719E8C,0x61801FC
+"隊員技能槽(非戰鬥中) / 21",4 Bytes,0x6719EBC,0x618022C
+"隊員技能槽(非戰鬥中) / 22",4 Bytes,0x6719EEC,0x618025C
+"隊員技能槽(非戰鬥中) / 23",4 Bytes,0x6719F1C,0x618028C
+"隊員技能槽(非戰鬥中) / 24",4 Bytes,0x6719F4C,0x61802BC
+"隊員技能槽(非戰鬥中) / 25",4 Bytes,0x6719F7C,0x61802EC
+"隊員技能槽(非戰鬥中) / 26",4 Bytes,0x6719FAC,0x618031C
+"隊員技能槽(非戰鬥中) / 27",4 Bytes,0x6719FDC,0x618034C
+"隊員技能槽(非戰鬥中) / 28",4 Bytes,0x671A00C,0x618037C
+"隊員技能槽(非戰鬥中) / 29",4 Bytes,0x671A03C,0x61803AC
+"隊員技能槽(非戰鬥中) / 30",4 Bytes,0x671A06C,0x61803DC
+"隊員技能槽(非戰鬥中) / 31",4 Bytes,0x671A09C,0x618040C
+"隊員技能槽(非戰鬥中) / 32",4 Bytes,0x671A0CC,0x618043C
+"隊員技能槽(非戰鬥中) / 33",4 Bytes,0x671A0FC,0x618046C
+"隊員技能槽(非戰鬥中) / 34",4 Bytes,0x671A12C,0x618049C
+"隊員技能槽(非戰鬥中) / 35",4 Bytes,0x671A15C,0x61804CC
+"隊員技能槽(非戰鬥中) / 36",4 Bytes,0x671A18C,0x61804FC
+"隊員技能槽(非戰鬥中) / 37",4 Bytes,0x671A1BC,0x618052C
+"隊員技能槽(非戰鬥中) / 38",4 Bytes,0x671A1EC,0x618055C
+"隊員技能槽(非戰鬥中) / 39",4 Bytes,0x671A21C,0x618058C
+"隊員技能槽(非戰鬥中) / 40",4 Bytes,0x671A24C,0x61805BC
+"隊員技能槽(非戰鬥中) / 41",4 Bytes,0x671A27C,0x61805EC
+"隊員技能槽(非戰鬥中) / 42",4 Bytes,0x671A2AC,0x618061C
+"隊員技能槽(非戰鬥中) / 43",4 Bytes,0x671A2DC,0x618064C
+"隊員技能槽(非戰鬥中) / 44",4 Bytes,0x671A30C,0x618067C
+"隊員技能槽(非戰鬥中) / 45",4 Bytes,0x671A33C,0x61806AC
+"隊員技能槽(非戰鬥中) / 46",4 Bytes,0x671A36C,0x61806DC
+"隊員技能槽(非戰鬥中) / 47",4 Bytes,0x671A39C,0x618070C
+"隊員技能槽(非戰鬥中) / 48",4 Bytes,0x671A3CC,0x618073C
+"隊員技能槽(非戰鬥中) / 49",4 Bytes,0x671A3FC,0x618076C
+"隊員技能槽(非戰鬥中) / 50",4 Bytes,0x671A42C,0x618079C
+"隊員技能槽(非戰鬥中) / 51",4 Bytes,0x671A45C,0x61807CC
+"隊員技能槽(非戰鬥中) / 52",4 Bytes,0x671A48C,0x61807FC
+"隊員技能槽(非戰鬥中) / 53",4 Bytes,0x671A4BC,0x618082C
+"隊員技能槽(非戰鬥中) / 54",4 Bytes,0x671A4EC,0x618085C
+"隊員技能槽(非戰鬥中) / 55",4 Bytes,0x671A51C,0x618088C
+"隊員技能槽(非戰鬥中) / 56",4 Bytes,0x671A54C,0x61808BC
+"隊員技能槽(非戰鬥中) / 57",4 Bytes,0x671A57C,0x61808EC
+"隊員技能槽(非戰鬥中) / 58",4 Bytes,0x671A5AC,0x618091C
+"隊員技能槽(非戰鬥中) / 59",4 Bytes,0x671A5DC,0x618094C
+"隊員技能槽(非戰鬥中) / 60",4 Bytes,0x671A60C,0x618097C
+"隊員技能槽(非戰鬥中) / 61",4 Bytes,0x671A63C,0x61809AC
+"隊員技能槽(非戰鬥中) / 62",4 Bytes,0x671A66C,0x61809DC
+"隊員技能槽(非戰鬥中) / 63",4 Bytes,0x671A69C,0x6180A0C
+"隊員技能槽(非戰鬥中) / 64",4 Bytes,0x671A6CC,0x6180A3C
+"隊員技能槽(非戰鬥中) / 65",4 Bytes,0x671A6FC,0x6180A6C
+"隊員技能槽(非戰鬥中) / 66",4 Bytes,0x671A72C,0x6180A9C
+"隊員技能槽(非戰鬥中) / 67",4 Bytes,0x671A75C,0x6180ACC
+"隊員技能槽(非戰鬥中) / 68",4 Bytes,0x671A78C,0x6180AFC
+"隊員技能槽(非戰鬥中) / 69",4 Bytes,0x671A7BC,0x6180B2C
+"隊員技能槽(非戰鬥中) / 70",4 Bytes,0x671A7EC,0x6180B5C
+"隊員技能槽(非戰鬥中) / 71",4 Bytes,0x671A81C,0x6180B8C
+"隊員技能槽(非戰鬥中) / 72",4 Bytes,0x671A84C,0x6180BBC
+"隊員技能槽(非戰鬥中) / 73",4 Bytes,0x671A87C,0x6180BEC
+"隊員技能槽(非戰鬥中) / 74",4 Bytes,0x671A8AC,0x6180C1C
+"隊員技能槽(非戰鬥中) / 75",4 Bytes,0x671A8DC,0x6180C4C
+"隊員技能槽(非戰鬥中) / 76",4 Bytes,0x671A90C,0x6180C7C
+"隊員技能槽(非戰鬥中) / 77",4 Bytes,0x671A93C,0x6180CAC
+"隊員技能槽(非戰鬥中) / 78",4 Bytes,0x671A96C,0x6180CDC
+"隊員技能槽(非戰鬥中) / 79",4 Bytes,0x671A99C,0x6180D0C
+"隊員技能槽(非戰鬥中) / 80",4 Bytes,0x671A9CC,0x6180D3C
+"隊員技能槽(非戰鬥中) / 81",4 Bytes,0x671A9FC,0x6180D6C
+"隊員技能槽(非戰鬥中) / 82",4 Bytes,0x671AA2C,0x6180D9C
+"隊員技能槽(非戰鬥中) / 83",4 Bytes,0x671AA5C,0x6180DCC
+"隊員技能槽(非戰鬥中) / 84",4 Bytes,0x671AA8C,0x6180DFC
+"隊員技能槽(非戰鬥中) / 85",4 Bytes,0x671AABC,0x6180E2C
+"隊員技能槽(非戰鬥中) / 86",4 Bytes,0x671AAEC,0x6180E5C
+"隊員技能槽(非戰鬥中) / 87",4 Bytes,0x671AB1C,0x6180E8C
+"隊員技能槽(非戰鬥中) / 88",4 Bytes,0x671AB4C,0x6180EBC
+"隊員技能槽(非戰鬥中) / 89",4 Bytes,0x671AB7C,0x6180EEC
+"隊員技能槽(非戰鬥中) / 90",4 Bytes,0x671ABAC,0x6180F1C
+"隊員技能槽(非戰鬥中) / 91",4 Bytes,0x671ABDC,0x6180F4C
+"隊員技能槽(非戰鬥中) / 92",4 Bytes,0x671AC0C,0x6180F7C
+"隊員技能槽(非戰鬥中) / 93",4 Bytes,0x671AC3C,0x6180FAC
+"隊員技能槽(非戰鬥中) / 94",4 Bytes,0x671AC6C,0x6180FDC
+"隊員技能槽(非戰鬥中) / 95",4 Bytes,0x671AC9C,0x618100C
+"隊員技能槽(非戰鬥中) / 96",4 Bytes,0x671ACCC,0x618103C
+"隊員技能槽(非戰鬥中) / 97",4 Bytes,0x671ACFC,0x618106C
+"隊員技能槽(非戰鬥中) / 98",4 Bytes,0x671AD2C,0x618109C
+"隊員技能槽(非戰鬥中) / 99",4 Bytes,0x671AD5C,0x61810CC
+"隊員技能槽(非戰鬥中) / 100",4 Bytes,0x671AD8C,0x61810FC
+"隊員名冊 / 01",Array of byte,0x6714FF0,0x617B360
+"隊員名冊 / 2",Array of byte,0x6715020,0x617B390
+"隊員名冊 / 3",Array of byte,0x6715050,0x617B3C0
+"隊員名冊 / 4",Array of byte,0x6715080,0x617B3F0
+"隊員名冊 / 5",Array of byte,0x67150B0,0x617B420
+"隊員名冊 / 6",Array of byte,0x67150E0,0x617B450
+"隊員名冊 / 7",Array of byte,0x6715110,0x617B480
+"隊員名冊 / 8",Array of byte,0x6715140,0x617B4B0
+"隊員名冊 / 9",Array of byte,0x6715170,0x617B4E0
+"隊員名冊 / 10",Array of byte,0x67151A0,0x617B510
+"隊員名冊 / 11",Array of byte,0x67151D0,0x617B540
+"隊員名冊 / 12",Array of byte,0x6715200,0x617B570
+"隊員名冊 / 13",Array of byte,0x6715230,0x617B5A0
+"隊員名冊 / 14",Array of byte,0x6715260,0x617B5D0
+"隊員名冊 / 15",Array of byte,0x6715290,0x617B600
+"隊員名冊 / 16",Array of byte,0x67152C0,0x617B630
+"隊員名冊 / 17",Array of byte,0x67152F0,0x617B660
+"隊員名冊 / 18",Array of byte,0x6715320,0x617B690
+"隊員名冊 / 19",Array of byte,0x6715350,0x617B6C0
+"隊員名冊 / 20",Array of byte,0x6715380,0x617B6F0
+"隊員名冊 / 21",Array of byte,0x67153B0,0x617B720
+"隊員名冊 / 22",Array of byte,0x67153E0,0x617B750
+"隊員名冊 / 23",Array of byte,0x6715410,0x617B780
+"隊員名冊 / 24",Array of byte,0x6715440,0x617B7B0
+"隊員名冊 / 25",Array of byte,0x6715470,0x617B7E0
+"隊員名冊 / 26",Array of byte,0x67154A0,0x617B810
+"隊員名冊 / 27",Array of byte,0x67154D0,0x617B840
+"隊員名冊 / 28",Array of byte,0x6715500,0x617B870
+"隊員名冊 / 29",Array of byte,0x6715530,0x617B8A0
+"隊員名冊 / 30",Array of byte,0x6715560,0x617B8D0
+"隊員名冊 / 31",Array of byte,0x6715590,0x617B900
+"隊員名冊 / 32",Array of byte,0x67155C0,0x617B930
+"隊員名冊 / 33",Array of byte,0x67155F0,0x617B960
+"隊員名冊 / 34",Array of byte,0x6715620,0x617B990
+"隊員名冊 / 35",Array of byte,0x6715650,0x617B9C0
+"隊員名冊 / 36",Array of byte,0x6715680,0x617B9F0
+"隊員名冊 / 37",Array of byte,0x67156B0,0x617BA20
+"隊員名冊 / 38",Array of byte,0x67156E0,0x617BA50
+"隊員名冊 / 39",Array of byte,0x6715710,0x617BA80
+"隊員名冊 / 40",Array of byte,0x6715740,0x617BAB0
+"隊員名冊 / 41",Array of byte,0x6715770,0x617BAE0
+"隊員名冊 / 42",Array of byte,0x67157A0,0x617BB10
+"隊員名冊 / 43",Array of byte,0x67157D0,0x617BB40
+"隊員名冊 / 44",Array of byte,0x6715800,0x617BB70
+"隊員名冊 / 45",Array of byte,0x6715830,0x617BBA0
+"隊員名冊 / 46",Array of byte,0x6715860,0x617BBD0
+"隊員名冊 / 47",Array of byte,0x6715890,0x617BC00
+"隊員名冊 / 48",Array of byte,0x67158C0,0x617BC30
+"隊員名冊 / 49",Array of byte,0x67158F0,0x617BC60
+"隊員名冊 / 50",Array of byte,0x6715920,0x617BC90
+"隊員名冊 / 51",Array of byte,0x6715950,0x617BCC0
+"隊員名冊 / 52",Array of byte,0x6715980,0x617BCF0
+"隊員名冊 / 53",Array of byte,0x67159B0,0x617BD20
+"隊員名冊 / 54",Array of byte,0x67159E0,0x617BD50
+"隊員名冊 / 55",Array of byte,0x6715A10,0x617BD80
+"隊員名冊 / 56",Array of byte,0x6715A40,0x617BDB0
+"隊員名冊 / 57",Array of byte,0x6715A70,0x617BDE0
+"隊員名冊 / 58",Array of byte,0x6715AA0,0x617BE10
+"隊員名冊 / 59",Array of byte,0x6715AD0,0x617BE40
+"隊員名冊 / 60",Array of byte,0x6715B00,0x617BE70
+"隊員名冊 / 61",Array of byte,0x6715B30,0x617BEA0
+"隊員名冊 / 62",Array of byte,0x6715B60,0x617BED0
+"隊員名冊 / 63",Array of byte,0x6715B90,0x617BF00
+"隊員名冊 / 64",Array of byte,0x6715BC0,0x617BF30
+"隊員名冊 / 65",Array of byte,0x6715BF0,0x617BF60
+"隊員名冊 / 66",Array of byte,0x6715C20,0x617BF90
+"隊員名冊 / 67",Array of byte,0x6715C50,0x617BFC0
+"隊員名冊 / 68",Array of byte,0x6715C80,0x617BFF0
+"隊員名冊 / 69",Array of byte,0x6715CB0,0x617C020
+"隊員名冊 / 70",Array of byte,0x6715CE0,0x617C050
+"隊員名冊 / 71",Array of byte,0x6715D10,0x617C080
+"隊員名冊 / 72",Array of byte,0x6715D40,0x617C0B0
+"隊員名冊 / 73",Array of byte,0x6715D70,0x617C0E0
+"隊員名冊 / 74",Array of byte,0x6715DA0,0x617C110
+"隊員名冊 / 75",Array of byte,0x6715DD0,0x617C140
+"隊員名冊 / 76",Array of byte,0x6715E00,0x617C170
+"隊員名冊 / 77",Array of byte,0x6715E30,0x617C1A0
+"隊員名冊 / 78",Array of byte,0x6715E60,0x617C1D0
+"隊員名冊 / 79",Array of byte,0x6715E90,0x617C200
+"隊員名冊 / 80",Array of byte,0x6715EC0,0x617C230
+"隊員名冊 / 81",Array of byte,0x6715EF0,0x617C260
+"隊員名冊 / 82",Array of byte,0x6715F20,0x617C290
+"隊員名冊 / 83",Array of byte,0x6715F50,0x617C2C0
+"隊員名冊 / 84",Array of byte,0x6715F80,0x617C2F0
+"隊員名冊 / 85",Array of byte,0x6715FB0,0x617C320
+"隊員名冊 / 86",Array of byte,0x6715FE0,0x617C350
+"隊員名冊 / 87",Array of byte,0x6716010,0x617C380
+"隊員名冊 / 88",Array of byte,0x6716040,0x617C3B0
+"隊員名冊 / 89",Array of byte,0x6716070,0x617C3E0
+"隊員名冊 / 90",Array of byte,0x67160A0,0x617C410
+"隊員名冊 / 91",Array of byte,0x67160D0,0x617C440
+"隊員名冊 / 92",Array of byte,0x6716100,0x617C470
+"隊員名冊 / 93",Array of byte,0x6716130,0x617C4A0
+"隊員名冊 / 94",Array of byte,0x6716160,0x617C4D0
+"隊員名冊 / 95",Array of byte,0x6716190,0x617C500
+"隊員名冊 / 96",Array of byte,0x67161C0,0x617C530
+"隊員名冊 / 97",Array of byte,0x67161F0,0x617C560
+"隊員名冊 / 98",Array of byte,0x6716220,0x617C590
+"隊員名冊 / 99",Array of byte,0x6716250,0x617C5C0
+"隊員名冊 / 100",Array of byte,0x6716280,0x617C5F0
+"隊員名冊 / 1",Array of byte,0x67162B0,0x617C620
+"隊員名冊 / 2",Array of byte,0x67162E0,0x617C650
+"隊員名冊 / 3",Array of byte,0x6716310,0x617C680
+"隊員名冊 / 4",Array of byte,0x6716340,0x617C6B0
+"隊員名冊 / 5",Array of byte,0x6716370,0x617C6E0
+"隊員名冊 / 6",Array of byte,0x67163A0,0x617C710
+"隊員名冊 / 7",Array of byte,0x67163D0,0x617C740
+"隊員名冊 / 8",Array of byte,0x6716400,0x617C770
+"隊員名冊 / 9",Array of byte,0x6716430,0x617C7A0
+"隊員名冊 / 10",Array of byte,0x6716460,0x617C7D0
+"隊員名冊 / 11",Array of byte,0x6716490,0x617C800
+"隊員名冊 / 12",Array of byte,0x67164C0,0x617C830
+"隊員名冊 / 13",Array of byte,0x67164F0,0x617C860
+"隊員名冊 / 14",Array of byte,0x6716520,0x617C890
+"隊員名冊 / 15",Array of byte,0x6716550,0x617C8C0
+"隊員名冊 / 16",Array of byte,0x6716580,0x617C8F0
+"隊員名冊 / 17",Array of byte,0x67165B0,0x617C920
+"隊員名冊 / 18",Array of byte,0x67165E0,0x617C950
+"隊員名冊 / 19",Array of byte,0x6716610,0x617C980
+"隊員名冊 / 20",Array of byte,0x6716640,0x617C9B0
+"隊員名冊 / 21",Array of byte,0x6716670,0x617C9E0
+"隊員名冊 / 22",Array of byte,0x67166A0,0x617CA10
+"隊員名冊 / 23",Array of byte,0x67166D0,0x617CA40
+"隊員名冊 / 24",Array of byte,0x6716700,0x617CA70
+"隊員名冊 / 25",Array of byte,0x6716730,0x617CAA0
+"隊員名冊 / 26",Array of byte,0x6716760,0x617CAD0
+"隊員名冊 / 27",Array of byte,0x6716790,0x617CB00
+"隊員名冊 / 28",Array of byte,0x67167C0,0x617CB30
+"隊員名冊 / 29",Array of byte,0x67167F0,0x617CB60
+"隊員名冊 / 30",Array of byte,0x6716820,0x617CB90
+"隊員名冊 / 31",Array of byte,0x6716850,0x617CBC0
+"隊員名冊 / 32",Array of byte,0x6716880,0x617CBF0
+"隊員名冊 / 33",Array of byte,0x67168B0,0x617CC20
+"隊員名冊 / 34",Array of byte,0x67168E0,0x617CC50
+"隊員名冊 / 35",Array of byte,0x6716910,0x617CC80
+"隊員名冊 / 36",Array of byte,0x6716940,0x617CCB0
+"隊員名冊 / 37",Array of byte,0x6716970,0x617CCE0
+"隊員名冊 / 38",Array of byte,0x67169A0,0x617CD10
+"隊員名冊 / 39",Array of byte,0x67169D0,0x617CD40
+"隊員名冊 / 40",Array of byte,0x6716A00,0x617CD70
+"隊員名冊 / 41",Array of byte,0x6716A30,0x617CDA0
+"隊員名冊 / 42",Array of byte,0x6716A60,0x617CDD0
+"隊員名冊 / 43",Array of byte,0x6716A90,0x617CE00
+"隊員名冊 / 44",Array of byte,0x6716AC0,0x617CE30
+"隊員名冊 / 45",Array of byte,0x6716AF0,0x617CE60
+"隊員名冊 / 46",Array of byte,0x6716B20,0x617CE90
+"隊員名冊 / 47",Array of byte,0x6716B50,0x617CEC0
+"隊員名冊 / 48",Array of byte,0x6716B80,0x617CEF0
+"隊員名冊 / 49",Array of byte,0x6716BB0,0x617CF20
+"隊員名冊 / 50",Array of byte,0x6716BE0,0x617CF50
+"隊員名冊 / 51",Array of byte,0x6716C10,0x617CF80
+"隊員名冊 / 52",Array of byte,0x6716C40,0x617CFB0
+"隊員名冊 / 53",Array of byte,0x6716C70,0x617CFE0
+"隊員名冊 / 54",Array of byte,0x6716CA0,0x617D010
+"隊員名冊 / 55",Array of byte,0x6716CD0,0x617D040
+"隊員名冊 / 56",Array of byte,0x6716D00,0x617D070
+"隊員名冊 / 57",Array of byte,0x6716D30,0x617D0A0
+"隊員名冊 / 58",Array of byte,0x6716D60,0x617D0D0
+"隊員名冊 / 59",Array of byte,0x6716D90,0x617D100
+"隊員名冊 / 60",Array of byte,0x6716DC0,0x617D130
+"隊員名冊 / 61",Array of byte,0x6716DF0,0x617D160
+"隊員名冊 / 62",Array of byte,0x6716E20,0x617D190
+"隊員名冊 / 63",Array of byte,0x6716E50,0x617D1C0
+"隊員名冊 / 64",Array of byte,0x6716E80,0x617D1F0
+"隊員名冊 / 65",Array of byte,0x6716EB0,0x617D220
+"隊員名冊 / 66",Array of byte,0x6716EE0,0x617D250
+"隊員名冊 / 67",Array of byte,0x6716F10,0x617D280
+"隊員名冊 / 68",Array of byte,0x6716F40,0x617D2B0
+"隊員名冊 / 69",Array of byte,0x6716F70,0x617D2E0
+"隊員名冊 / 70",Array of byte,0x6716FA0,0x617D310
+"隊員名冊 / 71",Array of byte,0x6716FD0,0x617D340
+"隊員名冊 / 72",Array of byte,0x6717000,0x617D370
+"隊員名冊 / 73",Array of byte,0x6717030,0x617D3A0
+"隊員名冊 / 74",Array of byte,0x6717060,0x617D3D0
+"隊員名冊 / 75",Array of byte,0x6717090,0x617D400
+"隊員名冊 / 76",Array of byte,0x67170C0,0x617D430
+"隊員名冊 / 77",Array of byte,0x67170F0,0x617D460
+"隊員名冊 / 78",Array of byte,0x6717120,0x617D490
+"隊員名冊 / 79",Array of byte,0x6717150,0x617D4C0
+"隊員名冊 / 80",Array of byte,0x6717180,0x617D4F0
+"隊員名冊 / 81",Array of byte,0x67171B0,0x617D520
+"隊員名冊 / 82",Array of byte,0x67171E0,0x617D550
+"隊員名冊 / 83",Array of byte,0x6717210,0x617D580
+"隊員名冊 / 84",Array of byte,0x6717240,0x617D5B0
+"隊員名冊 / 85",Array of byte,0x6717270,0x617D5E0
+"隊員名冊 / 86",Array of byte,0x67172A0,0x617D610
+"隊員名冊 / 87",Array of byte,0x67172D0,0x617D640
+"隊員名冊 / 88",Array of byte,0x6717300,0x617D670
+"隊員名冊 / 89",Array of byte,0x6717330,0x617D6A0
+"隊員名冊 / 90",Array of byte,0x6717360,0x617D6D0
+"隊員名冊 / 91",Array of byte,0x6717390,0x617D700
+"隊員名冊 / 92",Array of byte,0x67173C0,0x617D730
+"隊員名冊 / 93",Array of byte,0x67173F0,0x617D760
+"隊員名冊 / 94",Array of byte,0x6717420,0x617D790
+"隊員名冊 / 95",Array of byte,0x6717450,0x617D7C0
+"隊員名冊 / 96",Array of byte,0x6717480,0x617D7F0
+"隊員名冊 / 97",Array of byte,0x67174B0,0x617D820
+"隊員名冊 / 98",Array of byte,0x67174E0,0x617D850
+"隊員名冊 / 99",Array of byte,0x6717510,0x617D880
+"隊員名冊 / 100",Array of byte,0x6717540,0x617D8B0
+"隊員名冊 / 1",Array of byte,0x6717570,0x617D8E0
+"隊員名冊 / 2",Array of byte,0x67175A0,0x617D910
+"隊員名冊 / 3",Array of byte,0x67175D0,0x617D940
+"隊員名冊 / 4",Array of byte,0x6717600,0x617D970
+"隊員名冊 / 5",Array of byte,0x6717630,0x617D9A0
+"隊員名冊 / 6",Array of byte,0x6717660,0x617D9D0
+"隊員名冊 / 7",Array of byte,0x6717690,0x617DA00
+"隊員名冊 / 8",Array of byte,0x67176C0,0x617DA30
+"隊員名冊 / 9",Array of byte,0x67176F0,0x617DA60
+"隊員名冊 / 10",Array of byte,0x6717720,0x617DA90
+"隊員名冊 / 11",Array of byte,0x6717750,0x617DAC0
+"隊員名冊 / 12",Array of byte,0x6717780,0x617DAF0
+"隊員名冊 / 13",Array of byte,0x67177B0,0x617DB20
+"隊員名冊 / 14",Array of byte,0x67177E0,0x617DB50
+"隊員名冊 / 15",Array of byte,0x6717810,0x617DB80
+"隊員名冊 / 16",Array of byte,0x6717840,0x617DBB0
+"隊員名冊 / 17",Array of byte,0x6717870,0x617DBE0
+"隊員名冊 / 18",Array of byte,0x67178A0,0x617DC10
+"隊員名冊 / 19",Array of byte,0x67178D0,0x617DC40
+"隊員名冊 / 20",Array of byte,0x6717900,0x617DC70
+"隊員名冊 / 21",Array of byte,0x6717930,0x617DCA0
+"隊員名冊 / 22",Array of byte,0x6717960,0x617DCD0
+"隊員名冊 / 23",Array of byte,0x6717990,0x617DD00
+"隊員名冊 / 24",Array of byte,0x67179C0,0x617DD30
+"隊員名冊 / 25",Array of byte,0x67179F0,0x617DD60
+"隊員名冊 / 26",Array of byte,0x6717A20,0x617DD90
+"隊員名冊 / 27",Array of byte,0x6717A50,0x617DDC0
+"隊員名冊 / 28",Array of byte,0x6717A80,0x617DDF0
+"隊員名冊 / 29",Array of byte,0x6717AB0,0x617DE20
+"隊員名冊 / 30",Array of byte,0x6717AE0,0x617DE50
+"隊員名冊 / 31",Array of byte,0x6717B10,0x617DE80
+"隊員名冊 / 32",Array of byte,0x6717B40,0x617DEB0
+"隊員名冊 / 33",Array of byte,0x6717B70,0x617DEE0
+"隊員名冊 / 34",Array of byte,0x6717BA0,0x617DF10
+"隊員名冊 / 35",Array of byte,0x6717BD0,0x617DF40
+"隊員名冊 / 36",Array of byte,0x6717C00,0x617DF70
+"隊員名冊 / 37",Array of byte,0x6717C30,0x617DFA0
+"隊員名冊 / 38",Array of byte,0x6717C60,0x617DFD0
+"隊員名冊 / 39",Array of byte,0x6717C90,0x617E000
+"隊員名冊 / 40",Array of byte,0x6717CC0,0x617E030
+"隊員名冊 / 41",Array of byte,0x6717CF0,0x617E060
+"隊員名冊 / 42",Array of byte,0x6717D20,0x617E090
+"隊員名冊 / 43",Array of byte,0x6717D50,0x617E0C0
+"隊員名冊 / 44",Array of byte,0x6717D80,0x617E0F0
+"隊員名冊 / 45",Array of byte,0x6717DB0,0x617E120
+"隊員名冊 / 46",Array of byte,0x6717DE0,0x617E150
+"隊員名冊 / 47",Array of byte,0x6717E10,0x617E180
+"隊員名冊 / 48",Array of byte,0x6717E40,0x617E1B0
+"隊員名冊 / 49",Array of byte,0x6717E70,0x617E1E0
+"隊員名冊 / 50",Array of byte,0x6717EA0,0x617E210
+"隊員名冊 / 51",Array of byte,0x6717ED0,0x617E240
+"隊員名冊 / 52",Array of byte,0x6717F00,0x617E270
+"隊員名冊 / 53",Array of byte,0x6717F30,0x617E2A0
+"隊員名冊 / 54",Array of byte,0x6717F60,0x617E2D0
+"隊員名冊 / 55",Array of byte,0x6717F90,0x617E300
+"隊員名冊 / 56",Array of byte,0x6717FC0,0x617E330
+"隊員名冊 / 57",Array of byte,0x6717FF0,0x617E360
+"隊員名冊 / 58",Array of byte,0x6718020,0x617E390
+"隊員名冊 / 59",Array of byte,0x6718050,0x617E3C0
+"隊員名冊 / 60",Array of byte,0x6718080,0x617E3F0
+"隊員名冊 / 61",Array of byte,0x67180B0,0x617E420
+"隊員名冊 / 62",Array of byte,0x67180E0,0x617E450
+"隊員名冊 / 63",Array of byte,0x6718110,0x617E480
+"隊員名冊 / 64",Array of byte,0x6718140,0x617E4B0
+"隊員名冊 / 65",Array of byte,0x6718170,0x617E4E0
+"隊員名冊 / 66",Array of byte,0x67181A0,0x617E510
+"隊員名冊 / 67",Array of byte,0x67181D0,0x617E540
+"隊員名冊 / 68",Array of byte,0x6718200,0x617E570
+"隊員名冊 / 69",Array of byte,0x6718230,0x617E5A0
+"隊員名冊 / 70",Array of byte,0x6718260,0x617E5D0
+"隊員名冊 / 71",Array of byte,0x6718290,0x617E600
+"隊員名冊 / 72",Array of byte,0x67182C0,0x617E630
+"隊員名冊 / 73",Array of byte,0x67182F0,0x617E660
+"隊員名冊 / 74",Array of byte,0x6718320,0x617E690
+"隊員名冊 / 75",Array of byte,0x6718350,0x617E6C0
+"隊員名冊 / 76",Array of byte,0x6718380,0x617E6F0
+"隊員名冊 / 77",Array of byte,0x67183B0,0x617E720
+"隊員名冊 / 78",Array of byte,0x67183E0,0x617E750
+"隊員名冊 / 79",Array of byte,0x6718410,0x617E780
+"隊員名冊 / 80",Array of byte,0x6718440,0x617E7B0
+"隊員名冊 / 81",Array of byte,0x6718470,0x617E7E0
+"隊員名冊 / 82",Array of byte,0x67184A0,0x617E810
+"隊員名冊 / 83",Array of byte,0x67184D0,0x617E840
+"隊員名冊 / 84",Array of byte,0x6718500,0x617E870
+"隊員名冊 / 85",Array of byte,0x6718530,0x617E8A0
+"隊員名冊 / 86",Array of byte,0x6718560,0x617E8D0
+"隊員名冊 / 87",Array of byte,0x6718590,0x617E900
+"隊員名冊 / 88",Array of byte,0x67185C0,0x617E930
+"隊員名冊 / 89",Array of byte,0x67185F0,0x617E960
+"隊員名冊 / 90",Array of byte,0x6718620,0x617E990
+"隊員名冊 / 91",Array of byte,0x6718650,0x617E9C0
+"隊員名冊 / 92",Array of byte,0x6718680,0x617E9F0
+"隊員名冊 / 93",Array of byte,0x67186B0,0x617EA20
+"隊員名冊 / 94",Array of byte,0x67186E0,0x617EA50
+"隊員名冊 / 95",Array of byte,0x6718710,0x617EA80
+"隊員名冊 / 96",Array of byte,0x6718740,0x617EAB0
+"隊員名冊 / 97",Array of byte,0x6718770,0x617EAE0
+"隊員名冊 / 98",Array of byte,0x67187A0,0x617EB10
+"隊員名冊 / 99",Array of byte,0x67187D0,0x617EB40
+"隊員名冊 / 100",Array of byte,0x6718800,0x617EB70
+"隊員名冊 / 1",Array of byte,0x6718830,0x617EBA0
+"隊員名冊 / 2",Array of byte,0x6718860,0x617EBD0
+"隊員名冊 / 3",Array of byte,0x6718890,0x617EC00
+"隊員名冊 / 4",Array of byte,0x67188C0,0x617EC30
+"隊員名冊 / 5",Array of byte,0x67188F0,0x617EC60
+"隊員名冊 / 6",Array of byte,0x6718920,0x617EC90
+"隊員名冊 / 7",Array of byte,0x6718950,0x617ECC0
+"隊員名冊 / 8",Array of byte,0x6718980,0x617ECF0
+"隊員名冊 / 9",Array of byte,0x67189B0,0x617ED20
+"隊員名冊 / 10",Array of byte,0x67189E0,0x617ED50
+"隊員名冊 / 11",Array of byte,0x6718A10,0x617ED80
+"隊員名冊 / 12",Array of byte,0x6718A40,0x617EDB0
+"隊員名冊 / 13",Array of byte,0x6718A70,0x617EDE0
+"隊員名冊 / 14",Array of byte,0x6718AA0,0x617EE10
+"隊員名冊 / 15",Array of byte,0x6718AD0,0x617EE40
+"隊員名冊 / 16",Array of byte,0x6718B00,0x617EE70
+"隊員名冊 / 17",Array of byte,0x6718B30,0x617EEA0
+"隊員名冊 / 18",Array of byte,0x6718B60,0x617EED0
+"隊員名冊 / 19",Array of byte,0x6718B90,0x617EF00
+"隊員名冊 / 20",Array of byte,0x6718BC0,0x617EF30
+"隊員名冊 / 21",Array of byte,0x6718BF0,0x617EF60
+"隊員名冊 / 22",Array of byte,0x6718C20,0x617EF90
+"隊員名冊 / 23",Array of byte,0x6718C50,0x617EFC0
+"隊員名冊 / 24",Array of byte,0x6718C80,0x617EFF0
+"隊員名冊 / 25",Array of byte,0x6718CB0,0x617F020
+"隊員名冊 / 26",Array of byte,0x6718CE0,0x617F050
+"隊員名冊 / 27",Array of byte,0x6718D10,0x617F080
+"隊員名冊 / 28",Array of byte,0x6718D40,0x617F0B0
+"隊員名冊 / 29",Array of byte,0x6718D70,0x617F0E0
+"隊員名冊 / 30",Array of byte,0x6718DA0,0x617F110
+"隊員名冊 / 31",Array of byte,0x6718DD0,0x617F140
+"隊員名冊 / 32",Array of byte,0x6718E00,0x617F170
+"隊員名冊 / 33",Array of byte,0x6718E30,0x617F1A0
+"隊員名冊 / 34",Array of byte,0x6718E60,0x617F1D0
+"隊員名冊 / 35",Array of byte,0x6718E90,0x617F200
+"隊員名冊 / 36",Array of byte,0x6718EC0,0x617F230
+"隊員名冊 / 37",Array of byte,0x6718EF0,0x617F260
+"隊員名冊 / 38",Array of byte,0x6718F20,0x617F290
+"隊員名冊 / 39",Array of byte,0x6718F50,0x617F2C0
+"隊員名冊 / 40",Array of byte,0x6718F80,0x617F2F0
+"隊員名冊 / 41",Array of byte,0x6718FB0,0x617F320
+"隊員名冊 / 42",Array of byte,0x6718FE0,0x617F350
+"隊員名冊 / 43",Array of byte,0x6719010,0x617F380
+"隊員名冊 / 44",Array of byte,0x6719040,0x617F3B0
+"隊員名冊 / 45",Array of byte,0x6719070,0x617F3E0
+"隊員名冊 / 46",Array of byte,0x67190A0,0x617F410
+"隊員名冊 / 47",Array of byte,0x67190D0,0x617F440
+"隊員名冊 / 48",Array of byte,0x6719100,0x617F470
+"隊員名冊 / 49",Array of byte,0x6719130,0x617F4A0
+"隊員名冊 / 50",Array of byte,0x6719160,0x617F4D0
+"隊員名冊 / 51",Array of byte,0x6719190,0x617F500
+"隊員名冊 / 52",Array of byte,0x67191C0,0x617F530
+"隊員名冊 / 53",Array of byte,0x67191F0,0x617F560
+"隊員名冊 / 54",Array of byte,0x6719220,0x617F590
+"隊員名冊 / 55",Array of byte,0x6719250,0x617F5C0
+"隊員名冊 / 56",Array of byte,0x6719280,0x617F5F0
+"隊員名冊 / 57",Array of byte,0x67192B0,0x617F620
+"隊員名冊 / 58",Array of byte,0x67192E0,0x617F650
+"隊員名冊 / 59",Array of byte,0x6719310,0x617F680
+"隊員名冊 / 60",Array of byte,0x6719340,0x617F6B0
+"隊員名冊 / 61",Array of byte,0x6719370,0x617F6E0
+"隊員名冊 / 62",Array of byte,0x67193A0,0x617F710
+"隊員名冊 / 63",Array of byte,0x67193D0,0x617F740
+"隊員名冊 / 64",Array of byte,0x6719400,0x617F770
+"隊員名冊 / 65",Array of byte,0x6719430,0x617F7A0
+"隊員名冊 / 66",Array of byte,0x6719460,0x617F7D0
+"隊員名冊 / 67",Array of byte,0x6719490,0x617F800
+"隊員名冊 / 68",Array of byte,0x67194C0,0x617F830
+"隊員名冊 / 69",Array of byte,0x67194F0,0x617F860
+"隊員名冊 / 70",Array of byte,0x6719520,0x617F890
+"隊員名冊 / 71",Array of byte,0x6719550,0x617F8C0
+"隊員名冊 / 72",Array of byte,0x6719580,0x617F8F0
+"隊員名冊 / 73",Array of byte,0x67195B0,0x617F920
+"隊員名冊 / 74",Array of byte,0x67195E0,0x617F950
+"隊員名冊 / 75",Array of byte,0x6719610,0x617F980
+"隊員名冊 / 76",Array of byte,0x6719640,0x617F9B0
+"隊員名冊 / 77",Array of byte,0x6719670,0x617F9E0
+"隊員名冊 / 78",Array of byte,0x67196A0,0x617FA10
+"隊員名冊 / 79",Array of byte,0x67196D0,0x617FA40
+"隊員名冊 / 80",Array of byte,0x6719700,0x617FA70
+"隊員名冊 / 81",Array of byte,0x6719730,0x617FAA0
+"隊員名冊 / 82",Array of byte,0x6719760,0x617FAD0
+"隊員名冊 / 83",Array of byte,0x6719790,0x617FB00
+"隊員名冊 / 84",Array of byte,0x67197C0,0x617FB30
+"隊員名冊 / 85",Array of byte,0x67197F0,0x617FB60
+"隊員名冊 / 86",Array of byte,0x6719820,0x617FB90
+"隊員名冊 / 87",Array of byte,0x6719850,0x617FBC0
+"隊員名冊 / 88",Array of byte,0x6719880,0x617FBF0
+"隊員名冊 / 89",Array of byte,0x67198B0,0x617FC20
+"隊員名冊 / 90",Array of byte,0x67198E0,0x617FC50
+"隊員名冊 / 91",Array of byte,0x6719910,0x617FC80
+"隊員名冊 / 92",Array of byte,0x6719940,0x617FCB0
+"隊員名冊 / 93",Array of byte,0x6719970,0x617FCE0
+"隊員名冊 / 94",Array of byte,0x67199A0,0x617FD10
+"隊員名冊 / 95",Array of byte,0x67199D0,0x617FD40
+"隊員名冊 / 96",Array of byte,0x6719A00,0x617FD70
+"隊員名冊 / 97",Array of byte,0x6719A30,0x617FDA0
+"隊員名冊 / 98",Array of byte,0x6719A60,0x617FDD0
+"隊員名冊 / 99",Array of byte,0x6719A90,0x617FE00
+"隊員名冊 / 100",Array of byte,0x6719AC0,0x617FE30
+"裝備 / 刀 / 武器種類",Array of byte,0x66FB9E4,0x6161D54
+"裝備 / 刀 / 武器等級(0~4)",Byte,0x66FB9ED,0x6161D5D
+"裝備 / 刀 / 武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)",Array of byte,0x66FB9EE,0x6161D5E
+"裝備 / 特殊武器 / 武器種類",Array of byte,0x66FCCA4,0x6163014
+"裝備 / 特殊武器 / 武器等級(0~4)",Byte,0x66FCCAD,0x616301D
+"裝備 / 特殊武器 / 武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)",Array of byte,0x66FCCAE,0x616301E
+"裝備 / 槍 / 武器種類",Array of byte,0x66FDF64,0x61642D4
+"裝備 / 槍 / 武器等級(0~4)",Byte,0x66FDF6D,0x61642DD
+"裝備 / 槍 / 武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)",Array of byte,0x66FDF6E,0x61642DE
+"裝備 / 特殊彈 / 武器種類",Array of byte,0x66FF224,0x6165594
+"裝備 / 特殊彈 / 武器等級(0~4)",Byte,0x66FF22D,0x616559D
+"裝備 / 特殊彈 / 武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)",Array of byte,0x66FF22E,0x616559E
+"裝備 / 護額 / 武器種類",Array of byte,0x67004E4,0x6166854
+"裝備 / 護額 / 武器等級(0~4)",Byte,0x67004ED,0x616685D
+"裝備 / 護額 / 武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)",Array of byte,0x67004EE,0x616685E
+"裝備 / 護胸 / 武器種類",Array of byte,0x67017A4,0x6167B14
+"裝備 / 護胸 / 武器等級(0~4)",Byte,0x67017AD,0x6167B1D
+"裝備 / 護胸 / 武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)",Array of byte,0x67017AE,0x6167B1E
+"裝備 / 護手 / 武器種類",Array of byte,0x6702A64,0x6168DD4
+"裝備 / 護手 / 武器等級(0~4)",Byte,0x6702A6D,0x6168DDD
+"裝備 / 護手 / 武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)",Array of byte,0x6702A6E,0x6168DDE

@@ -1,0 +1,969 @@
+[ability_skill]	ability/skill/0038	沸水的精髓
+[ability_skill]	ability/skill/0002	重置视角
+[ability_skill]	ability/skill/0001	操作视角
+[ability_skill]	ability/skill/0130	强化热血动作
+[ability_skill]	ability/skill/0213	强化热血动作
+[ability_skill]	ability/skill/0286	强化热血动作
+[ability_skill]	ability/skill/0410	强化热血动作
+[ability_skill]	ability/skill/0080	强化热血量表上升率
+[ability_skill]	ability/skill/0165	强化热血量表上升率
+[ability_skill]	ability/skill/0238	强化热血量表上升率
+[ability_skill]	ability/skill/0362	强化热血量表上升率
+[ability_skill]	ability/skill/0161	提升热血量表上限
+[ability_skill]	ability/skill/0209	提升热血量表上限
+[ability_skill]	ability/skill/0272	提升热血量表上限
+[ability_skill]	ability/skill/0320	提升热血量表上限
+[ability_skill]	ability/skill/0358	提升热血量表上限
+[ability_skill]	ability/skill/0406	提升热血量表上限
+[ability_skill]	ability/skill/0162	一刀段位　叁段
+[ability_skill]	ability/skill/0210	一刀段位　叁段
+[ability_skill]	ability/skill/0158	一刀段位　贰段
+[ability_skill]	ability/skill/0206	一刀段位　贰段
+[ability_skill]	ability/skill/0338	强化乱击
+[ability_skill]	ability/skill/0386	强化乱击
+[ability_skill]	ability/skill/0377	乱击舞蹈　叁
+[ability_skill]	ability/skill/0425	乱击舞蹈　叁
+[ability_skill]	ability/skill/0375	乱击舞蹈　壹
+[ability_skill]	ability/skill/0423	乱击舞蹈　壹
+[ability_skill]	ability/skill/0376	乱击舞蹈　贰
+[ability_skill]	ability/skill/0424	乱击舞蹈　贰
+[ability_skill]	ability/skill/0363	乱击速度上升
+[ability_skill]	ability/skill/0411	乱击速度上升
+[ability_skill]	ability/skill/0346	乱舞技　进逼贴墙的精髓
+[ability_skill]	ability/skill/0394	乱舞技　进逼贴墙的精髓
+[ability_skill]	ability/skill/0359	乱舞技　残忧
+[ability_skill]	ability/skill/0407	乱舞技　残忧
+[ability_skill]	ability/skill/0371	乱舞技　击刃之舞
+[ability_skill]	ability/skill/0419	乱舞技　击刃之舞
+[ability_skill]	ability/skill/0352	乱舞技　突刺追击的精髓
+[ability_skill]	ability/skill/0400	乱舞技　突刺追击的精髓
+[ability_skill]	ability/skill/0340	乱舞技　绚烂豪华
+[ability_skill]	ability/skill/0388	乱舞技　绚烂豪华
+[ability_skill]	ability/skill/0341	乱舞技　绚烂豪华　极
+[ability_skill]	ability/skill/0389	乱舞技　绚烂豪华　极
+[ability_skill]	ability/skill/0353	乱舞技　浑身回天落
+[ability_skill]	ability/skill/0401	乱舞技　浑身回天落
+[ability_skill]	ability/skill/0369	乱舞技　驱散群众
+[ability_skill]	ability/skill/0417	乱舞技　驱散群众
+[ability_skill]	ability/skill/0343	乱舞技　背后突袭的精髓
+[ability_skill]	ability/skill/0391	乱舞技　背后突袭的精髓
+[ability_skill]	ability/skill/0332	乱舞技　追击的精髓
+[ability_skill]	ability/skill/0380	乱舞技　追击的精髓
+[ability_skill]	ability/skill/0351	乱舞技　铁火连段
+[ability_skill]	ability/skill/0399	乱舞技　铁火连段
+[ability_skill]	ability/skill/0373	乱舞技　阳炎化劲
+[ability_skill]	ability/skill/0421	乱舞技　阳炎化劲
+[ability_skill]	ability/skill/0378	乱舞技　飞翔乱击的精髓
+[ability_skill]	ability/skill/0426	乱舞技　飞翔乱击的精髓
+[ability_skill]	ability/skill/0354	乱舞段位　叁段
+[ability_skill]	ability/skill/0402	乱舞段位　叁段
+[ability_skill]	ability/skill/0347	乱舞段位　贰段
+[ability_skill]	ability/skill/0395	乱舞段位　贰段
+[ability_skill]	ability/skill/0017	五月雨破防
+[ability_skill]	ability/skill/0058	体力增加　七
+[ability_skill]	ability/skill/0108	体力增加　七
+[ability_skill]	ability/skill/0067	体力增加　九
+[ability_skill]	ability/skill/0117	体力增加　九
+[ability_skill]	ability/skill/0054	体力增加　五
+[ability_skill]	ability/skill/0104	体力增加　五
+[ability_skill]	ability/skill/0174	体力增加　五
+[ability_skill]	ability/skill/0222	体力增加　五
+[ability_skill]	ability/skill/0279	体力增加　五
+[ability_skill]	ability/skill/0327	体力增加　五
+[ability_skill]	ability/skill/0370	体力增加　五
+[ability_skill]	ability/skill/0418	体力增加　五
+[ability_skill]	ability/skill/0063	体力增加　八
+[ability_skill]	ability/skill/0113	体力增加　八
+[ability_skill]	ability/skill/0055	体力增加　六
+[ability_skill]	ability/skill/0105	体力增加　六
+[ability_skill]	ability/skill/0180	体力增加　六
+[ability_skill]	ability/skill/0228	体力增加　六
+[ability_skill]	ability/skill/0280	体力增加　六
+[ability_skill]	ability/skill/0328	体力增加　六
+[ability_skill]	ability/skill/0044	体力增加　叁
+[ability_skill]	ability/skill/0094	体力增加　叁
+[ability_skill]	ability/skill/0160	体力增加　叁
+[ability_skill]	ability/skill/0208	体力增加　叁
+[ability_skill]	ability/skill/0276	体力增加　叁
+[ability_skill]	ability/skill/0324	体力增加　叁
+[ability_skill]	ability/skill/0356	体力增加　叁
+[ability_skill]	ability/skill/0404	体力增加　叁
+[ability_skill]	ability/skill/0051	体力增加　四
+[ability_skill]	ability/skill/0101	体力增加　四
+[ability_skill]	ability/skill/0170	体力增加　四
+[ability_skill]	ability/skill/0218	体力增加　四
+[ability_skill]	ability/skill/0278	体力增加　四
+[ability_skill]	ability/skill/0326	体力增加　四
+[ability_skill]	ability/skill/0366	体力增加　四
+[ability_skill]	ability/skill/0414	体力增加　四
+[ability_skill]	ability/skill/0039	体力增加　壹
+[ability_skill]	ability/skill/0089	体力增加　壹
+[ability_skill]	ability/skill/0143	体力增加　壹
+[ability_skill]	ability/skill/0191	体力增加　壹
+[ability_skill]	ability/skill/0254	体力增加　壹
+[ability_skill]	ability/skill/0302	体力增加　壹
+[ability_skill]	ability/skill/0333	体力增加　壹
+[ability_skill]	ability/skill/0381	体力增加　壹
+[ability_skill]	ability/skill/0043	体力增加　贰
+[ability_skill]	ability/skill/0093	体力增加　贰
+[ability_skill]	ability/skill/0159	体力增加　贰
+[ability_skill]	ability/skill/0207	体力增加　贰
+[ability_skill]	ability/skill/0262	体力增加　贰
+[ability_skill]	ability/skill/0310	体力增加　贰
+[ability_skill]	ability/skill/0350	体力增加　贰
+[ability_skill]	ability/skill/0398	体力增加　贰
+[ability_skill]	ability/skill/0088	修罗气魄
+[ability_skill]	ability/skill/0138	修罗气魄
+[ability_skill]	ability/skill/0083	刚体的心得
+[ability_skill]	ability/skill/0133	刚体的心得
+[ability_skill]	ability/skill/0153	刚剑　飞猿翻身
+[ability_skill]	ability/skill/0201	刚剑　飞猿翻身
+[ability_skill]	ability/skill/0152	刚剑　蝇鸣
+[ability_skill]	ability/skill/0200	刚剑　蝇鸣
+[ability_skill]	ability/skill/0154	刚剑　风车
+[ability_skill]	ability/skill/0202	刚剑　风车
+[ability_skill]	ability/skill/0060	刚击的精髓
+[ability_skill]	ability/skill/0110	刚击的精髓
+[ability_skill]	ability/skill/0146	剑击　微睡
+[ability_skill]	ability/skill/0194	剑击　微睡
+[ability_skill]	ability/skill/0144	剑击　狼牙
+[ability_skill]	ability/skill/0192	剑击　狼牙
+[ability_skill]	ability/skill/0179	剑击　狼牙　终
+[ability_skill]	ability/skill/0227	剑击　狼牙　终
+[ability_skill]	ability/skill/0147	剑击　睡闪
+[ability_skill]	ability/skill/0195	剑击　睡闪
+[ability_skill]	ability/skill/0140	强化剑击
+[ability_skill]	ability/skill/0188	强化剑击
+[ability_skill]	ability/skill/0163	强化剑速
+[ability_skill]	ability/skill/0211	强化剑速
+[ability_skill]	ability/skill/0015	反击战吼
+[ability_skill]	ability/skill/0010	化劲
+[ability_skill]	ability/skill/0066	古牧流　硬撼
+[ability_skill]	ability/skill/0116	古牧流　硬撼
+[ability_skill]	ability/skill/0078	古牧流　影缚
+[ability_skill]	ability/skill/0128	古牧流　影缚
+[ability_skill]	ability/skill/0068	古牧流　闪身击
+[ability_skill]	ability/skill/0118	古牧流　闪身击
+[ability_skill]	ability/skill/0076	古牧流　猫翻身
+[ability_skill]	ability/skill/0126	古牧流　猫翻身
+[ability_skill]	ability/skill/0074	古牧流　打虎
+[ability_skill]	ability/skill/0124	古牧流　打虎
+[ability_skill]	ability/skill/0050	古牧流　不倒翁闪身
+[ability_skill]	ability/skill/0100	古牧流　不倒翁闪身
+[ability_skill]	ability/skill/0011	闪避
+[ability_skill]	ability/skill/0361	闪避　连影
+[ability_skill]	ability/skill/0409	闪避　连影
+[ability_skill]	ability/skill/0064	闪避力上升
+[ability_skill]	ability/skill/0114	闪避力上升
+[ability_skill]	ability/skill/0061	土击的精髓
+[ability_skill]	ability/skill/0111	土击的精髓
+[ability_skill]	ability/skill/0012	变更“型”
+[ability_skill]	ability/skill/0025	壁面撞击的精髓
+[ability_skill]	ability/skill/0145	强化大剑击
+[ability_skill]	ability/skill/0193	强化大剑击
+[ability_skill]	ability/skill/0150	大太刀的心得
+[ability_skill]	ability/skill/0198	大太刀的心得
+[ability_skill]	ability/skill/0151	钻研大太刀
+[ability_skill]	ability/skill/0199	钻研大太刀
+[ability_skill]	ability/skill/0092	强化大拳击
+[ability_skill]	ability/skill/0042	强化大拳击
+[ability_skill]	ability/skill/0084	大扑打的精髓
+[ability_skill]	ability/skill/0134	大扑打的精髓
+[ability_skill]	ability/skill/0004	重攻击
+[ability_skill]	ability/skill/0259	大炮心得
+[ability_skill]	ability/skill/0307	大炮心得
+[ability_skill]	ability/skill/0260	钻研大炮
+[ability_skill]	ability/skill/0308	钻研大炮
+[ability_skill]	ability/skill/0037	甩扁担的精髓
+[ability_skill]	ability/skill/0342	天龙　碎牙
+[ability_skill]	ability/skill/0390	天龙　碎牙
+[ability_skill]	ability/skill/0024	天龙乱舞
+[ability_skill]	ability/skill/0072	失败转击的精髓
+[ability_skill]	ability/skill/0122	失败转击的精髓
+[ability_skill]	ability/skill/0085	拔刀的心得
+[ability_skill]	ability/skill/0135	拔刀的心得
+[ability_skill]	ability/skill/0049	强化波及
+[ability_skill]	ability/skill/0099	强化波及
+[ability_skill]	ability/skill/0245	强化弹心得
+[ability_skill]	ability/skill/0293	强化弹心得
+[ability_skill]	ability/skill/0022	残影
+[ability_skill]	ability/skill/0052	后方擒拿摔掷的精髓
+[ability_skill]	ability/skill/0102	后方擒拿摔掷的精髓
+[ability_skill]	ability/skill/0062	怒龙的精髓
+[ability_skill]	ability/skill/0112	怒龙的精髓
+[ability_skill]	ability/skill/0033	摔落的精髓
+[ability_skill]	ability/skill/0242	扩散轰射
+[ability_skill]	ability/skill/0290	扩散轰射
+[ability_skill]	ability/skill/0243	扩散轰射　极
+[ability_skill]	ability/skill/0291	扩散轰射　极
+[ability_skill]	ability/skill/0041	强化拳击
+[ability_skill]	ability/skill/0091	强化拳击
+[ability_skill]	ability/skill/0045	强化拳速
+[ability_skill]	ability/skill/0095	强化拳速
+[ability_skill]	ability/skill/0032	挥舞的精髓
+[ability_skill]	ability/skill/0053	强化擒拿
+[ability_skill]	ability/skill/0103	强化擒拿
+[ability_skill]	ability/skill/0006	擒拿攻击
+[ability_skill]	ability/skill/0007	摔掷敌人
+[ability_skill]	ability/skill/0005	擒拿敌人
+[ability_skill]	ability/skill/0271	旋风擒拿
+[ability_skill]	ability/skill/0319	旋风擒拿
+[ability_skill]	ability/skill/0264	旋风射击
+[ability_skill]	ability/skill/0312	旋风射击
+[ability_skill]	ability/skill/0079	格斗段位　七段
+[ability_skill]	ability/skill/0129	格斗段位　七段
+[ability_skill]	ability/skill/0087	格斗段位　九段
+[ability_skill]	ability/skill/0137	格斗段位　九段
+[ability_skill]	ability/skill/0065	格斗段位　五段
+[ability_skill]	ability/skill/0115	格斗段位　五段
+[ability_skill]	ability/skill/0082	格斗段位　八段
+[ability_skill]	ability/skill/0132	格斗段位　八段
+[ability_skill]	ability/skill/0069	格斗段位　六段
+[ability_skill]	ability/skill/0119	格斗段位　六段
+[ability_skill]	ability/skill/0040	格斗段位　初段
+[ability_skill]	ability/skill/0090	格斗段位　初段
+[ability_skill]	ability/skill/0057	格斗段位　叁段
+[ability_skill]	ability/skill/0107	格斗段位　叁段
+[ability_skill]	ability/skill/0059	格斗段位　四段
+[ability_skill]	ability/skill/0109	格斗段位　四段
+[ability_skill]	ability/skill/0047	格斗段位　贰段
+[ability_skill]	ability/skill/0097	格斗段位　贰段
+[ability_skill]	ability/skill/0036	梅干的精髓
+[ability_skill]	ability/skill/0034	棒术的精髓
+[ability_skill]	ability/skill/0008	摆出架式
+[ability_skill]	ability/skill/0344	长枪术心得
+[ability_skill]	ability/skill/0392	长枪术心得
+[ability_skill]	ability/skill/0345	钻研长枪术
+[ability_skill]	ability/skill/0393	钻研长枪术
+[ability_skill]	ability/skill/0157	武剑技　击飞的精髓
+[ability_skill]	ability/skill/0205	武剑技　击飞的精髓
+[ability_skill]	ability/skill/0155	武剑技　一刀的精髓
+[ability_skill]	ability/skill/0203	武剑技　一刀的精髓
+[ability_skill]	ability/skill/0156	武剑技　一刀追击的精髓
+[ability_skill]	ability/skill/0204	武剑技　一刀追击的精髓
+[ability_skill]	ability/skill/0164	武剑技　突壁的精髓
+[ability_skill]	ability/skill/0212	武剑技　突壁的精髓
+[ability_skill]	ability/skill/0171	武剑技　驱除子弹的精髓
+[ability_skill]	ability/skill/0219	武剑技　驱除子弹的精髓
+[ability_skill]	ability/skill/0186	武剑技　碎末斩的精髓
+[ability_skill]	ability/skill/0234	武剑技　碎末斩的精髓
+[ability_skill]	ability/skill/0175	武剑技　枯叶微尘
+[ability_skill]	ability/skill/0223	武剑技　枯叶微尘
+[ability_skill]	ability/skill/0185	武剑技　空中回旋斩
+[ability_skill]	ability/skill/0233	武剑技　空中回旋斩
+[ability_skill]	ability/skill/0177	武剑技　踏步一闪
+[ability_skill]	ability/skill/0225	武剑技　踏步一闪
+[ability_skill]	ability/skill/0149	武剑技　追击的精髓
+[ability_skill]	ability/skill/0197	武剑技　追击的精髓
+[ability_skill]	ability/skill/0014	掷出武器
+[ability_skill]	ability/skill/0013	捡拾武器
+[ability_skill]	ability/skill/0000	走路／奔跑
+[ability_skill]	ability/skill/0249	毒弹心得
+[ability_skill]	ability/skill/0297	毒弹心得
+[ability_skill]	ability/skill/0265	流星加护
+[ability_skill]	ability/skill/0313	流星加护
+[ability_skill]	ability/skill/0075	封铳法的精髓
+[ability_skill]	ability/skill/0125	封铳法的精髓
+[ability_skill]	ability/skill/0046	放水灯
+[ability_skill]	ability/skill/0096	放水灯
+[ability_skill]	ability/skill/0282	炎龙　咆哮
+[ability_skill]	ability/skill/0330	炎龙　咆哮
+[ability_skill]	ability/skill/0281	炎龙　滑翔
+[ability_skill]	ability/skill/0329	炎龙　滑翔
+[ability_skill]	ability/skill/0251	炎龙　连弹
+[ability_skill]	ability/skill/0299	炎龙　连弹
+[ability_skill]	ability/skill/0021	炎龙之型
+[ability_skill]	ability/skill/0077	无刀转杀的精髓
+[ability_skill]	ability/skill/0127	无刀转杀的精髓
+[ability_skill]	ability/skill/0148	无念坊的心得
+[ability_skill]	ability/skill/0196	无念坊的心得
+[ability_skill]	ability/skill/0086	空手反击的精髓
+[ability_skill]	ability/skill/0136	空手反击的精髓
+[ability_skill]	ability/skill/0257	瞬击靠
+[ability_skill]	ability/skill/0305	瞬击靠
+[ability_skill]	ability/skill/0263	短枪段位　七段
+[ability_skill]	ability/skill/0311	短枪段位　七段
+[ability_skill]	ability/skill/0275	短枪段位　九段
+[ability_skill]	ability/skill/0323	短枪段位　九段
+[ability_skill]	ability/skill/0253	短枪段位　五段
+[ability_skill]	ability/skill/0301	短枪段位　五段
+[ability_skill]	ability/skill/0273	短枪段位　八段
+[ability_skill]	ability/skill/0321	短枪段位　八段
+[ability_skill]	ability/skill/0256	短枪段位　六段
+[ability_skill]	ability/skill/0304	短枪段位　六段
+[ability_skill]	ability/skill/0235	短枪段位　初段
+[ability_skill]	ability/skill/0283	短枪段位　初段
+[ability_skill]	ability/skill/0241	短枪段位　叁段
+[ability_skill]	ability/skill/0289	短枪段位　叁段
+[ability_skill]	ability/skill/0250	短枪段位　四段
+[ability_skill]	ability/skill/0298	短枪段位　四段
+[ability_skill]	ability/skill/0237	短枪段位　贰段
+[ability_skill]	ability/skill/0285	短枪段位　贰段
+[ability_skill]	ability/skill/0030	爆殴的精髓
+[ability_skill]	ability/skill/0269	粉碎护手
+[ability_skill]	ability/skill/0317	粉碎护手
+[ability_skill]	ability/skill/0348	美技　饮酒赏月
+[ability_skill]	ability/skill/0396	美技　饮酒赏月
+[ability_skill]	ability/skill/0173	美技　枯叶撩乱
+[ability_skill]	ability/skill/0221	美技　枯叶撩乱
+[ability_skill]	ability/skill/0349	美技　饮酒赏花
+[ability_skill]	ability/skill/0397	美技　饮酒赏花
+[ability_skill]	ability/skill/0184	美技　闪之太刀
+[ability_skill]	ability/skill/0232	美技　闪之太刀
+[ability_skill]	ability/skill/0166	美技　霞之太刀
+[ability_skill]	ability/skill/0214	美技　霞之太刀
+[ability_skill]	ability/skill/0365	美技　流风化劲
+[ability_skill]	ability/skill/0413	美技　流风化劲
+[ability_skill]	ability/skill/0169	美技　见风转舵
+[ability_skill]	ability/skill/0217	美技　见风转舵
+[ability_skill]	ability/skill/0020	背面射击
+[ability_skill]	ability/skill/0261	烟花的精髓
+[ability_skill]	ability/skill/0309	烟花的精髓
+[ability_skill]	ability/skill/0048	蜜柑的精髓
+[ability_skill]	ability/skill/0098	蜜柑的精髓
+[ability_skill]	ability/skill/0236	纵身连弹
+[ability_skill]	ability/skill/0284	纵身连弹
+[ability_skill]	ability/skill/0028	踩踏追击的精髓
+[ability_skill]	ability/skill/0027	上踢追击的精髓
+[ability_skill]	ability/skill/0035	踹落的精髓
+[ability_skill]	ability/skill/0019	轰击
+[ability_skill]	ability/skill/0255	连射速度上升
+[ability_skill]	ability/skill/0303	连射速度上升
+[ability_skill]	ability/skill/0003	连击
+[ability_skill]	ability/skill/0139	连击　轰
+[ability_skill]	ability/skill/0187	连击　轰
+[ability_skill]	ability/skill/0142	连击　轰闪
+[ability_skill]	ability/skill/0190	连击　轰闪
+[ability_skill]	ability/skill/0029	连击的精髓
+[ability_skill]	ability/skill/0248	酸性弹心得
+[ability_skill]	ability/skill/0296	酸性弹心得
+[ability_skill]	ability/skill/0031	重击的精髓
+[ability_skill]	ability/skill/0267	枪技　击入的精髓
+[ability_skill]	ability/skill/0315	枪技　击入的精髓
+[ability_skill]	ability/skill/0274	枪技　起身枪击的精髓
+[ability_skill]	ability/skill/0322	枪技　起身枪击的精髓
+[ability_skill]	ability/skill/0258	枪技　贴墙枪击的精髓
+[ability_skill]	ability/skill/0306	枪技　贴墙枪击的精髓
+[ability_skill]	ability/skill/0277	枪技　摔投的精髓
+[ability_skill]	ability/skill/0325	枪技　摔投的精髓
+[ability_skill]	ability/skill/0240	枪技　滑行的精髓
+[ability_skill]	ability/skill/0288	枪技　滑行的精髓
+[ability_skill]	ability/skill/0270	枪技　侧边射击的精髓
+[ability_skill]	ability/skill/0318	枪技　侧边射击的精髓
+[ability_skill]	ability/skill/0239	枪技　追击的精髓
+[ability_skill]	ability/skill/0287	枪技　追击的精髓
+[ability_skill]	ability/skill/0268	枪技　速射连击的精髓
+[ability_skill]	ability/skill/0316	枪技　速射连击的精髓
+[ability_skill]	ability/skill/0252	枪技　拉远射击的精髓
+[ability_skill]	ability/skill/0300	枪技　拉远射击的精髓
+[ability_skill]	ability/skill/0266	枪技　拉远追击的精髓
+[ability_skill]	ability/skill/0314	枪技　拉远追击的精髓
+[ability_skill]	ability/skill/0339	强化枪击
+[ability_skill]	ability/skill/0387	强化枪击
+[ability_skill]	ability/skill/0355	镰鼬
+[ability_skill]	ability/skill/0403	镰鼬
+[ability_skill]	ability/skill/0246	闪光弹心得
+[ability_skill]	ability/skill/0294	闪光弹心得
+[ability_skill]	ability/skill/0056	斗神加护
+[ability_skill]	ability/skill/0106	斗神加护
+[ability_skill]	ability/skill/0247	雷击弹心得
+[ability_skill]	ability/skill/0295	雷击弹心得
+[ability_skill]	ability/skill/0081	隐鞘之太刀
+[ability_skill]	ability/skill/0131	隐鞘之太刀
+[ability_skill]	ability/skill/0026	脸部重击的精髓
+[ability_skill]	ability/skill/0073	战吼之声
+[ability_skill]	ability/skill/0123	战吼之声
+[ability_skill]	ability/skill/0178	鬼神加护
+[ability_skill]	ability/skill/0226	鬼神加护
+[ability_skill]	ability/skill/0335	凤凰加护
+[ability_skill]	ability/skill/0383	凤凰加护
+[ability_skill]	ability/skill/0023	凤凰阵
+[ability_skill]	ability/skill/0334	凤凰阵　初段
+[ability_skill]	ability/skill/0382	凤凰阵　初段
+[ability_skill]	ability/skill/0337	凤凰阵　叁段
+[ability_skill]	ability/skill/0385	凤凰阵　叁段
+[ability_skill]	ability/skill/0336	凤凰阵　贰段
+[ability_skill]	ability/skill/0384	凤凰阵　贰段
+[ability_skill]	ability/skill/0181	龙牙　弧风斩
+[ability_skill]	ability/skill/0229	龙牙　弧风斩
+[ability_skill]	ability/skill/0018	龙牙一闪
+[ability_skill]	ability/skill/0016	龙翼之阵
+[ability_skill]	ability/skill/0070	龙翼疾风
+[ability_skill]	ability/skill/0120	龙翼疾风
+[ability_skill]	ability/skill/0071	龙翼舞
+[ability_skill]	ability/skill/0121	龙翼舞
+[activity_list_activity_detail]	activity_list/activity_detail/use_taishi_skill_1000	在战斗中发动1000次队士能力
+[activity_list_activity_detail]	activity_list/activity_detail/use_taishi_skill_1500	在战斗中发动1500次队士能力
+[activity_list_activity_detail]	activity_list/activity_detail/use_taishi_skill_500	在战斗中发动500次队士能力
+[activity_list_activity_name]	activity_list/activity_name/use_taishi_skill_1000	发动1000次队士技能
+[activity_list_activity_name]	activity_list/activity_name/use_taishi_skill_1500	发动1500次队士技能
+[activity_list_activity_name]	activity_list/activity_name/use_taishi_skill_500	发动500次队士技能
+[etc]	etc/s_action_equip_check/0000	装备
+[etc]	etc/s_szBtlWeapon_NoWeapon/0000	无装备
+[graphics_text_common]	Equip/04	尚未装备的部位有可装备的防具
+[graphics_text_common]	Equip/01	武具衍生图
+[graphics_text_common]	Equip/02	总防御力
+[graphics_text_common]	Equip/03	选择中
+[item_weapon_map]	WEMAP001	鲔鱼
+[item_weapon_map]	WEMAP008	三爪耙
+[item_weapon_map]	WEMAP012	圆木
+[item_weapon_map]	WEMAP013	旧船桨
+[item_weapon_map]	WEMAP020	居酒屋的桌子
+[item_weapon_map]	WEMAP021	木盆
+[item_weapon_map]	WEMAP015	腐朽树枝
+[item_weapon_map]	WEMAP017	都城外的桌子
+[item_weapon_map]	WEMAP018	都城外的椅子
+[item_weapon_map]	WEMAP024	浮木
+[item_weapon_map]	WEMAP011	木炭稻草包
+[item_weapon_map]	WEMAP023	榻榻米
+[item_weapon_map]	WEMAP027	福福屋的桌子
+[item_weapon_map]	WEMAP019	立饮酒馆的桌子
+[item_weapon_map]	WEMAP006	看板
+[item_weapon_map]	WEMAP026	笼子
+[item_weapon_map]	WEMAP025	红桶
+[item_weapon_map]	WEMAP004	路边的桌子
+[item_weapon_map]	WEMAP003	路边的椅子
+[item_weapon_map]	WEMAP002	酒馆的椅子
+[item_weapon_map]	WEMAP022	金色的壶
+[item_weapon_map]	WEMAP007	铁锹
+[item_weapon_map]	WEMAP014	镰刀
+[item_weapon_map]	WEMAP016	长木材
+[leader_skill_list]	l_skill_052;SKILL_DETAIL	大幅强化伍长的队士能力效果\n无法发动热血动作
+[leader_skill_list]	l_skill_055;SKILL_DETAIL	大幅强化伍长的队士能力效果\n玩家昏厥几率上升
+[leader_skill_list]	l_skill_054;SKILL_DETAIL	大幅强化伍长的队士能力效果\n玩家视野变得模糊
+[leader_skill_list]	l_skill_049;SKILL_DETAIL	大幅强化伍长的队士能力效果\n减少玩家防御力（大）
+[leader_skill_list]	l_skill_050;SKILL_DETAIL	大幅强化伍长的队士能力效果\n玩家无法防御
+[leader_skill_list]	l_skill_051;SKILL_DETAIL	大幅强化伍长的队士能力效果\n玩家无法闪避
+[leader_skill_list]	l_skill_053;SKILL_DETAIL	大幅强化伍长的队士能力效果\n玩家无法使用武器
+[leader_skill_list]	l_skill_005;SKILL_DETAIL	体力闪烁红光时\n提升玩家攻击力（特大）
+[leader_skill_list]	l_skill_013;SKILL_DETAIL	体力闪烁红光时\n提升玩家防御力（极大）
+[leader_skill_list]	l_skill_044;SKILL_DETAIL	体力闪烁红光时\n强化所有队士的充填速度（极大）
+[leader_skill_list]	l_skill_036;SKILL_DETAIL	体力闪烁红光时\n强化所有队士提升恢复力效果（极大）
+[leader_skill_list]	l_skill_006;SKILL_DETAIL	根据刀队士的人数\n提升玩家攻击力（极大）
+[leader_skill_list]	l_skill_014;SKILL_DETAIL	根据刀队士的人数\n提升玩家防御力（极大）
+[leader_skill_list]	l_skill_021;SKILL_DETAIL	根据刀队士的人数\n自动恢复玩家体力（极大）
+[leader_skill_list]	l_skill_045;SKILL_DETAIL	根据刀队士的人数\n强化所有队士的充填速度（极大）
+[leader_skill_list]	l_skill_037;SKILL_DETAIL	根据刀队士的人数\n强化所有队士提升能力与恢复力效果（极大）
+[leader_skill_list]	l_skill_030;SKILL_NAME	励守·叁
+[leader_skill_list]	l_skill_028;SKILL_NAME	励守·壹
+[leader_skill_list]	l_skill_029;SKILL_NAME	励守·贰
+[leader_skill_list]	l_skill_031;SKILL_NAME	励守·极
+[leader_skill_list]	l_skill_026;SKILL_NAME	励攻·叁
+[leader_skill_list]	l_skill_024;SKILL_NAME	励攻·壹
+[leader_skill_list]	l_skill_025;SKILL_NAME	励攻·贰
+[leader_skill_list]	l_skill_027;SKILL_NAME	励攻·极
+[leader_skill_list]	l_skill_034;SKILL_NAME	励愈·叁
+[leader_skill_list]	l_skill_032;SKILL_NAME	励愈·壹
+[leader_skill_list]	l_skill_033;SKILL_NAME	励愈·贰
+[leader_skill_list]	l_skill_035;SKILL_NAME	励愈·极
+[leader_skill_list]	l_skill_014;SKILL_NAME	坚守刀众
+[leader_skill_list]	l_skill_015;SKILL_NAME	坚守长枪众
+[leader_skill_list]	l_skill_016;SKILL_NAME	坚守火枪众
+[leader_skill_list]	l_skill_011;SKILL_NAME	守将·叁
+[leader_skill_list]	l_skill_009;SKILL_NAME	守将·壹
+[leader_skill_list]	l_skill_010;SKILL_NAME	守将·贰
+[leader_skill_list]	l_skill_012;SKILL_NAME	守将·极
+[leader_skill_list]	l_skill_018;SKILL_DETAIL	常时自动恢复玩家体力（中）
+[leader_skill_list]	l_skill_019;SKILL_DETAIL	常时自动恢复玩家体力（大）
+[leader_skill_list]	l_skill_017;SKILL_DETAIL	常时自动恢复玩家体力（小）
+[leader_skill_list]	l_skill_020;SKILL_DETAIL	常时自动恢复玩家体力（特大）
+[leader_skill_list]	l_skill_002;SKILL_DETAIL	常时提升玩家攻击力（中）
+[leader_skill_list]	l_skill_003;SKILL_DETAIL	常时提升玩家攻击力（大）
+[leader_skill_list]	l_skill_001;SKILL_DETAIL	常时提升玩家攻击力（小）
+[leader_skill_list]	l_skill_004;SKILL_DETAIL	常时提升玩家攻击力（特大）
+[leader_skill_list]	l_skill_048;SKILL_DETAIL	常时提升玩家的\n攻击力和防御力（极大）
+[leader_skill_list]	l_skill_059;SKILL_DETAIL	常时强化玩家的攻击力（极大）\n并减少防御力（大）
+[leader_skill_list]	l_skill_010;SKILL_DETAIL	常时提升玩家防御力（中）
+[leader_skill_list]	l_skill_011;SKILL_DETAIL	常时提升玩家防御力（大）
+[leader_skill_list]	l_skill_009;SKILL_DETAIL	常时提升玩家防御力（小）
+[leader_skill_list]	l_skill_012;SKILL_DETAIL	常时提升玩家防御力（特大）
+[leader_skill_list]	l_skill_041;SKILL_DETAIL	常时强化所有队士的充填速度（中）
+[leader_skill_list]	l_skill_042;SKILL_DETAIL	常时强化所有队士的充填速度（大）
+[leader_skill_list]	l_skill_040;SKILL_DETAIL	常时强化所有队士的充填速度（小）
+[leader_skill_list]	l_skill_043;SKILL_DETAIL	常时强化所有队士的充填速度（特大）
+[leader_skill_list]	l_skill_061;SKILL_DETAIL	常时强化所有队士的\n攻击·防御·恢复效果（极大）
+[leader_skill_list]	l_skill_029;SKILL_DETAIL	常时强化守备队士守备力上升效果（中）
+[leader_skill_list]	l_skill_030;SKILL_DETAIL	常时强化守备队士守备力上升效果（大）
+[leader_skill_list]	l_skill_028;SKILL_DETAIL	常时强化守备队士守备力上升效果（小）
+[leader_skill_list]	l_skill_031;SKILL_DETAIL	常时强化守备队士守备力上升效果（特大）
+[leader_skill_list]	l_skill_025;SKILL_DETAIL	常时强化攻击队士攻击力上升效果（中）
+[leader_skill_list]	l_skill_026;SKILL_DETAIL	常时强化攻击队士攻击力上升效果（大）
+[leader_skill_list]	l_skill_024;SKILL_DETAIL	常时强化攻击队士攻击力上升效果（小）
+[leader_skill_list]	l_skill_027;SKILL_DETAIL	常时强化攻击队士攻击力上升效果（特大）
+[leader_skill_list]	l_skill_033;SKILL_DETAIL	常时强化医护队士的恢复量（中）
+[leader_skill_list]	l_skill_034;SKILL_DETAIL	常时强化医护队士的恢复量（大）
+[leader_skill_list]	l_skill_032;SKILL_DETAIL	常时强化医护队士的恢复量（小）
+[leader_skill_list]	l_skill_035;SKILL_DETAIL	常时强化医护队士的恢复量（特大）
+[leader_skill_list]	l_skill_057;SKILL_DETAIL	常时增加１格队士栏位
+[leader_skill_list]	l_skill_056;SKILL_DETAIL	常时增加１格队士栏位\n减少玩家防御力（小）
+[leader_skill_list]	l_skill_058;SKILL_DETAIL	常时增加１格队士栏位\n强化伍长的充填速度（大）
+[leader_skill_list]	l_skill_060;SKILL_DETAIL	常时增加１格队士栏位\n强化所有队士的充填速度（大）
+[leader_skill_list]	l_skill_062;SKILL_DETAIL	常时增加１格队士栏位\n强化所有队士的充填速度（大）
+[leader_skill_list]	l_skill_062;SKILL_NAME	御陵志士
+[leader_skill_list]	l_skill_059;SKILL_NAME	怒龙纹章
+[leader_skill_list]	l_skill_060;SKILL_NAME	极·侠义之道
+[leader_skill_list]	l_skill_007;SKILL_DETAIL	根据长枪队士的人数\n提升玩家攻击力（极大）
+[leader_skill_list]	l_skill_015;SKILL_DETAIL	根据长枪队士的人数\n提升玩家防御力（极大）
+[leader_skill_list]	l_skill_022;SKILL_DETAIL	根据长枪队士的人数\n自动恢复玩家体力（极大）
+[leader_skill_list]	l_skill_046;SKILL_DETAIL	根据长枪队士的人数\n强化所有队士的充填速度（极大）
+[leader_skill_list]	l_skill_038;SKILL_DETAIL	根据长枪队士的人数\n强化所有队士提升能力与恢复力效果（极大）
+[leader_skill_list]	l_skill_048;SKILL_NAME	武瓮雷男神
+[leader_skill_list]	l_skill_037;SKILL_NAME	激励刀众
+[leader_skill_list]	l_skill_038;SKILL_NAME	激励长枪众
+[leader_skill_list]	l_skill_039;SKILL_NAME	激励火枪众
+[leader_skill_list]	l_skill_006;SKILL_NAME	无双刀众
+[leader_skill_list]	l_skill_007;SKILL_NAME	无双长枪众
+[leader_skill_list]	l_skill_008;SKILL_NAME	无双火枪众
+[leader_skill_list]	l_skill_005;SKILL_NAME	狂斗将
+[leader_skill_list]	l_skill_003;SKILL_NAME	猛将·叁
+[leader_skill_list]	l_skill_001;SKILL_NAME	猛将·壹
+[leader_skill_list]	l_skill_002;SKILL_NAME	猛将·贰
+[leader_skill_list]	l_skill_004;SKILL_NAME	猛将·极
+[leader_skill_list]	l_skill_019;SKILL_NAME	愈将·叁
+[leader_skill_list]	l_skill_017;SKILL_NAME	愈将·壹
+[leader_skill_list]	l_skill_018;SKILL_NAME	愈将·贰
+[leader_skill_list]	l_skill_020;SKILL_NAME	愈将·极
+[leader_skill_list]	l_skill_061;SKILL_NAME	真·新选组
+[leader_skill_list]	l_skill_021;SKILL_NAME	神愈刀众
+[leader_skill_list]	l_skill_022;SKILL_NAME	神愈长枪众
+[leader_skill_list]	l_skill_023;SKILL_NAME	神愈火枪众
+[leader_skill_list]	l_skill_045;SKILL_NAME	神速刀众
+[leader_skill_list]	l_skill_046;SKILL_NAME	神速长枪众
+[leader_skill_list]	l_skill_047;SKILL_NAME	神速火枪众
+[leader_skill_list]	l_skill_042;SKILL_NAME	神速·叁
+[leader_skill_list]	l_skill_040;SKILL_NAME	神速·壹
+[leader_skill_list]	l_skill_041;SKILL_NAME	神速·贰
+[leader_skill_list]	l_skill_043;SKILL_NAME	神速·极
+[leader_skill_list]	l_skill_057;SKILL_NAME	侠义心肠
+[leader_skill_list]	l_skill_058;SKILL_NAME	人情义理
+[leader_skill_list]	l_skill_049;SKILL_NAME	双面刃·励守
+[leader_skill_list]	l_skill_052;SKILL_NAME	双面刃·励技
+[leader_skill_list]	l_skill_053;SKILL_NAME	双面刃·励武
+[leader_skill_list]	l_skill_055;SKILL_NAME	双面刃·励气
+[leader_skill_list]	l_skill_054;SKILL_NAME	双面刃·励视
+[leader_skill_list]	l_skill_051;SKILL_NAME	双面刃·励避
+[leader_skill_list]	l_skill_050;SKILL_NAME	双面刃·励防
+[leader_skill_list]	l_skill_056;SKILL_NAME	双面刃·栏防
+[leader_skill_list]	l_skill_013;SKILL_NAME	铁壁将
+[leader_skill_list]	l_skill_008;SKILL_DETAIL	根据火枪队士的人数\n提升玩家攻击力（极大）
+[leader_skill_list]	l_skill_016;SKILL_DETAIL	根据火枪队士的人数\n提升玩家防御力（极大）
+[leader_skill_list]	l_skill_023;SKILL_DETAIL	根据火枪队士的人数\n自动恢复玩家体力（极大）
+[leader_skill_list]	l_skill_047;SKILL_DETAIL	根据火枪队士的人数\n强化所有队士的充填速度（极大）
+[leader_skill_list]	l_skill_039;SKILL_DETAIL	根据火枪队士的人数\n强化所有队士提升能力与恢复力效果（极大）
+[normal_skill_list]	n_skill_112;SKILL_USE_MESSAGE	减缓时间的流速
+[normal_skill_list]	n_skill_124;SKILL_USE_MESSAGE	抓住敌人吸收体力（极大）
+[normal_skill_list]	n_skill_124;SKILL_DETAIL	抓住敌人吸收体力\n并恢复玩家的体力（特大）
+[normal_skill_list]	n_skill_020;SKILL_USE_MESSAGE	获得破防效果
+[normal_skill_list]	n_skill_051;SKILL_DETAIL	逼近目标
+[normal_skill_list]	n_skill_063;SKILL_DETAIL	中量恢复玩家体力
+[normal_skill_list]	n_skill_064;SKILL_DETAIL	大量恢复玩家体力
+[normal_skill_list]	n_skill_062;SKILL_DETAIL	少量恢复玩家的体力
+[normal_skill_list]	n_skill_066;SKILL_DETAIL	极大量恢复玩家的体力
+[normal_skill_list]	n_skill_114;SKILL_DETAIL	极大量恢复玩家的体力
+[normal_skill_list]	n_skill_065;SKILL_DETAIL	特大量恢复玩家体力
+[normal_skill_list]	n_skill_052;SKILL_DETAIL	玩家的体力降到１\n长时间提升攻击力（极大）
+[normal_skill_list]	n_skill_071;SKILL_DETAIL	解除玩家异常状态
+[normal_skill_list]	n_skill_073;SKILL_DETAIL	解除玩家异常状态并中量恢复体力
+[normal_skill_list]	n_skill_074;SKILL_DETAIL	解除玩家异常状态并大量恢复体力
+[normal_skill_list]	n_skill_072;SKILL_DETAIL	解除玩家异常状态并少量恢复体力
+[normal_skill_list]	n_skill_075;SKILL_DETAIL	解除玩家异常状态并特大量恢复体力
+[normal_skill_list]	n_skill_118;SKILL_DETAIL	解除玩家异常状态\n特大量恢复体力
+[normal_skill_list]	n_skill_106;SKILL_DETAIL	极大量充填玩家斗气
+[normal_skill_list]	n_skill_115;SKILL_DETAIL	极大量充填玩家斗气
+[normal_skill_list]	n_skill_119;SKILL_DETAIL	极大量充填玩家斗气
+[normal_skill_list]	n_skill_008;SKILL_USE_MESSAGE	提升一刀之型攻击力（中）
+[normal_skill_list]	n_skill_009;SKILL_USE_MESSAGE	提升一刀之型攻击力（大）
+[normal_skill_list]	n_skill_011;SKILL_USE_MESSAGE	提升一刀之型攻击力（极大）
+[normal_skill_list]	n_skill_010;SKILL_USE_MESSAGE	提升一刀之型攻击力（特大）
+[normal_skill_list]	n_skill_122;SKILL_DETAIL	一定时间内使接近玩家的敌人跌倒
+[normal_skill_list]	n_skill_059;SKILL_DETAIL	一定时间内赋予玩家对火枪的抗性
+[normal_skill_list]	n_skill_008;SKILL_DETAIL	一定时间内\n提升玩家的一刀之型攻击力（中）
+[normal_skill_list]	n_skill_009;SKILL_DETAIL	一定时间内\n提升玩家的一刀之型攻击力（大）
+[normal_skill_list]	n_skill_011;SKILL_DETAIL	一定时间内\n提升玩家的一刀之型攻击力（极大）
+[normal_skill_list]	n_skill_010;SKILL_DETAIL	一定时间内\n提升玩家的一刀之型攻击力（特大）
+[normal_skill_list]	n_skill_004;SKILL_DETAIL	一定时间内\n提升玩家的乱舞之型攻击力（中）
+[normal_skill_list]	n_skill_005;SKILL_DETAIL	一定时间内\n提升玩家的乱舞之型攻击力（大）
+[normal_skill_list]	n_skill_007;SKILL_DETAIL	一定时间内\n提升玩家的乱舞之型攻击力（极大）
+[normal_skill_list]	n_skill_006;SKILL_DETAIL	一定时间内\n提升玩家的乱舞之型攻击力（特大）
+[normal_skill_list]	n_skill_068;SKILL_DETAIL	一定时间内自动恢复玩家体力（中）
+[normal_skill_list]	n_skill_069;SKILL_DETAIL	一定时间内自动恢复玩家体力（大）
+[normal_skill_list]	n_skill_067;SKILL_DETAIL	一定时间内自动恢复玩家体力（小）
+[normal_skill_list]	n_skill_070;SKILL_DETAIL	一定时间内自动恢复玩家体力（特大）
+[normal_skill_list]	n_skill_113;SKILL_DETAIL	一定时间内自动恢复玩家体力（特大）
+[normal_skill_list]	n_skill_002;SKILL_DETAIL	一定时间内提升玩家的攻击力（中）
+[normal_skill_list]	n_skill_003;SKILL_DETAIL	一定时间内提升玩家的攻击力（大）
+[normal_skill_list]	n_skill_001;SKILL_DETAIL	一定时间内提升玩家的攻击力（小）
+[normal_skill_list]	n_skill_016;SKILL_DETAIL	一定时间内\n提升玩家的格斗之型攻击力（中）
+[normal_skill_list]	n_skill_017;SKILL_DETAIL	一定时间内\n提升玩家的格斗之型攻击力（大）
+[normal_skill_list]	n_skill_019;SKILL_DETAIL	一定时间内\n提升玩家的格斗之型攻击力（极大）
+[normal_skill_list]	n_skill_116;SKILL_DETAIL	一定时间内提升玩家的攻击力（极大）
+[normal_skill_list]	n_skill_018;SKILL_DETAIL	一定时间内\n提升玩家的格斗之型攻击力（特大）
+[normal_skill_list]	n_skill_012;SKILL_DETAIL	一定时间内\n提升玩家的短枪之型攻击力（中）
+[normal_skill_list]	n_skill_013;SKILL_DETAIL	一定时间内\n提升玩家的短枪之型攻击力（大）
+[normal_skill_list]	n_skill_015;SKILL_DETAIL	一定时间内\n提升玩家的短枪之型攻击力（极大）
+[normal_skill_list]	n_skill_014;SKILL_DETAIL	一定时间内\n提升玩家的短枪之型攻击力（特大）
+[normal_skill_list]	n_skill_055;SKILL_DETAIL	一定时间内提升玩家的防御力（中）
+[normal_skill_list]	n_skill_056;SKILL_DETAIL	一定时间内提升玩家的防御力（大）
+[normal_skill_list]	n_skill_054;SKILL_DETAIL	一定时间内提升玩家的防御力（小）
+[normal_skill_list]	n_skill_058;SKILL_DETAIL	一定时间内提升玩家的防御力（极大）
+[normal_skill_list]	n_skill_057;SKILL_DETAIL	一定时间内提升玩家的防御力（特大）
+[normal_skill_list]	n_skill_061;SKILL_DETAIL	一定时间内延长玩家的闪避距离
+[normal_skill_list]	n_skill_020;SKILL_DETAIL	玩家在一定时间内获得破防效果
+[normal_skill_list]	n_skill_060;SKILL_DETAIL	一定时间内玩家不会昏厥
+[normal_skill_list]	n_skill_125;SKILL_DETAIL	一定时间内弹开所有攻击
+[normal_skill_list]	n_skill_104;SKILL_DETAIL	一定时间内提升所有队士的充填速度（中）
+[normal_skill_list]	n_skill_105;SKILL_DETAIL	一定时间内提升所有队士的充填速度（大）
+[normal_skill_list]	n_skill_103;SKILL_DETAIL	一定时间内提升所有队士的充填速度（小）
+[normal_skill_list]	n_skill_120;SKILL_DETAIL	一定时间内攻击退缩的敌人\n可立即使其无法战斗
+[normal_skill_list]	n_skill_031;SKILL_DETAIL	一定时间内提升毒属性攻击力（大）
+[normal_skill_list]	n_skill_033;SKILL_DETAIL	一定时间内提升毒属性攻击力（极大）
+[normal_skill_list]	n_skill_032;SKILL_DETAIL	一定时间内提升毒属性攻击力（特大）
+[normal_skill_list]	n_skill_022;SKILL_DETAIL	一定时间内提升火属性攻击力（大）
+[normal_skill_list]	n_skill_024;SKILL_DETAIL	一定时间内提升火属性攻击力（极大）
+[normal_skill_list]	n_skill_023;SKILL_DETAIL	一定时间内提升火属性攻击力（特大）
+[normal_skill_list]	n_skill_028;SKILL_DETAIL	一定时间内提升闪属性攻击力（大）
+[normal_skill_list]	n_skill_030;SKILL_DETAIL	一定时间内提升闪属性攻击力（极大）
+[normal_skill_list]	n_skill_029;SKILL_DETAIL	一定时间内提升闪属性攻击力（特大）
+[normal_skill_list]	n_skill_025;SKILL_DETAIL	一定时间内提升雷属性攻击力（大）
+[normal_skill_list]	n_skill_027;SKILL_DETAIL	一定时间内提升雷属性攻击力（极大）
+[normal_skill_list]	n_skill_026;SKILL_DETAIL	一定时间内提升雷属性攻击力（特大）
+[normal_skill_list]	n_skill_014;SKILL_NAME	三连射
+[normal_skill_list]	n_skill_056;SKILL_NAME	不退缩
+[normal_skill_list]	n_skill_036;SKILL_DETAIL	从中距离发射火焰使敌人陷入燃烧状态
+[normal_skill_list]	n_skill_040;SKILL_DETAIL	从中距离用闪光妨碍敌人的视线
+[normal_skill_list]	n_skill_041;SKILL_DETAIL	中距离发动电击并麻痹敌人
+[normal_skill_list]	n_skill_048;SKILL_DETAIL	用重力球吸引中距离范围内的敌人
+[normal_skill_list]	n_skill_004;SKILL_USE_MESSAGE	提升乱舞之型攻击力（中）
+[normal_skill_list]	n_skill_005;SKILL_USE_MESSAGE	提升乱舞之型攻击力（大）
+[normal_skill_list]	n_skill_007;SKILL_USE_MESSAGE	乱舞之型的攻击力上升（极大）
+[normal_skill_list]	n_skill_006;SKILL_USE_MESSAGE	提升乱舞之型攻击力（特大）
+[normal_skill_list]	n_skill_052;SKILL_USE_MESSAGE	体力变成１并提升攻击力（极大）
+[normal_skill_list]	n_skill_063;SKILL_USE_MESSAGE	中量恢复体力
+[normal_skill_list]	n_skill_121;SKILL_USE_MESSAGE	削减体力，提升攻击力（极大）
+[normal_skill_list]	n_skill_064;SKILL_USE_MESSAGE	大量恢复体力
+[normal_skill_list]	n_skill_062;SKILL_USE_MESSAGE	少量恢复体力
+[normal_skill_list]	n_skill_066;SKILL_USE_MESSAGE	极大量恢复体力
+[normal_skill_list]	n_skill_114;SKILL_USE_MESSAGE	极大量恢复体力
+[normal_skill_list]	n_skill_065;SKILL_USE_MESSAGE	超大量恢复体力
+[normal_skill_list]	n_skill_068;SKILL_USE_MESSAGE	自动恢复体力（中）
+[normal_skill_list]	n_skill_069;SKILL_USE_MESSAGE	自动恢复体力（大）
+[normal_skill_list]	n_skill_067;SKILL_USE_MESSAGE	自动恢复体力（小）
+[normal_skill_list]	n_skill_070;SKILL_USE_MESSAGE	自动恢复体力（特大）
+[normal_skill_list]	n_skill_113;SKILL_USE_MESSAGE	自动恢复体力（特大）
+[normal_skill_list]	n_skill_121;SKILL_DETAIL	减少体力至闪烁红光\n提升玩家攻击力（极大）
+[normal_skill_list]	n_skill_093;SKILL_NAME	男子汉大丈夫
+[normal_skill_list]	n_skill_062;SKILL_NAME	伤药
+[normal_skill_list]	n_skill_028;SKILL_NAME	光师
+[normal_skill_list]	n_skill_125;SKILL_USE_MESSAGE	弹开所有攻击
+[normal_skill_list]	n_skill_111;SKILL_DETAIL	所有敌人凶暴化或受到大量伤害
+[normal_skill_list]	n_skill_086;SKILL_USE_MESSAGE	提升所有能力效果（中）
+[normal_skill_list]	n_skill_087;SKILL_USE_MESSAGE	提升所有能力效果（大）
+[normal_skill_list]	n_skill_085;SKILL_USE_MESSAGE	提升所有能力效果（小）
+[normal_skill_list]	n_skill_088;SKILL_USE_MESSAGE	提升所有能力效果（特大）
+[normal_skill_list]	n_skill_123;SKILL_DETAIL	所有人跳舞时会累积热血量表\n并恢复体力
+[normal_skill_list]	n_skill_104;SKILL_USE_MESSAGE	提升所有队士的充填速度（中）
+[normal_skill_list]	n_skill_105;SKILL_USE_MESSAGE	提升所有队士的充填速度（大）
+[normal_skill_list]	n_skill_103;SKILL_USE_MESSAGE	提升所有队士的充填速度（小）
+[normal_skill_list]	n_skill_100;SKILL_DETAIL	中量充填所有队士的能力
+[normal_skill_list]	n_skill_101;SKILL_DETAIL	大量充填所有队士的能力
+[normal_skill_list]	n_skill_099;SKILL_DETAIL	少量充填所有队士的能力
+[normal_skill_list]	n_skill_102;SKILL_DETAIL	极大量充填所有队士的能力
+[normal_skill_list]	n_skill_117;SKILL_DETAIL	极大量充填所有队士的能力
+[normal_skill_list]	n_skill_100;SKILL_USE_MESSAGE	中量充填所有队士的能力
+[normal_skill_list]	n_skill_101;SKILL_USE_MESSAGE	大量充填所有队士的能力
+[normal_skill_list]	n_skill_099;SKILL_USE_MESSAGE	少量充填所有队士的能力
+[normal_skill_list]	n_skill_102;SKILL_USE_MESSAGE	极大量充填所有队士的能力
+[normal_skill_list]	n_skill_117;SKILL_USE_MESSAGE	极大量充填所有队士的能力
+[normal_skill_list]	n_skill_011;SKILL_NAME	刀神加护
+[normal_skill_list]	n_skill_126;SKILL_NAME	瞬间洞察
+[normal_skill_list]	n_skill_086;SKILL_NAME	出手相助
+[normal_skill_list]	n_skill_001;SKILL_NAME	勇气
+[normal_skill_list]	n_skill_117;SKILL_NAME	北方大号令
+[normal_skill_list]	n_skill_070;SKILL_NAME	医神吐息
+[normal_skill_list]	n_skill_064;SKILL_NAME	医药师
+[normal_skill_list]	n_skill_123;SKILL_USE_MESSAGE	让周围一同跳起随兴的舞蹈
+[normal_skill_list]	n_skill_102;SKILL_NAME	商神恩宠
+[normal_skill_list]	n_skill_017;SKILL_NAME	打架
+[normal_skill_list]	n_skill_071;SKILL_NAME	恢复
+[normal_skill_list]	n_skill_061;SKILL_USE_MESSAGE	提升闪避力
+[normal_skill_list]	n_skill_101;SKILL_NAME	辅佐官
+[normal_skill_list]	n_skill_104;SKILL_NAME	强力支援
+[normal_skill_list]	n_skill_021;SKILL_NAME	天下无双
+[normal_skill_list]	n_skill_113;SKILL_NAME	奇迹爱抚
+[normal_skill_list]	n_skill_002;SKILL_NAME	奋斗
+[normal_skill_list]	n_skill_125;SKILL_NAME	护身女杰
+[normal_skill_list]	n_skill_118;SKILL_NAME	女神术法
+[normal_skill_list]	n_skill_094;SKILL_NAME	威风凛凛
+[normal_skill_list]	n_skill_080;SKILL_USE_MESSAGE	提升守备队士的能力效果（中）
+[normal_skill_list]	n_skill_081;SKILL_USE_MESSAGE	提升守备队士的能力效果（大）
+[normal_skill_list]	n_skill_079;SKILL_USE_MESSAGE	提升守备队士的能力效果（小）
+[normal_skill_list]	n_skill_012;SKILL_NAME	射击
+[normal_skill_list]	n_skill_034;SKILL_USE_MESSAGE	大范围射击攻击（远距离）
+[normal_skill_list]	n_skill_081;SKILL_NAME	后援队
+[normal_skill_list]	n_skill_077;SKILL_NAME	声援
+[normal_skill_list]	n_skill_078;SKILL_NAME	应援歌
+[normal_skill_list]	n_skill_087;SKILL_NAME	声援部队
+[normal_skill_list]	n_skill_108;SKILL_NAME	怒火中烧
+[normal_skill_list]	n_skill_109;SKILL_NAME	怒发冲冠
+[normal_skill_list]	n_skill_120;SKILL_USE_MESSAGE	使退缩的敌人无法战斗
+[normal_skill_list]	n_skill_053;SKILL_NAME	恐惧战栗
+[normal_skill_list]	n_skill_010;SKILL_NAME	恶即斩
+[normal_skill_list]	n_skill_107;SKILL_NAME	愤怒
+[normal_skill_list]	n_skill_065;SKILL_NAME	战地医疗
+[normal_skill_list]	n_skill_082;SKILL_NAME	协助
+[normal_skill_list]	n_skill_067;SKILL_NAME	医治
+[normal_skill_list]	n_skill_019;SKILL_NAME	拳神加护
+[normal_skill_list]	n_skill_050;SKILL_DETAIL	攻击连续命中时提升伤害
+[normal_skill_list]	n_skill_002;SKILL_USE_MESSAGE	提升攻击力（中）
+[normal_skill_list]	n_skill_003;SKILL_USE_MESSAGE	提升攻击力（大）
+[normal_skill_list]	n_skill_001;SKILL_USE_MESSAGE	提升攻击力（小）
+[normal_skill_list]	n_skill_077;SKILL_USE_MESSAGE	提升攻击队士的能力效果（中）
+[normal_skill_list]	n_skill_078;SKILL_USE_MESSAGE	提升攻击队士的能力效果（大）
+[normal_skill_list]	n_skill_076;SKILL_USE_MESSAGE	提升攻击队士的能力效果（小）
+[normal_skill_list]	n_skill_074;SKILL_NAME	紧急治疗
+[normal_skill_list]	n_skill_095;SKILL_NAME	救护
+[normal_skill_list]	n_skill_097;SKILL_NAME	救护支援
+[normal_skill_list]	n_skill_096;SKILL_NAME	救护员
+[normal_skill_list]	n_skill_053;SKILL_DETAIL	所有敌人同时退缩
+[normal_skill_list]	n_skill_053;SKILL_USE_MESSAGE	所有敌人同时退缩
+[normal_skill_list]	n_skill_111;SKILL_USE_MESSAGE	敌人凶暴化或受到大量伤害
+[normal_skill_list]	n_skill_051;SKILL_USE_MESSAGE	逼近敌人
+[normal_skill_list]	n_skill_126;SKILL_DETAIL	一定时间内减缓时间的流速
+[normal_skill_list]	n_skill_059;SKILL_USE_MESSAGE	弹开火枪的攻击
+[normal_skill_list]	n_skill_048;SKILL_USE_MESSAGE	吸引敌人
+[normal_skill_list]	n_skill_039;SKILL_USE_MESSAGE	贯穿敌人，使其出血（近距离）
+[normal_skill_list]	n_skill_122;SKILL_USE_MESSAGE	使敌人跌倒
+[normal_skill_list]	n_skill_008;SKILL_NAME	斩击
+[normal_skill_list]	n_skill_009;SKILL_NAME	斩铁
+[normal_skill_list]	n_skill_126;SKILL_USE_MESSAGE	减缓时间的流逝
+[normal_skill_list]	n_skill_092;SKILL_NAME	毅力
+[normal_skill_list]	n_skill_016;SKILL_USE_MESSAGE	提升格斗之型攻击力（中）
+[normal_skill_list]	n_skill_017;SKILL_USE_MESSAGE	提升格斗之型攻击力（大）
+[normal_skill_list]	n_skill_019;SKILL_USE_MESSAGE	提升格斗之型攻击力（极大）
+[normal_skill_list]	n_skill_116;SKILL_USE_MESSAGE	提升攻击力（极大）
+[normal_skill_list]	n_skill_018;SKILL_USE_MESSAGE	提升格斗之型攻击力（特大）
+[normal_skill_list]	n_skill_018;SKILL_NAME	格斗术
+[normal_skill_list]	n_skill_034;SKILL_NAME	一齐射击
+[normal_skill_list]	n_skill_045;SKILL_NAME	极·双熊击
+[normal_skill_list]	n_skill_048;SKILL_NAME	极·暗吸
+[normal_skill_list]	n_skill_049;SKILL_NAME	极·次元刀
+[normal_skill_list]	n_skill_122;SKILL_NAME	极·圆滑阵
+[normal_skill_list]	n_skill_036;SKILL_NAME	极·火焰弹
+[normal_skill_list]	n_skill_043;SKILL_NAME	极·爆裂冲
+[normal_skill_list]	n_skill_047;SKILL_NAME	极·犬舞
+[normal_skill_list]	n_skill_044;SKILL_NAME	极·猛虎霸
+[normal_skill_list]	n_skill_123;SKILL_NAME	极·愈舞
+[normal_skill_list]	n_skill_035;SKILL_NAME	极·真波动
+[normal_skill_list]	n_skill_039;SKILL_NAME	极·红剑舞
+[normal_skill_list]	n_skill_041;SKILL_NAME	极·迅雷长枪
+[normal_skill_list]	n_skill_124;SKILL_NAME	极·吸魂掌
+[normal_skill_list]	n_skill_046;SKILL_NAME	极·鸡奔
+[normal_skill_list]	n_skill_058;SKILL_NAME	武神守护
+[normal_skill_list]	n_skill_066;SKILL_NAME	武神慈悲
+[normal_skill_list]	n_skill_038;SKILL_USE_MESSAGE	毒害（近距离）
+[normal_skill_list]	n_skill_031;SKILL_USE_MESSAGE	提升毒属性攻击力（大）
+[normal_skill_list]	n_skill_033;SKILL_USE_MESSAGE	提升毒属性攻击力（极大）
+[normal_skill_list]	n_skill_032;SKILL_USE_MESSAGE	提升毒属性攻击力（特大）
+[normal_skill_list]	n_skill_031;SKILL_NAME	毒师
+[normal_skill_list]	n_skill_032;SKILL_NAME	毒性师
+[normal_skill_list]	n_skill_038;SKILL_NAME	毒烟弹
+[normal_skill_list]	n_skill_060;SKILL_USE_MESSAGE	不会昏厥
+[normal_skill_list]	n_skill_072;SKILL_NAME	治疗
+[normal_skill_list]	n_skill_075;SKILL_NAME	治疗精髓
+[normal_skill_list]	n_skill_073;SKILL_NAME	治疗剂
+[normal_skill_list]	n_skill_116;SKILL_NAME	猛汉精髓
+[normal_skill_list]	n_skill_036;SKILL_USE_MESSAGE	发射火焰使敌人燃烧（中距离）
+[normal_skill_list]	n_skill_024;SKILL_NAME	火焰大神
+[normal_skill_list]	n_skill_023;SKILL_NAME	火焰师
+[normal_skill_list]	n_skill_022;SKILL_USE_MESSAGE	提升火属性攻击力（大）
+[normal_skill_list]	n_skill_024;SKILL_USE_MESSAGE	提升火属性攻击力（极大）
+[normal_skill_list]	n_skill_023;SKILL_USE_MESSAGE	提升火属性的攻击力（特大）
+[normal_skill_list]	n_skill_022;SKILL_NAME	炎师
+[normal_skill_list]	n_skill_042;SKILL_NAME	极·烈风
+[normal_skill_list]	n_skill_045;SKILL_USE_MESSAGE	由熊使出猛烈攻击
+[normal_skill_list]	n_skill_045;SKILL_DETAIL	发动由熊使出猛烈攻击的热血动作
+[normal_skill_list]	n_skill_105;SKILL_NAME	热情支援
+[normal_skill_list]	n_skill_047;SKILL_DETAIL	由犬发动魅惑攻击\n被魅惑的敌人有机会掉落武器
+[normal_skill_list]	n_skill_047;SKILL_USE_MESSAGE	魅惑敌人并夺取敌方武器
+[normal_skill_list]	n_skill_071;SKILL_USE_MESSAGE	解除异常状态
+[normal_skill_list]	n_skill_073;SKILL_USE_MESSAGE	解除异常状态并恢复体力（中）
+[normal_skill_list]	n_skill_074;SKILL_USE_MESSAGE	解除异常状态并恢复体力（大）
+[normal_skill_list]	n_skill_072;SKILL_USE_MESSAGE	解除异常状态并恢复体力（小）
+[normal_skill_list]	n_skill_075;SKILL_USE_MESSAGE	解除异常状态并恢复体力（特大）
+[normal_skill_list]	n_skill_118;SKILL_USE_MESSAGE	解除异常状态并恢复体力（特大）
+[normal_skill_list]	n_skill_121;SKILL_NAME	狂乱斗神
+[normal_skill_list]	n_skill_091;SKILL_NAME	勇往直前
+[normal_skill_list]	n_skill_096;SKILL_USE_MESSAGE	中等延长发动中的能力（恢复量）
+[normal_skill_list]	n_skill_093;SKILL_USE_MESSAGE	中等延长发动中的能力（守备力）
+[normal_skill_list]	n_skill_090;SKILL_USE_MESSAGE	中等延长发动中的能力（攻击力）
+[normal_skill_list]	n_skill_098;SKILL_USE_MESSAGE	大幅延长发动中的能力
+[normal_skill_list]	n_skill_097;SKILL_USE_MESSAGE	大幅延长发动中的能力（恢复量）
+[normal_skill_list]	n_skill_094;SKILL_USE_MESSAGE	大幅延长发动中的能力（守备力）
+[normal_skill_list]	n_skill_091;SKILL_USE_MESSAGE	大幅延长发动中的能力（攻击力）
+[normal_skill_list]	n_skill_095;SKILL_USE_MESSAGE	小幅延长发动中的能力（恢复量）
+[normal_skill_list]	n_skill_092;SKILL_USE_MESSAGE	小幅延长发动中的能力（守备力）
+[normal_skill_list]	n_skill_089;SKILL_USE_MESSAGE	小幅延长发动中的能力（攻击力）
+[normal_skill_list]	n_skill_096;SKILL_DETAIL	中等延长发动中的队士能力（恢复量）
+[normal_skill_list]	n_skill_093;SKILL_DETAIL	中等延长发动中的队士能力（守备力）
+[normal_skill_list]	n_skill_090;SKILL_DETAIL	中等延长发动中的队士能力（攻击力）
+[normal_skill_list]	n_skill_098;SKILL_DETAIL	大幅延长发动中的队士能力（所有能力）
+[normal_skill_list]	n_skill_097;SKILL_DETAIL	大幅延长发动中的队士能力（恢复量）
+[normal_skill_list]	n_skill_094;SKILL_DETAIL	大幅延长发动中的队士能力（守备力）
+[normal_skill_list]	n_skill_091;SKILL_DETAIL	大幅延长发动中的队士能力（攻击力）
+[normal_skill_list]	n_skill_095;SKILL_DETAIL	小幅延长发动中的队士能力（恢复量）
+[normal_skill_list]	n_skill_092;SKILL_DETAIL	小幅延长发动中的队士能力（守备力）
+[normal_skill_list]	n_skill_089;SKILL_DETAIL	小幅延长发动中的队士能力（攻击力）
+[normal_skill_list]	n_skill_086;SKILL_DETAIL	强化发动中的队士能力（提升所有能力·中）
+[normal_skill_list]	n_skill_087;SKILL_DETAIL	强化发动中的队士能力（提升所有能力·大）
+[normal_skill_list]	n_skill_085;SKILL_DETAIL	强化发动中的队士能力（提升所有能力·小）
+[normal_skill_list]	n_skill_088;SKILL_DETAIL	强化发动中的队士能力（提升所有能力·特大）
+[normal_skill_list]	n_skill_083;SKILL_DETAIL	强化发动中的队士能力（提升恢复量·中）
+[normal_skill_list]	n_skill_084;SKILL_DETAIL	强化发动中的队士能力（提升恢复量·大）
+[normal_skill_list]	n_skill_082;SKILL_DETAIL	强化发动中的队士能力（提升恢复量·小）
+[normal_skill_list]	n_skill_080;SKILL_DETAIL	强化发动中的队士能力（提升守备力·中）
+[normal_skill_list]	n_skill_081;SKILL_DETAIL	强化发动中的队士能力（提升守备力·大）
+[normal_skill_list]	n_skill_079;SKILL_DETAIL	强化发动中的队士能力（提升守备力·小）
+[normal_skill_list]	n_skill_077;SKILL_DETAIL	强化发动中的队士能力（提升攻击力·中）
+[normal_skill_list]	n_skill_078;SKILL_DETAIL	强化发动中的队士能力（提升攻击力·大）
+[normal_skill_list]	n_skill_076;SKILL_DETAIL	强化发动中的队士能力（提升攻击力·小）
+[normal_skill_list]	n_skill_090;SKILL_NAME	硬汉
+[normal_skill_list]	n_skill_051;SKILL_NAME	瞬步
+[normal_skill_list]	n_skill_021;SKILL_USE_MESSAGE	短时间内飞跃性提升攻击力
+[normal_skill_list]	n_skill_112;SKILL_DETAIL	一定时间内减缓时间的流速
+[normal_skill_list]	n_skill_021;SKILL_DETAIL	短时间内飞跃性提升玩家的攻击力
+[normal_skill_list]	n_skill_012;SKILL_USE_MESSAGE	提升短枪之型攻击力（中）
+[normal_skill_list]	n_skill_013;SKILL_USE_MESSAGE	提升短枪之型攻击力（大）
+[normal_skill_list]	n_skill_015;SKILL_USE_MESSAGE	提升短枪之型攻击力（极大）
+[normal_skill_list]	n_skill_014;SKILL_USE_MESSAGE	提升短枪之型攻击力（特大）
+[normal_skill_list]	n_skill_111;SKILL_NAME	众神祭典
+[normal_skill_list]	n_skill_112;SKILL_NAME	空蝉之钟
+[normal_skill_list]	n_skill_042;SKILL_USE_MESSAGE	用强风吹走敌人
+[normal_skill_list]	n_skill_016;SKILL_NAME	护手
+[normal_skill_list]	n_skill_060;SKILL_NAME	昏厥免疫
+[normal_skill_list]	n_skill_052;SKILL_NAME	背水一战
+[normal_skill_list]	n_skill_114;SKILL_NAME	极致指压
+[normal_skill_list]	n_skill_007;SKILL_NAME	舞神加护
+[normal_skill_list]	n_skill_004;SKILL_NAME	舞蹈
+[normal_skill_list]	n_skill_120;SKILL_NAME	冷酷艳女
+[normal_skill_list]	n_skill_020;SKILL_NAME	英雄豪杰
+[normal_skill_list]	n_skill_063;SKILL_NAME	药箱
+[normal_skill_list]	n_skill_044;SKILL_USE_MESSAGE	由老虎使出猛烈攻击
+[normal_skill_list]	n_skill_044;SKILL_DETAIL	发动由老虎使出猛烈攻击的热血动作
+[normal_skill_list]	n_skill_115;SKILL_NAME	坠虎气魄
+[normal_skill_list]	n_skill_068;SKILL_NAME	医护兵
+[normal_skill_list]	n_skill_083;SKILL_USE_MESSAGE	提升医护队士的能力效果（中）
+[normal_skill_list]	n_skill_084;SKILL_USE_MESSAGE	提升医护队士的能力效果（大）
+[normal_skill_list]	n_skill_082;SKILL_USE_MESSAGE	提升医护队士的能力效果（小）
+[normal_skill_list]	n_skill_083;SKILL_NAME	辅助
+[normal_skill_list]	n_skill_084;SKILL_NAME	辅助者
+[normal_skill_list]	n_skill_100;SKILL_NAME	辅翼
+[normal_skill_list]	n_skill_098;SKILL_NAME	智者言灵
+[normal_skill_list]	n_skill_106;SKILL_NAME	无比愤怒
+[normal_skill_list]	n_skill_042;SKILL_DETAIL	近距离刮起强风，吹走敌人并拉开距离
+[normal_skill_list]	n_skill_038;SKILL_DETAIL	近距离毒害范围内的敌人
+[normal_skill_list]	n_skill_039;SKILL_DETAIL	近距离用多把剑贯穿敌人并造成流血
+[normal_skill_list]	n_skill_043;SKILL_DETAIL	近距离用斗气发动爆破攻击使敌人倒地
+[normal_skill_list]	n_skill_049;SKILL_DETAIL	向近距离的敌人用斗气之刃发动无法防御的回旋攻击
+[normal_skill_list]	n_skill_013;SKILL_NAME	连续射击
+[normal_skill_list]	n_skill_085;SKILL_NAME	联手
+[normal_skill_list]	n_skill_050;SKILL_NAME	连击怒
+[normal_skill_list]	n_skill_050;SKILL_USE_MESSAGE	连续命中时提升威力
+[normal_skill_list]	n_skill_034;SKILL_DETAIL	以远距离射击进行大范围攻击\n会使中弹的敌人倒地
+[normal_skill_list]	n_skill_035;SKILL_DETAIL	以远距离冲击波进行贯穿攻击并破坏铠甲
+[normal_skill_list]	n_skill_119;SKILL_NAME	酒神义愤
+[normal_skill_list]	n_skill_069;SKILL_NAME	野战医院
+[normal_skill_list]	n_skill_057;SKILL_NAME	铜墙铁壁
+[normal_skill_list]	n_skill_055;SKILL_NAME	铁壁
+[normal_skill_list]	n_skill_015;SKILL_NAME	枪神加护
+[normal_skill_list]	n_skill_059;SKILL_NAME	护身铠甲
+[normal_skill_list]	n_skill_108;SKILL_DETAIL	长时间充填玩家斗气（中）
+[normal_skill_list]	n_skill_109;SKILL_DETAIL	长时间充填玩家斗气（大）
+[normal_skill_list]	n_skill_107;SKILL_DETAIL	长时间充填玩家斗气（小）
+[normal_skill_list]	n_skill_110;SKILL_DETAIL	长时间充填玩家斗气（极大）
+[normal_skill_list]	n_skill_040;SKILL_USE_MESSAGE	用闪光妨碍敌人的视线（中距离）
+[normal_skill_list]	n_skill_030;SKILL_NAME	闪光大神
+[normal_skill_list]	n_skill_029;SKILL_NAME	闪光师
+[normal_skill_list]	n_skill_040;SKILL_NAME	闪光弹
+[normal_skill_list]	n_skill_028;SKILL_USE_MESSAGE	提升闪属性攻击力（大）
+[normal_skill_list]	n_skill_030;SKILL_USE_MESSAGE	提升闪属性攻击力（极大）
+[normal_skill_list]	n_skill_029;SKILL_USE_MESSAGE	提升闪属性攻击力（特大）
+[normal_skill_list]	n_skill_043;SKILL_USE_MESSAGE	用斗气发动爆破攻击（近距离）
+[normal_skill_list]	n_skill_035;SKILL_USE_MESSAGE	斗气贯穿攻击（远距离）
+[normal_skill_list]	n_skill_049;SKILL_USE_MESSAGE	用斗气之刃回旋攻击（近距离）
+[normal_skill_list]	n_skill_108;SKILL_USE_MESSAGE	充填斗气（中）
+[normal_skill_list]	n_skill_109;SKILL_USE_MESSAGE	充填斗气（大）
+[normal_skill_list]	n_skill_107;SKILL_USE_MESSAGE	充填斗气（小）
+[normal_skill_list]	n_skill_110;SKILL_USE_MESSAGE	充填斗气（极大）
+[normal_skill_list]	n_skill_106;SKILL_USE_MESSAGE	极大量充填斗气
+[normal_skill_list]	n_skill_115;SKILL_USE_MESSAGE	极大量充填斗气
+[normal_skill_list]	n_skill_119;SKILL_USE_MESSAGE	极大量充填斗气
+[normal_skill_list]	n_skill_088;SKILL_NAME	斗神士气
+[normal_skill_list]	n_skill_055;SKILL_USE_MESSAGE	提升防御力（中）
+[normal_skill_list]	n_skill_056;SKILL_USE_MESSAGE	提升防御力（大）
+[normal_skill_list]	n_skill_054;SKILL_USE_MESSAGE	提升防御力（小）
+[normal_skill_list]	n_skill_058;SKILL_USE_MESSAGE	提升防御力（极大）
+[normal_skill_list]	n_skill_057;SKILL_USE_MESSAGE	提升防御力（特大）
+[normal_skill_list]	n_skill_003;SKILL_NAME	阿修罗
+[normal_skill_list]	n_skill_061;SKILL_NAME	坚不可摧
+[normal_skill_list]	n_skill_025;SKILL_USE_MESSAGE	提升雷属性攻击力（大）
+[normal_skill_list]	n_skill_027;SKILL_USE_MESSAGE	提升雷属性攻击力（极大）
+[normal_skill_list]	n_skill_026;SKILL_USE_MESSAGE	提升雷属性攻击力（特大）
+[normal_skill_list]	n_skill_025;SKILL_NAME	雷师
+[normal_skill_list]	n_skill_027;SKILL_NAME	雷电大神
+[normal_skill_list]	n_skill_026;SKILL_NAME	雷电师
+[normal_skill_list]	n_skill_041;SKILL_USE_MESSAGE	用电击麻痹敌人（中距离）
+[normal_skill_list]	n_skill_110;SKILL_NAME	鬼神咆哮
+[normal_skill_list]	n_skill_046;SKILL_USE_MESSAGE	碰到鸡蛋会爆炸或恢复
+[normal_skill_list]	n_skill_046;SKILL_DETAIL	碰到鸡生下来的蛋会爆炸或恢复
+[option]	now_equipe;explain	设置主角的装备武器即使形状特殊，\n在过场事件进行中\n是否维持原有的模样显示。
+[option]	now_equipe;name	装备武器事件内变更显示
+[option]	soldier_skill;explain	<kf:25>选择发动队士技能的方式。\n\n类型1:<symbol=button_l2>+<symbol=button_left><symbol=button_right><symbol=button_up><symbol=button_down>\n类型2:<symbol=button_l2>+<symbol=button_maru><symbol=button_sankaku><symbol=button_shikaku><symbol=button_batsu>
+[option]	soldier_skill;name	发动队士技能
+[pause]	pause/s_sz_sealed_broken/0000	“{s_value}”的封印已解锁。
+[pause]	pause/s_pause_equip_notice_vita/0000	在《人中之龙 维新！ 免费应用程序 for PlayStation(R)Vita》上\n无法使用该道具。
+[pause]	pause/s_pause_equip_message/0000	可确认选择中的武具强化材料。
+[pause]	pause/s_sz_soldier_skill/0000	伍长能力
+[pause]	pause/s_sz_equip_blacksmith/0005	可制作的武具与材料
+[pause]	pause/s_pause_equip_sort_list_type/0000	稀有度
+[pause]	pause/s_pause_equip_type/0003	子弹
+[pause]	pause/s_sz_equip_blacksmith/0001	所需数量
+[pause]	pause/s_sz_equip_blacksmith/0000	所需材料情报
+[pause]	pause/s_sz_equip_blacksmith/0002	持有数量
+[pause]	pause/s_pause_equip_topic_list/0000	持有武器
+[pause]	pause/s_pause_equip_topic_list/0001	持有防具
+[pause]	pause/s_pause_equip_offense/0000	攻击力
+[pause]	pause/s_pause_equip_sort_list_type/0001	级别
+[pause]	pause/s_sz_equip_blacksmith/0004	升级材料
+[pause]	pause/s_pause_equip_type/0006	护手
+[pause]	pause/s_pause_equip_type/0005	护胸
+[pause]	pause/s_pause_equip_topic_arm/0000	装备武器
+[pause]	pause/s_pause_equip_topic_prot/0000	装备防具
+[pause]	pause/s_pause_equip_type/0004	头带
+[pause]	pause/s_pause_equip_type/0002	火枪
+[pause]	pause/s_sz_equip_blacksmith/0003	锻造材料
+[pause]	pause/s_sz_soldier_skill/0001	队士能力
+[shop]	shop/vita_arms/YesMoney	谢谢惠顾。一共是{s_value}。
+[shop]	shop/vita_arms/kutitaturugi	我们店里相传的传说之剑。\n只要好好锻造，应该就能成为不得了的武器。
+[shop]	shop/vita_arms/kokusannkaitennsikikennjuu	某个技师所制造的手枪。\n以仿造来说，这点程度已经是极限了。
+[shop]	shop/vita_arms/drag_life_m	这是恢复药“活力丹”。\n可以恢复一定程度的体力。
+[shop]	shop/vita_arms/drag_both_m	这是治疗剂“万能丹”。\n可以提升一定程度的体力与斗气。
+[shop]	shop/vita_arms/drag_heat_m	这是兴奋剂“热血丹”。\n可以提升一定程度的斗气。
+[shop]	shop/vita_arms/mumeitou	不知道是谁锻造的刀。\n说实话，一点都不锋利。
+[shop]	shop/vita_arms/1000pts	用下注点数１０点\n兑换现金１０００文。
+[shop]	shop/vita_arms/10000pts	用下注点数１００点\n兑换现金１两。
+[soldier_training]	soldier_training/s_sz_auto_skill_check/0000	确定要开启自动设置能力吗？
+[soldier_training]	soldier_training/s_sz_soldier_comment_format_arms_id/0000	为了进一步成长，似乎想要{s_value}。　
+[soldier_training]	soldier_training/s_sz_soldier_comment_format_arms_rare/0000	为了进一步成长，似乎想要稀有度在{s_value00}以上的{s_value01}。　
+[soldier_training]	soldier_training/s_sz_soldier_comment_format_arms_limit/0001	似乎没有想要的东西。
+[soldier_training]	soldier_training/s_sz_skill_use/0000	使用能力
+[soldier_training]	soldier_training/s_sz_soldier_comment_format_skill_lv/0000	能力熟练度上升{s_value}。　
+[soldier_training]	soldier_training/s_sz_skill_info/0000	能力详情
+[soldier_training]	soldier_training/s_sz_no_awake_weapon/0000	没有转生所需的道具
+[surfboard]	WeaponRank/03	优质
+[surfboard]	WeaponRank/01	普通
+[surfboard]	WeaponRank/02	良品
+[title]	title/s_szUltimateBoxAllClearMsg/0001	以“使用通关数据从头开始”或“幕末漫游”开始游戏，\n即可从寺田屋的宇都宫获得“{s_value}”。
+[trophy_detail]	trophy_detail/composition_weapon_100;text	合成武具１００次以上
+[trophy_detail]	trophy_detail/use_skillsoul_10;text	使用魂珠获得１０个以上的能力
+[trophy_title]	trophy_title/composition_weapon_100;text	工欲善其事，必先利其器
+[trophy_title]	trophy_title/use_skillsoul_10;text	珠珠相连的成长

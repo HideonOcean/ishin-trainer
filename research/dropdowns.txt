@@ -1,0 +1,72 @@
+=== "持有物品(第一格)" | addr="LikeaDragonIshin-WinGDK-Shipping.exe"+66F8DD4 | type=Array of byte | lines=247
+valuelens={7: 247}
+02 00 00 00 00 00 01:活力丹
+03 00 00 00 00 00 01:活力丹高級
+04 00 00 00 00 00 01:活力丹特選
+05 00 00 00 00 00 01:熱血丹
+06 00 00 00 00 00 01:熱血丹高級
+...
+=== "隊員名冊" | addr=None | type=None | lines=58
+valuelens={1: 3, 4: 55}
+金卡:
+8C 01 00 00:春日 一之承(春日一番)
+8D 01 00 00:品田 辰之助(品田辰雄)
+8E 01 00 00:琉道 力也(島袋力也)
+8F 01 00 00:西谷 清譽(西谷譽)
+...
+=== "武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)" | addr="LikeaDragonIshin-WinGDK-Shipping.exe"+66FB9EE | type=Array of byte | lines=67
+valuelens={1: 67}
+01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+...
+=== "武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)" | addr="LikeaDragonIshin-WinGDK-Shipping.exe"+66FCCAE | type=Array of byte | lines=67
+valuelens={1: 67}
+01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+...
+=== "武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)" | addr="LikeaDragonIshin-WinGDK-Shipping.exe"+66FDF6E | type=Array of byte | lines=67
+valuelens={1: 67}
+01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+...
+=== "武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)" | addr="LikeaDragonIshin-WinGDK-Shipping.exe"+66FF22E | type=Array of byte | lines=67
+valuelens={1: 67}
+01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+...
+=== "武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)" | addr="LikeaDragonIshin-WinGDK-Shipping.exe"+67004EE | type=Array of byte | lines=67
+valuelens={1: 67}
+01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+...
+=== "武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)" | addr="LikeaDragonIshin-WinGDK-Shipping.exe"+67017AE | type=Array of byte | lines=67
+valuelens={1: 67}
+01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+...
+=== "武器技能(第一碼 技能種類 第二碼 玉印等級 01銅印 02銀印 03 金印 0B固定金印)" | addr="LikeaDragonIshin-WinGDK-Shipping.exe"+6702A6E | type=Array of byte | lines=67
+valuelens={1: 67}
+01:玉印:教育
+02:玉印:忠誠
+03:玉印:伍長
+04:玉印:攻擊
+05:玉印:猛攻
+...

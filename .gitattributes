@@ -1,0 +1,6 @@
+* text=auto
+*.db binary
+*.exe binary
+*.ttf binary
+*.CT binary
+*.bin binary

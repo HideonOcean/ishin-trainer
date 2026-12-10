@@ -1,0 +1,387 @@
+[
+ {
+  "id": 396,
+  "name_hant": "春日 一之承(春日一番)",
+  "name_hans": "春日 一之承(春日一番)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 397,
+  "name_hant": "品田 辰之助(品田辰雄)",
+  "name_hans": "品田 辰之助(品田辰雄)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 398,
+  "name_hant": "琉道 力也(島袋力也)",
+  "name_hans": "琉道 力也(岛袋力也)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 399,
+  "name_hant": "西谷 清譽(西谷譽)",
+  "name_hans": "西谷 清誉(西谷誉)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 400,
+  "name_hant": "石尾田 傳二(石尾田禮二)",
+  "name_hans": "石尾田 传二(石尾田礼二)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 401,
+  "name_hant": "天童 陽次郎(天童陽介)",
+  "name_hans": "天童 阳次郎(天童阳介)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 402,
+  "name_hant": "狹山 佳穗(狹山薰)",
+  "name_hans": "狭山 佳穗(狭山薰)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 403,
+  "name_hant": "向田 佐江(向田紗榮子)",
+  "name_hans": "向田 佐江(向田纱荣子)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 404,
+  "name_hant": "牧村 真子(牧村實)",
+  "name_hans": "牧村 真子(牧村实)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 405,
+  "name_hant": "聖賢(善熙)",
+  "name_hans": "圣贤(善熙)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 406,
+  "name_hant": "虎之助(虎)",
+  "name_hans": "虎之助(虎)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 407,
+  "name_hant": "山殺(熊)",
+  "name_hans": "山杀(熊)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 408,
+  "name_hant": "咕小春(雞)",
+  "name_hans": "咕小春(鸡)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 409,
+  "name_hant": "豆藏(犬)",
+  "name_hans": "豆藏(犬)",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 410,
+  "name_hant": "RAHUL LOHLI",
+  "name_hans": "RAHUL LOHLI",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 411,
+  "name_hant": "KENNY OMEGA",
+  "name_hans": "KENNY OMEGA",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 412,
+  "name_hant": "NYATASHI NYANNERS",
+  "name_hans": "NYATASHI NYANNERS",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 413,
+  "name_hant": "COHH CARNAGE",
+  "name_hans": "COHH CARNAGE",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 414,
+  "name_hant": "ALEX MOUKALA",
+  "name_hans": "ALEX MOUKALA",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 415,
+  "name_hant": "VAMPYBITME",
+  "name_hans": "VAMPYBITME",
+  "cat_hant": "金卡",
+  "cat_hans": "金卡"
+ },
+ {
+  "id": 1,
+  "name_hant": "南 大五郎(南大作)",
+  "name_hans": "南 大五郎(南大作)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 2,
+  "name_hant": "古牧 宗之介(古牧宗介)",
+  "name_hans": "古牧 宗之介(古牧宗介)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 3,
+  "name_hant": "淨僧 天狗",
+  "name_hans": "净僧 天狗",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 4,
+  "name_hant": "藤次郎",
+  "name_hans": "藤次郎",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 5,
+  "name_hant": "行光",
+  "name_hans": "行光",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 6,
+  "name_hant": "墨坊主",
+  "name_hans": "墨坊主",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 7,
+  "name_hant": "劉九龍(劉家龍)",
+  "name_hans": "刘九龙(刘家龙)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 8,
+  "name_hant": "祭王 艾德(艾德)",
+  "name_hans": "祭王 艾德(艾德)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 9,
+  "name_hant": "舛添 耕太(舛添耕治)",
+  "name_hans": "舛添 耕太(舛添耕治)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 10,
+  "name_hant": "歌 雕衛門(歌雕)",
+  "name_hans": "歌 雕卫门(歌雕)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 11,
+  "name_hant": "新垣 干三郎(新垣干夫)",
+  "name_hans": "新垣 干三郎(新垣干夫)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 12,
+  "name_hant": "與那城 尚三(與那城尚二)",
+  "name_hans": "与那城 尚三(与那城尚二)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 13,
+  "name_hant": "白川 般若(黑川般若)",
+  "name_hans": "白川 般若(黑川般若)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 14,
+  "name_hant": "伊原 勝正(伊原勝)",
+  "name_hans": "伊原 胜正(伊原胜)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 15,
+  "name_hant": "日村 公庵(日村)",
+  "name_hans": "日村 公庵(日村)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 16,
+  "name_hant": "柄本 宗繼(柄本醫生)",
+  "name_hans": "柄本 宗继(柄本医生)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 17,
+  "name_hant": "空乃原",
+  "name_hans": "空乃原",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 18,
+  "name_hant": "宇野 道盛(宇野)",
+  "name_hans": "宇野 道盛(宇野)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 19,
+  "name_hant": "鈴木 夢南兆(無南超鈴木)",
+  "name_hans": "铃木 梦南兆(无南超铃木)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 20,
+  "name_hant": "黑雷 勇史(雄哉)",
+  "name_hans": "黑雷 勇史(雄哉)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 21,
+  "name_hant": "長谷部 兼滿(長谷部)",
+  "name_hans": "长谷部 兼满(长谷部)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 22,
+  "name_hant": "湯姆",
+  "name_hans": "汤姆",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 23,
+  "name_hant": "正木 義千代",
+  "name_hans": "正木 义千代",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 24,
+  "name_hant": "安村 光助(安村光雄)",
+  "name_hans": "安村 光助(安村光雄)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 25,
+  "name_hant": "大島 平八(大島平八郎)",
+  "name_hans": "大岛 平八(大岛平八郎)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 26,
+  "name_hant": "秋元 文吉(秋元)",
+  "name_hans": "秋元 文吉(秋元)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 27,
+  "name_hant": "道明寺 一輝(一輝)",
+  "name_hans": "道明寺 一辉(一辉)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 28,
+  "name_hant": "阿栗 純太郎",
+  "name_hans": "阿栗 纯太郎",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 29,
+  "name_hant": "北方 藏之介(北方大藏)",
+  "name_hans": "北方 藏之介(北方大藏)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 30,
+  "name_hant": "真鍋兼松(真鍋干二)",
+  "name_hans": "真锅兼松(真锅干二)",
+  "cat_hant": "紫卡",
+  "cat_hans": "紫卡"
+ },
+ {
+  "id": 376,
+  "name_hant": "攻擊師傅",
+  "name_hans": "攻击师傅",
+  "cat_hant": "師傅",
+  "cat_hans": "师傅"
+ },
+ {
+  "id": 377,
+  "name_hant": "守備師傅",
+  "name_hans": "守备师傅",
+  "cat_hant": "師傅",
+  "cat_hans": "师傅"
+ },
+ {
+  "id": 378,
+  "name_hant": "醫護師傅",
+  "name_hans": "医护师傅",
+  "cat_hant": "師傅",
+  "cat_hans": "师傅"
+ },
+ {
+  "id": 379,
+  "name_hant": "聲援師傅",
+  "name_hans": "声援师傅",
+  "cat_hant": "師傅",
+  "cat_hans": "师傅"
+ },
+ {
+  "id": 380,
+  "name_hant": "支援師傅",
+  "name_hans": "支援师傅",
+  "cat_hant": "師傅",
+  "cat_hans": "师傅"
+ }
+]
