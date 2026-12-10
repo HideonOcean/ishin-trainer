@@ -90,6 +90,7 @@ Language/
 ### Known limitations
 
 - The 24-byte item stride, u24 quantity and per-category slot counts still need validation against real saves.
+- The (discovered) flag for crops/fish/materials is inferred from the low bit of byte 10 of each slot; confirm in-game and report if it is inverted.
 - Entries missing from Simplified Chinese fall back to Japanese; a few missing in Japanese show their internal name.
 - About 40 DLC / internal items have no official name in any language.
 - Simplified crew / skill names were converted with OpenCC and may differ slightly from the official ones.
