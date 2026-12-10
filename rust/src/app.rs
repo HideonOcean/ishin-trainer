@@ -3501,7 +3501,7 @@ impl TrainerApp {
                         // 固定道具格：物品不可换，数量直接在行内编辑；锁定后只读。
                         let mut name = self.item_name(s.id);
                         if s.id != 0 {
-                            let mark = if item_discovered(&s.raw) {
+                            let mark = if item_discovered(&s.raw, s.qty) {
                                 t!(self, "ui.msg.discovered")
                             } else {
                                 t!(self, "ui.msg.undiscovered")
@@ -4292,9 +4292,10 @@ fn is_carryable_item(id: u32) -> bool {
 }
 
 /// 固定格（农作物/鱼类/装备材料）的「已发现」标记。
-/// item.bin 的固定格记录第 10 字节最低位为 1 时，游戏内图标/名称视为已发现。
-fn item_discovered(raw: &[u8]) -> bool {
-    raw.get(9).map_or(false, |b| b & 1 != 0)
+/// 数量 > 0 一定视为已发现；此外兼容记录第 10 字节最低位的标志位
+/// （部分存档/版本会在数量为 0 时仍保留该位）。
+fn item_discovered(raw: &[u8], qty: u32) -> bool {
+    qty > 0 || raw.get(9).map_or(false, |b| b & 1 != 0)
 }
 
 /// 装备页 7 个分类对应的 item.bin KIND。
@@ -4728,6 +4729,16 @@ mod tests {
         assert!(is_carryable_item(0x00C9)); // takeout chicken hotpot
         assert!(!is_carryable_item(0x00C3)); // dine-in variant
         assert!(!is_carryable_item(0x00E1)); // alternate wine variant
+    }
+
+    #[test]
+    fn quantity_implies_discovered() {
+        let raw = [0u8; data::ITEM_STRIDE];
+        assert!(!item_discovered(&raw, 0));
+        assert!(item_discovered(&raw, 1));
+        let mut flagged = [0u8; data::ITEM_STRIDE];
+        flagged[9] = 1;
+        assert!(item_discovered(&flagged, 0));
     }
 
     #[test]
