@@ -1245,8 +1245,8 @@ impl TrainerApp {
                 .unwrap_or(raw)
         };
         // 固定格写入有效数量时补上 0x10000 高位，让游戏把该物品视为已知。
-        if qty > 0 && self.item_cats[c].kind == CatKind::Inline && id < data::ITEM_HIGH_BASE {
-            id |= data::ITEM_HIGH_BASE;
+        if self.item_cats[c].kind == CatKind::Inline {
+            id = inline_id_with_discovery(id, qty);
         }
         out[0..4].copy_from_slice(&id.to_le_bytes());
         out[6] = (qty & 0xFF) as u8;
@@ -1274,9 +1274,10 @@ impl TrainerApp {
             slot.qty = qty;
             // 有效数量会把低 16 位索引补成 0x10000 + 索引，
             // 游戏据此把图鉴标为已知；否则仍显示「?」图标。
-            if qty > 0 && slot.id < data::ITEM_HIGH_BASE {
-                slot.id |= data::ITEM_HIGH_BASE;
-                slot.raw[0..4].copy_from_slice(&slot.id.to_le_bytes());
+            let new_id = inline_id_with_discovery(slot.id, qty);
+            if new_id != slot.id {
+                slot.id = new_id;
+                slot.raw[0..4].copy_from_slice(&new_id.to_le_bytes());
             }
             slot.dirty = qty != slot.orig_qty || slot.id != slot.orig_id;
         }
@@ -4300,6 +4301,15 @@ fn item_discovered(id: u32) -> bool {
     id & 0xFFFF_0000 != 0
 }
 
+/// 固定格写入有效数量时补上 0x10000 高位，使图鉴把该物品视为已知。
+fn inline_id_with_discovery(id: u32, qty: u32) -> u32 {
+    if qty > 0 && id < data::ITEM_HIGH_BASE {
+        id | data::ITEM_HIGH_BASE
+    } else {
+        id
+    }
+}
+
 /// 装备页 7 个分类对应的 item.bin KIND。
 /// 刀 / 特殊武器 / 枪 / 特殊弹 / 护额 / 护胸 / 护手
 fn weapon_cat_kind(cat: usize) -> u8 {
@@ -4738,6 +4748,9 @@ mod tests {
         assert!(!item_discovered(0x005A)); // broad bean, low-only ID
         assert!(item_discovered(0x1005A)); // valid crop ID
         assert!(item_discovered(0x1005B)); // onion, known even at quantity 0
+        assert_eq!(inline_id_with_discovery(0x005A, 0), 0x005A);
+        assert_eq!(inline_id_with_discovery(0x005A, 1), 0x1005A);
+        assert_eq!(inline_id_with_discovery(0x1005A, 1), 0x1005A);
     }
 
     #[test]
