@@ -2868,18 +2868,22 @@ impl TrainerApp {
     // ---------------- top / tabs ----------------
     fn draw_top(&mut self, ui: &mut Ui) {
         ui.horizontal(|ui| {
-            let title = ui.label(
-                RichText::new(t!(self, "ui.app.title"))
-                    .size(17.0)
-                    .strong(),
+            // 无边框窗口：标题文字自身带拖动 sense，点击/拖动它移动窗口。
+            // 不能先 ui.label 再对同一矩形 ui.interact：标签会先拿到指针，
+            // 后续 interact 收不到 drag_started，窗口就拖不动。
+            let title = ui.add_sized(
+                egui::vec2(220.0, 24.0),
+                egui::Label::new(
+                    RichText::new(t!(self, "ui.app.title"))
+                        .size(17.0)
+                        .strong(),
+                )
+                .sense(egui::Sense::click_and_drag()),
             );
-            // 无边框窗口：拖动标题文字移动窗口。
-            let drag = ui.interact(
-                title.rect,
-                ui.scope_id().with("title_drag"),
-                egui::Sense::click_and_drag(),
-            );
-            if drag.drag_started() {
+            if title.hovered() {
+                ui.ctx().set_cursor_icon(egui::CursorIcon::Grab);
+            }
+            if title.drag_started() {
                 ui.ctx()
                     .send_viewport_cmd(egui::ViewportCommand::StartDrag);
             }
