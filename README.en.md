@@ -47,6 +47,7 @@ The top bar switches language (简体 / 繁體 / English / 日本語), including
 - The same item ID cannot occupy two warehouse or special-ammo slots; existing IDs are greyed out and marked **(already present)**.
 - Special ammo shows only quantity; level is forced to blunt on write, and a quantity of 0 keeps the ID.
 - Seal slots are taken from `slot_num` in `item_weapon_parameter.bin` (0–4), but the larger of that value and the record's used slots is shown; special weapons with a static 0 (Yoshiyuki, Whirlwind) now show their real slots.
+- A seal level of 0 counts as an empty slot, so stale skill names are hidden; equipment row height adapts to the wrapped text.
 - Katana / special / gun / ammo / head / chest / gauntlets are classified by `KIND` in `item.bin`; mismatched entries raise a warning.
 
 ---

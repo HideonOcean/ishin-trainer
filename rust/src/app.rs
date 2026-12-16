@@ -641,7 +641,9 @@ impl TrainerApp {
         for k in 0..slots as usize {
             let sid = raw[10 + k * 2] as usize;
             let lvl = raw[11 + k * 2];
-            if sid == 0 && lvl == 0 {
+            // 等级 0 表示该槽未装备印；部分武器会残留技能 ID（如 1=教育），
+            // 只看等级，避免空槽仍显示「玉印:教育」。
+            if sid == 0 || lvl == 0 {
                 continue;
             }
             let mut s = self.skill_name(sid);
@@ -2274,8 +2276,11 @@ impl TrainerApp {
                         editable_seal_slots(id16, ed.weapon_orig_id, ed.weapon_orig_slots) as usize;
                     for k in 0..7 {
                         if k < slots {
-                            raw[10 + k * 2] = ed.wskill[k].max(0) as u8;
-                            raw[11 + k * 2] = ed.wseal[k].clamp(0, 255) as u8;
+                            let lvl = ed.wseal[k].clamp(0, 255) as u8;
+                            raw[11 + k * 2] = lvl;
+                            // 等级 0 表示空槽：同时清掉技能 ID，避免残留“教育”。
+                            raw[10 + k * 2] =
+                                if lvl == 0 { 0 } else { ed.wskill[k].max(0) as u8 };
                         } else if id16 == ed.weapon_orig_id {
                             raw[10 + k * 2] = orig_raw[10 + k * 2];
                             raw[11 + k * 2] = orig_raw[11 + k * 2];
@@ -4004,11 +4009,11 @@ impl TrainerApp {
         let mut empty_hit = false;
         let mut row_toggles: Vec<usize> = Vec::new();
         let mut field_toggles: Vec<(usize, usize)> = Vec::new();
-        let row_h = tall_row_height(ui) + 2.0;
         egui::ScrollArea::vertical()
             .auto_shrink([false, false])
-            .show_rows(ui, row_h, data::WEAPON_SLOTS, |ui, range| {
-                for i in range {
+            .show(ui, |ui| {
+                ui.spacing_mut().item_spacing.y = 0.0;
+                for i in 0..data::WEAPON_SLOTS {
                     let s = self.weapon_cats[cat].slots[i];
                     let mut id = String::new();
                     for k in 0..6 {
@@ -4057,6 +4062,7 @@ impl TrainerApp {
                             s.lock_all || s.lock_seals,
                         ]
                     };
+                    let row_h = wrapped_row_height(ui, &widths, &cells);
                     let hit = ui
                         .push_id(("weapon", cat, i), |ui| {
                             data_row(
@@ -4254,6 +4260,23 @@ fn tall_row_height(ui: &Ui) -> f32 {
     ui.text_style_height(&egui::TextStyle::Body) * 2.0 + 8.0
 }
 
+/// 按各列实际换行后的行数计算整行高度，供非虚拟化表格自适应使用。
+fn wrapped_row_height(ui: &Ui, widths: &[f32], cells: &[String]) -> f32 {
+    let font = body_font(ui);
+    let line_h = ui.text_style_height(&egui::TextStyle::Body).max(1.0);
+    let mut lines = 1.0f32;
+    for (w, text) in widths.iter().skip(1).zip(cells.iter()) {
+        let galley = ui.painter().layout(
+            text.clone(),
+            font.clone(),
+            Color32::BLACK,
+            (w - 10.0).max(24.0),
+        );
+        lines = lines.max((galley.size().y / line_h).ceil());
+    }
+    (lines * line_h + 8.0).max(row_height(ui))
+}
+
 /// 无填充、底部下划线的数值输入框：表示此处有数据、可点击修改。
 fn underline_drag(ui: &mut Ui, dv: egui::DragValue<'_>) -> egui::Response {
     ui.scope(|ui| {
@@ -4347,7 +4370,8 @@ fn weapon_qty(raw: &[u8]) -> u32 {
 fn raw_used_seal_slots(raw: &[u8]) -> u8 {
     let mut n = 0u8;
     for k in 0..7 {
-        if raw[10 + k * 2] != 0 || raw[11 + k * 2] != 0 {
+        // 等级为 0 表示空槽；技能 ID 可能残留，不能单独作为“已用”依据。
+        if raw[11 + k * 2] != 0 {
             n = k as u8 + 1;
         }
     }
@@ -4770,6 +4794,17 @@ mod tests {
         assert_eq!(editable_seal_slots(0x01B2, 0x01B2, 6), 6);
         // A normal weapon with 3 static slots still shows all 3.
         assert_eq!(editable_seal_slots(0x0154, 0x0154, 1), 3);
+    }
+
+    #[test]
+    fn zero_seal_level_is_not_an_equipped_seal() {
+        let mut raw = [0u8; data::WEAPON_STRIDE];
+        raw[10] = 1; // stale skill id, e.g. education
+        raw[11] = 0; // but level 0 = empty
+        assert_eq!(raw_used_seal_slots(&raw), 0);
+        raw[12] = 4;
+        raw[13] = 1; // second slot really equipped
+        assert_eq!(raw_used_seal_slots(&raw), 2);
     }
 
     #[test]
