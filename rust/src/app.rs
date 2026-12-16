@@ -2879,7 +2879,7 @@ impl TrainerApp {
             // 不能先 ui.label 再对同一矩形 ui.interact：标签会先拿到指针，
             // 后续 interact 收不到 drag_started，窗口就拖不动。
             let title = ui.add_sized(
-                egui::vec2(220.0, 24.0),
+                egui::vec2(180.0, 24.0),
                 egui::Label::new(
                     RichText::new(t!(self, "ui.app.title"))
                         .size(17.0)
@@ -2941,7 +2941,7 @@ impl TrainerApp {
             ui.label(t!(self, "ui.msg.language"));
             let mut picked = self.lang;
             egui::ComboBox::from_id_salt("ui_lang")
-                .width(96.0)
+                .width(80.0)
                 .selected_text(self.lang.label())
                 .show_ui(ui, |ui| {
                     for l in Lang::all() {
