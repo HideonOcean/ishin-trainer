@@ -46,7 +46,7 @@ The top bar switches language (简体 / 繁體 / English / 日本語), including
 - Crop / fish / material names show **(discovered) / (undiscovered)**. Undiscovered entries store only the low 16-bit index (e.g. `0x005A`); editing the quantity adds the `0x10000` base (`0x1005A`), which makes the in-game encyclopedia treat it as known.
 - The same item ID cannot occupy two warehouse or special-ammo slots; existing IDs are greyed out and marked **(already present)**.
 - Special ammo shows only quantity; level is forced to blunt on write, and a quantity of 0 keeps the ID.
-- Seal slots are detected from `slot_num` in `item_weapon_parameter.bin` (0–4); only the slots the weapon actually has are shown.
+- Seal slots are taken from `slot_num` in `item_weapon_parameter.bin` (0–4), but the larger of that value and the record's used slots is shown; special weapons with a static 0 (Yoshiyuki, Whirlwind) now show their real slots.
 - Katana / special / gun / ammo / head / chest / gauntlets are classified by `KIND` in `item.bin`; mismatched entries raise a warning.
 
 ---

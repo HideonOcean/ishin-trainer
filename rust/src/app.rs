@@ -631,7 +631,12 @@ impl TrainerApp {
 
     fn seal_list(&self, raw: &[u8]) -> String {
         let id16 = (raw[0] as u32) | ((raw[1] as u32) << 8);
-        let slots = known_seal_slots(id16).unwrap_or_else(|| raw_used_seal_slots(raw));
+        // 静态 slot_num 对部分特殊武器为 0（吉行/旋风等），但记录里已有
+        // 实际使用的印槽；取两者较大值，避免表格显示“无印”。
+        let slots = known_seal_slots(id16)
+            .unwrap_or(0)
+            .max(raw_used_seal_slots(raw))
+            .min(7);
         let mut parts: Vec<String> = Vec::new();
         for k in 0..slots as usize {
             let sid = raw[10 + k * 2] as usize;
@@ -4350,14 +4355,15 @@ fn raw_used_seal_slots(raw: &[u8]) -> u8 {
 }
 
 /// 编辑窗口里当前该显示的槽位数：已知武器用表值；未知武器只显示打开时已使用的槽位。
+/// 同一把武器还要取记录里已使用槽位的较大值，兼容 slot_num 标 0 的特殊武器。
 fn editable_seal_slots(id16: u32, orig_id: u32, orig_slots: u8) -> u8 {
-    if let Some(n) = known_seal_slots(id16) {
-        n
-    } else if id16 == orig_id {
-        orig_slots
+    let known = known_seal_slots(id16).unwrap_or(0);
+    let slots = if id16 == orig_id {
+        known.max(orig_slots)
     } else {
-        0
-    }
+        known
+    };
+    slots.min(7)
 }
 
 /// 把锁定字段的保存值覆盖到一份 weapon raw 记录上。
@@ -4755,6 +4761,15 @@ mod tests {
         assert_eq!(inline_id_with_discovery(0x005A, 0), 0x005A);
         assert_eq!(inline_id_with_discovery(0x005A, 1), 0x1005A);
         assert_eq!(inline_id_with_discovery(0x1005A, 1), 0x1005A);
+    }
+
+    #[test]
+    fn runtime_slots_override_zero_static_slot_num() {
+        // 吉行/旋风: static slot_num is 0 but the record already has seals.
+        assert_eq!(editable_seal_slots(0x015D, 0x015D, 1), 1);
+        assert_eq!(editable_seal_slots(0x01B2, 0x01B2, 6), 6);
+        // A normal weapon with 3 static slots still shows all 3.
+        assert_eq!(editable_seal_slots(0x0154, 0x0154, 1), 3);
     }
 
     #[test]
