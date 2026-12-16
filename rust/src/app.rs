@@ -3,6 +3,7 @@ use eframe::egui::{self, Color32, RichText, Ui};
 use std::time::{Duration, Instant};
 
 use crate::i18n::{title as ui_title, text as ui_text, Lang};
+use crate::ui::{input::*, table::*};
 
 macro_rules! t {
     ($self:expr, $id:expr) => {
@@ -2316,7 +2317,7 @@ impl TrainerApp {
         let mut delete = false;
 
         let ppp = ctx.pixels_per_point();
-        let dsize = egui::vec2((960.0 / ppp).max(320.0), (600.0 / ppp).max(260.0));
+        let dsize = egui::vec2((1080.0 / ppp).max(360.0), (675.0 / ppp).max(300.0));
         let content_w = (dsize.x - 24.0).max(150.0);
         let list_h = (dsize.y - 180.0).max(160.0);
         let list_w = (dsize.x - 32.0).max(120.0);
@@ -2347,8 +2348,11 @@ impl TrainerApp {
                 );
                 ui.separator();
 
-                match ed.target {
-                    EditTarget::Item(c, s) => {
+                // 内容超出窗口时整体滚动；底部按钮固定不随内容滚动。
+                let body_h = (dsize.y - 160.0).max(120.0);
+                crate::ui::scroll::vertical(ui, "edit_body", body_h, |ui| {
+                        match ed.target {
+                            EditTarget::Item(c, s) => {
                         let lock_id = ed.item_lock_id;
                         let lock_qty = ed.item_lock_qty;
                         if lock_id {
@@ -2359,9 +2363,10 @@ impl TrainerApp {
                         } else {
                             ui.horizontal(|ui| {
                                 ui.label(t!(self, "ui.item.search-item"));
-                                ui.add(
-                                    egui::TextEdit::singleline(&mut ed.item_search)
-                                        .desired_width((list_w - 78.0).max(60.0)),
+                                crate::ui::input::search(
+                                    ui,
+                                    &mut ed.item_search,
+                                    (list_w - 78.0).max(60.0),
                                 );
                             });
                             let filter = ed.item_search.to_lowercase();
@@ -2383,42 +2388,32 @@ impl TrainerApp {
                                 }
                                 shown.push((def.id, name, used));
                             }
-                            // 固定宽度的滚动区：滚动条不再随物品名称长度左右移动，长名称自动换行。
-                            egui::ScrollArea::vertical()
-                                .id_salt("item_list")
-                                .auto_shrink([false, false])
-                                .max_height(list_h)
-                                .show(ui, |ui| {
-                                    let w = ui.available_width().max(60.0);
-                                    if ui
-                                        .add(
-                                            egui::Button::selectable(
-                                                ed.item_id == 0,
-                                                t!(self, "ui.msg.empty"),
-                                            )
-                                            .min_size(egui::vec2(w, 0.0)),
-                                        )
-                                        .clicked()
-                                    {
-                                        ed.item_id = 0;
-                                    }
-                                    for (id, name, used) in &shown {
-                                        let mut text = format!("0x{:05X}  {}", id, name);
-                                        if *used {
-                                            text.push_str("  ");
-                                            text.push_str(t!(self, "ui.msg.exists"));
-                                        }
-                                        let resp = ui.add_enabled(
-                                            !*used,
-                                            egui::Button::selectable(ed.item_id == *id, text)
-                                                .wrap()
-                                                .min_size(egui::vec2(w, 0.0)),
-                                        );
-                                        if resp.clicked() {
-                                            ed.item_id = *id;
-                                        }
-                                    }
+                            // 组件化列表：空选项 + 可携带道具，滚动/换行由 ui::list 负责。
+                            let mut entries = Vec::with_capacity(shown.len() + 1);
+                            entries.push(crate::ui::list::Entry {
+                                id: 0,
+                                text: t!(self, "ui.msg.empty").to_owned(),
+                                enabled: true,
+                                selected: ed.item_id == 0,
+                            });
+                            for (id, name, used) in &shown {
+                                let mut text = format!("0x{:05X}  {}", id, name);
+                                if *used {
+                                    text.push_str("  ");
+                                    text.push_str(t!(self, "ui.msg.exists"));
+                                }
+                                entries.push(crate::ui::list::Entry {
+                                    id: *id,
+                                    text,
+                                    enabled: !*used,
+                                    selected: ed.item_id == *id,
                                 });
+                            }
+                            if let Some(id) = crate::ui::list::pick(
+                                ui, "item_list", list_w, list_h, &entries,
+                            ) {
+                                ed.item_id = id;
+                            }
                         }
                         ui.horizontal_wrapped(|ui| {
                             ui.label(t!(self, "ui.msg.selected"));
@@ -2559,9 +2554,10 @@ impl TrainerApp {
                         if !lock_id {
                             ui.horizontal(|ui| {
                                 ui.label(t!(self, "ui.weapon.search-weapon"));
-                                ui.add(
-                                    egui::TextEdit::singleline(&mut ed.weapon_search)
-                                        .desired_width((content_w - 100.0).max(80.0)),
+                                crate::ui::input::search(
+                                    ui,
+                                    &mut ed.weapon_search,
+                                    (content_w - 100.0).max(80.0),
                                 );
                             });
                             let filter = ed.weapon_search.to_lowercase();
@@ -2766,6 +2762,7 @@ impl TrainerApp {
                         }
                     }
                 }
+                    });
 
                 if !ed.error.is_empty() {
                     ui.colored_label(Color32::from_rgb(200, 40, 40), &ed.error);
@@ -2987,19 +2984,7 @@ impl TrainerApp {
 
     fn instant_switch(&mut self, ui: &mut Ui) {
         ui.label(t!(self, "ui.msg.instant-apply"));
-        let (rect, resp) = ui.allocate_exact_size(egui::vec2(42.0, 20.0), egui::Sense::click());
-        if resp.clicked() {
-            self.instant = !self.instant;
-        }
-        let t = ui.ctx().animate_bool(resp.id, self.instant);
-        let bg = if self.instant {
-            Color32::from_rgb(70, 160, 90)
-        } else {
-            Color32::from_gray(165)
-        };
-        ui.painter().rect_filled(rect, 10.0, bg);
-        let cx = rect.left() + 10.0 + t * (rect.width() - 20.0);
-        ui.painter().circle_filled(egui::pos2(cx, rect.center().y), 7.5, Color32::WHITE);
+        let resp = crate::ui::input::switch(ui, &mut self.instant);
         if resp.hovered() {
             resp.on_hover_text(if self.instant {
                 t!(self, "ui.msg.instant-on-hint")
@@ -4197,114 +4182,12 @@ fn write_ppm(path: &str, img: &egui::ColorImage) {
     }
 }
 
-fn title_button(ui: &mut Ui, close: bool) -> bool {
-    let (rect, resp) = ui.allocate_exact_size(egui::vec2(30.0, 22.0), egui::Sense::click());
-    let hover = resp.hovered();
-    let color = if close {
-        Color32::from_rgb(80, 80, 80)
-    } else {
-        Color32::from_gray(80)
-    };
-    if hover {
-        let bg = if close {
-            Color32::from_rgb(214, 74, 74)
-        } else {
-            Color32::from_gray(214)
-        };
-        ui.painter().rect_filled(rect, 4.0, bg);
-    }
-    let stroke = egui::Stroke::new(
-        1.6,
-        if close && hover {
-            Color32::WHITE
-        } else {
-            color
-        },
-    );
-    let c = rect.center();
-    let r = 5.5;
-    if close {
-        ui.painter()
-            .line_segment([c + egui::vec2(-r, -r), c + egui::vec2(r, r)], stroke);
-        ui.painter()
-            .line_segment([c + egui::vec2(-r, r), c + egui::vec2(r, -r)], stroke);
-    } else {
-        ui.painter()
-            .line_segment([c + egui::vec2(-r, 0.0), c + egui::vec2(r, 0.0)], stroke);
-    }
-    resp.on_hover_cursor(egui::CursorIcon::PointingHand).clicked()
-}
-
 fn stat_drag(kind: StatKind, v: &mut f64) -> egui::DragValue<'_> {
     match kind {
         StatKind::F32 => egui::DragValue::new(v).speed(0.05).range(0.0..=1_000_000_000.0),
         StatKind::U16 => egui::DragValue::new(v).speed(1.0).range(0.0..=65535.0),
         StatKind::U32 => egui::DragValue::new(v).speed(1.0).range(0.0..=4_294_967_295.0),
     }
-}
-
-fn body_font(ui: &Ui) -> egui::FontId {
-    ui.style()
-        .text_styles
-        .get(&egui::TextStyle::Body)
-        .cloned()
-        .unwrap_or_else(|| egui::FontId::proportional(16.0))
-}
-
-fn row_height(ui: &Ui) -> f32 {
-    ui.text_style_height(&egui::TextStyle::Body) + 8.0
-}
-
-/// 两行高度：物品/装备/队士名称可能超出单元格，允许在格内换行。
-fn tall_row_height(ui: &Ui) -> f32 {
-    ui.text_style_height(&egui::TextStyle::Body) * 2.0 + 8.0
-}
-
-/// 按各列实际换行后的行数计算整行高度，供非虚拟化表格自适应使用。
-fn wrapped_row_height(ui: &Ui, widths: &[f32], cells: &[String]) -> f32 {
-    let font = body_font(ui);
-    let line_h = ui.text_style_height(&egui::TextStyle::Body).max(1.0);
-    let mut lines = 1.0f32;
-    for (w, text) in widths.iter().skip(1).zip(cells.iter()) {
-        let galley = ui.painter().layout(
-            text.clone(),
-            font.clone(),
-            Color32::BLACK,
-            (w - 10.0).max(24.0),
-        );
-        lines = lines.max((galley.size().y / line_h).ceil());
-    }
-    (lines * line_h + 8.0).max(row_height(ui))
-}
-
-/// 无填充、底部下划线的数值输入框：表示此处有数据、可点击修改。
-fn underline_drag(ui: &mut Ui, dv: egui::DragValue<'_>) -> egui::Response {
-    ui.scope(|ui| {
-        {
-            let widgets = &mut ui.style_mut().visuals.widgets;
-            for w in [&mut widgets.inactive, &mut widgets.hovered, &mut widgets.active] {
-                w.weak_bg_fill = Color32::TRANSPARENT;
-                w.bg_fill = Color32::TRANSPARENT;
-                w.bg_stroke = egui::Stroke::NONE;
-                w.corner_radius = egui::CornerRadius::same(0);
-                w.expansion = 0.0;
-            }
-        }
-        let resp = ui.add(dv);
-        let rect = resp.rect;
-        let color = if resp.hovered() {
-            Color32::from_gray(70)
-        } else {
-            Color32::from_gray(150)
-        };
-        ui.painter().hline(
-            rect.x_range(),
-            rect.bottom() - 1.0,
-            egui::Stroke::new(1.0, color),
-        );
-        resp
-    })
-    .inner
 }
 
 /// 物品 ID → item.bin KIND。未知 ID 返回 None。
@@ -4409,290 +4292,6 @@ fn apply_weapon_lock_values(raw: &mut [u8; data::WEAPON_STRIDE], slot: &WeaponSl
 }
 
 /// 锁定值单元格：深色底 + 亮色文字，明确表示该格已被锁定。
-const LOCK_BG: Color32 = Color32::from_rgb(58, 70, 86);
-const LOCK_FG: Color32 = Color32::from_rgb(248, 249, 252);
-
-/// 表格文本单元格；`locked` 时使用深底亮字，`clickable` 时响应左右键。
-fn cell_ui(
-    ui: &mut Ui,
-    w: f32,
-    h: f32,
-    text: &str,
-    strong: bool,
-    locked: bool,
-    clickable: bool,
-) -> egui::Response {
-    let sense = if clickable {
-        egui::Sense::click()
-    } else {
-        egui::Sense::hover()
-    };
-    let (rect, resp) = ui.allocate_exact_size(egui::vec2(w, h), sense);
-    if locked {
-        // 向左右各扩 3px，填满单元格之间的 6px 间距，避免深色块被列线切断。
-        ui.painter()
-            .rect_filled(rect.expand2(egui::vec2(3.0, 0.0)), 0.0, LOCK_BG);
-    } else if clickable && resp.hovered() {
-        ui.painter()
-            .rect_filled(rect, 0.0, Color32::from_rgba_unmultiplied(60, 120, 200, 16));
-    }
-    let mut font = body_font(ui);
-    if strong {
-        font.size += 0.5;
-    }
-    let color = if locked {
-        LOCK_FG
-    } else {
-        ui.visuals().text_color()
-    };
-    // 单元格内换行，避免长物品名溢出到相邻列；高度不足时由 clip_rect 裁切。
-    let galley = ui
-        .painter()
-        .layout(text.to_owned(), font, color, (w - 10.0).max(24.0));
-    let painter = ui.painter().with_clip_rect(rect);
-    painter.galley(
-        egui::pos2(
-            rect.center().x - galley.size().x * 0.5,
-            rect.center().y - galley.size().y * 0.5,
-        ),
-        galley,
-        color,
-    );
-    resp
-}
-
-fn paint_cell(ui: &mut Ui, w: f32, h: f32, text: &str, strong: bool) {
-    cell_ui(ui, w, h, text, strong, false, false);
-}
-
-fn paint_cell_state(ui: &mut Ui, w: f32, h: f32, text: &str, strong: bool, locked: bool) {
-    cell_ui(ui, w, h, text, strong, locked, false);
-}
-
-/// 自绘锁定勾选框：描边更深、选中时为实心蓝底白色对勾；`partial` 画横线。
-fn lock_toggle(
-    ui: &mut Ui,
-    checked: bool,
-    partial: bool,
-    enabled: bool,
-    hint: &str,
-) -> bool {
-    let (rect, resp) = ui.allocate_exact_size(egui::vec2(18.0, 18.0), egui::Sense::click());
-    let clicked = enabled && resp.clicked();
-    if !hint.is_empty() {
-        let _ = resp.clone().on_hover_text(hint);
-    }
-    let resp = if enabled {
-        resp.on_hover_cursor(egui::CursorIcon::PointingHand)
-    } else {
-        resp
-    };
-    let hovered = enabled && resp.hovered();
-    let (bg, border) = if !enabled {
-        (Color32::from_gray(236), Color32::from_gray(178))
-    } else if checked || partial {
-        (
-            Color32::from_rgb(36, 96, 176),
-            Color32::from_rgb(22, 64, 120),
-        )
-    } else {
-        (
-            Color32::WHITE,
-            if hovered {
-                Color32::from_gray(32)
-            } else {
-                Color32::from_gray(78)
-            },
-        )
-    };
-    ui.painter().rect_filled(rect, 3.0, bg);
-    ui.painter().rect_stroke(
-        rect,
-        3.0,
-        egui::Stroke::new(1.6, border),
-        egui::StrokeKind::Inside,
-    );
-    if checked || partial {
-        let c = rect.center();
-        if partial && !checked {
-            ui.painter().line_segment(
-                [c + egui::vec2(-4.5, 0.0), c + egui::vec2(4.5, 0.0)],
-                egui::Stroke::new(2.2, Color32::WHITE),
-            );
-        } else {
-            ui.painter().line_segment(
-                [c + egui::vec2(-4.5, 0.5), c + egui::vec2(-1.0, 4.0)],
-                egui::Stroke::new(2.2, Color32::WHITE),
-            );
-            ui.painter().line_segment(
-                [c + egui::vec2(-1.0, 4.0), c + egui::vec2(5.0, -4.0)],
-                egui::Stroke::new(2.2, Color32::WHITE),
-            );
-        }
-    }
-    clicked
-}
-
-/// 在固定宽度单元格中居中放置锁定勾选框。
-fn lock_toggle_cell(
-    ui: &mut Ui,
-    w: f32,
-    h: f32,
-    checked: bool,
-    partial: bool,
-    enabled: bool,
-    hint: &str,
-) -> bool {
-    let mut clicked = false;
-    ui.allocate_ui_with_layout(
-        egui::vec2(w, h),
-        egui::Layout::left_to_right(egui::Align::Center),
-        |ui| {
-            // 子 UI 默认按内容收缩；必须撑满整格，否则后面的列会整体左移。
-            ui.set_min_width(w);
-            ui.add_space(((w - 18.0) * 0.5).max(0.0));
-            clicked = lock_toggle(ui, checked, partial, enabled, hint);
-        },
-    );
-    clicked
-}
-
-#[derive(Default)]
-struct RowHit {
-    /// 左键点击（进入编辑）。
-    click: bool,
-    /// 点击行首勾选框。
-    toggle_lock: bool,
-    /// 右键的文本列序号（不含首列锁定列）。
-    right_cell: Option<usize>,
-}
-
-/// 通用表格行：首列为锁定勾选框，其余为文本列。
-fn data_row(
-    ui: &mut Ui,
-    widths: &[f32],
-    cells: &[String],
-    cell_locks: &[bool],
-    checked: bool,
-    partial: bool,
-    enabled: bool,
-    hint: &str,
-    h: f32,
-) -> RowHit {
-    let mut hit = RowHit::default();
-    let resp = ui
-        .horizontal(|ui| {
-            ui.spacing_mut().item_spacing.x = 6.0;
-            if lock_toggle_cell(ui, widths[0], h, checked, partial, enabled, hint) {
-                hit.toggle_lock = true;
-            }
-            for (k, (w, c)) in widths.iter().skip(1).zip(cells.iter()).enumerate() {
-                let locked = cell_locks.get(k).copied().unwrap_or(false);
-                let r = cell_ui(ui, *w, h, c, false, locked, true);
-                if r.clicked() {
-                    hit.click = true;
-                }
-                if r.secondary_clicked() {
-                    hit.right_cell = Some(k);
-                }
-            }
-        })
-        .response;
-    grid_row(ui, resp.rect, widths);
-    hit
-}
-
-/// 表格列头：首列是锁定勾选框 + 文字，其余为普通表头。
-fn lock_header(
-    ui: &mut Ui,
-    widths: &[f32],
-    columns: &[&str],
-    checked: bool,
-    partial: bool,
-    enabled: bool,
-    hint: &str,
-) -> bool {
-    let h = row_height(ui);
-    let mut toggle = false;
-    let resp = ui
-        .horizontal(|ui| {
-            ui.spacing_mut().item_spacing.x = 6.0;
-            let w = widths[0];
-            ui.allocate_ui_with_layout(
-                egui::vec2(w, h),
-                egui::Layout::left_to_right(egui::Align::Center),
-                |ui| {
-                    ui.set_min_width(w);
-                    // 勾选框与数据行的勾选框同列居中，标签向右延伸。
-                    ui.add_space(((w - 18.0) * 0.5).max(0.0));
-                    if lock_toggle(ui, checked, partial, enabled, hint) {
-                        toggle = true;
-                    }
-                    ui.add_space(3.0);
-                    ui.label(RichText::new(columns[0]).strong());
-                },
-            );
-            for (w, c) in widths.iter().skip(1).zip(columns.iter().skip(1)) {
-                paint_cell(ui, *w, h, c, true);
-            }
-        })
-        .response;
-    grid_row(ui, resp.rect, widths);
-    toggle
-}
-
-/// 按表头文字计算最小列宽，再把剩余宽度按权重分配；避免「锁定」列文字超出表格。
-fn fill_widths_req(ui: &Ui, weights: &[f32], headers: &[&str], lock_first: bool) -> Vec<f32> {
-    let n = weights.len();
-    let spacing = 6.0 * n.saturating_sub(1) as f32;
-    let avail = (ui.available_width() - spacing).max(320.0);
-    let font = body_font(ui);
-    let mut mins: Vec<f32> = headers
-        .iter()
-        .enumerate()
-        .map(|(i, h)| {
-            let tw = ui
-                .painter()
-                .layout_no_wrap((*h).to_owned(), font.clone(), Color32::BLACK)
-                .size()
-                .x;
-            let mut m = tw + 14.0;
-            if i == 0 && lock_first {
-                // 勾选框与行内勾选框居中对齐，标签放在右侧；宽度需容纳两者。
-                m = m.max(34.0 + 2.0 * tw);
-            }
-            m.max(30.0)
-        })
-        .collect();
-    let minsum: f32 = mins.iter().sum();
-    if minsum > avail {
-        let s = avail / minsum;
-        for m in &mut mins {
-            *m *= s;
-        }
-    }
-    let extra = (avail - mins.iter().sum::<f32>()).max(0.0);
-    let total: f32 = weights.iter().sum();
-    weights
-        .iter()
-        .zip(mins)
-        .map(|(w, m)| m + extra * (w / total))
-        .collect()
-}
-
-/// 给一行表格画横线 + 列分隔竖线。
-fn grid_row(ui: &Ui, rect: egui::Rect, widths: &[f32]) {
-    let line = egui::Stroke::new(1.0, Color32::from_gray(224));
-    let vline = egui::Stroke::new(1.0, Color32::from_gray(232));
-    ui.painter().hline(rect.x_range(), rect.bottom() - 0.5, line);
-    let mut x = rect.left();
-    for w in widths {
-        x += w + 3.0;
-        ui.painter().vline(x, rect.y_range(), vline);
-        x += 3.0;
-    }
-}
-
 impl eframe::App for TrainerApp {
     fn clear_color(&self, _visuals: &egui::Visuals) -> [f32; 4] {
         [0.965, 0.966, 0.972, 1.0]

@@ -5,6 +5,7 @@ mod data;
 mod i18n;
 mod lang;
 mod mem;
+mod ui;
 
 use eframe::egui;
 use std::io::Write;
@@ -103,7 +104,7 @@ fn main() -> eframe::Result<()> {
     let title = i18n::title(lang);
     // 按物理像素 1280×720 创建窗口（egui 的尺寸单位是逻辑点，需除以系统缩放）。
     let scale = mem::system_dpi_scale();
-    let inner = [1440.0 / scale, 810.0 / scale];
+    let inner = [1560.0 / scale, 878.0 / scale];
     let mut options = eframe::NativeOptions::default();
     options.viewport = egui::ViewportBuilder::default()
         .with_inner_size(inner)

@@ -20,7 +20,7 @@ An offline, single-player memory trainer for *Like a Dragon: Ishin!*, built as a
 4. Click a table row to edit. With apply-on-edit enabled, **OK** writes immediately; with it disabled, use **Save changes (N)** on the tab.
 5. Trigger an in-game save after editing.
 
-The top bar switches language (简体 / 繁體 / English / 日本語), including the UI, item, character and skill names. The window is borderless; drag the title text at the top-left to move it.
+The top bar switches language (简体 / 繁體 / English / 日本語), including the UI, item, character and skill names. The borderless main window is fixed at 1560×878 physical pixels; drag the title text at the top-left to move it. The edit dialog is fixed at 1080×675 and scrolls when its content overflows.
 
 ### Pages
 
