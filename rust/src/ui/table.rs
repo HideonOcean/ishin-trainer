@@ -239,7 +239,8 @@ pub fn lock_header(
     enabled: bool,
     hint: &str,
 ) -> bool {
-    let h = row_height(ui);
+    // 表头允许两行，长列名（英文/UI ID）不会被裁掉。
+    let h = tall_row_height(ui);
     let mut toggle = false;
     let resp = ui
         .horizontal(|ui| {

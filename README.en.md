@@ -41,6 +41,7 @@ The top bar switches language (简体 / 繁體 / English / 日本語), including
 
 ### Items and equipment
 
+- Every item sub-page, the crew page and every equipment category has a search box: results update as you type, matches are pinned to the top, and the remaining rows keep their original order.
 - Warehouse search filters as you type and pins fuzzy matches to the top.
 - The item list is filtered by `CARRY_ITEM_COLLECTIBLE_NUM`, hiding dine-in/shop variants such as the duplicate chicken hotpot entries.
 - Crop / fish / material names show **(discovered) / (undiscovered)**. Undiscovered entries store only the low 16-bit index (e.g. `0x005A`); editing the quantity adds the `0x10000` base (`0x1005A`), which makes the in-game encyclopedia treat it as known.

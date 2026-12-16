@@ -307,7 +307,9 @@ pub struct TrainerApp {
 
     item_cats: Vec<ItemCat>,
     item_cat: usize,
-    warehouse_search: String,
+    item_search: String,
+    member_search: String,
+    weapon_page_search: String,
     /// 锁定值的被动回写节流：每 1000ms 检查一次，检测到游戏改写才写回。
     last_lock_check: Instant,
 
@@ -352,7 +354,9 @@ impl TrainerApp {
             shot_path: None,
             item_cats: Self::make_item_cats(),
             item_cat: 0,
-            warehouse_search: String::new(),
+            item_search: String::new(),
+            member_search: String::new(),
+            weapon_page_search: String::new(),
             last_lock_check: Instant::now(),
             members: (0..data::MEMBER_COUNT).map(|_| MemberSlot::new()).collect(),
             members_loaded: false,
@@ -399,7 +403,7 @@ impl TrainerApp {
                 }
             }
             if let Some(v) = a.strip_prefix("--itemsearch=") {
-                app.warehouse_search = v.to_owned();
+                app.item_search = v.to_owned();
                 app.item_cat = 1;
                 app.tab = Tab::Items;
             }
@@ -3409,14 +3413,10 @@ impl TrainerApp {
             if ui.add_enabled(n > 0, egui::Button::new(tf!(self, "ui.btn.save", n))).clicked() {
                 self.write_dirty_items();
             }
-            if kind == CatKind::Warehouse {
-                ui.separator();
-                ui.label(t!(self, "ui.item.search-item"));
-                ui.add(
-                    egui::TextEdit::singleline(&mut self.warehouse_search)
-                        .desired_width(220.0),
-                );
-            }
+        });
+        ui.horizontal(|ui| {
+            ui.label(t!(self, "ui.item.search-item"));
+            crate::ui::input::search(ui, &mut self.item_search, 300.0);
         });
         ui.separator();
 
@@ -3461,27 +3461,11 @@ impl TrainerApp {
             self.set_msg(t!(self, "ui.lock.lock-state-updated"), false);
         }
         let count = self.item_cats[cat].count;
-        // 仓库搜索：匹配行置顶，其余行保持原顺序（不隐藏数据）。
-        let order: Vec<usize> = if kind == CatKind::Warehouse
-            && !self.warehouse_search.trim().is_empty()
-        {
-            let q = self.warehouse_search.to_lowercase();
-            let mut hit = Vec::new();
-            let mut miss = Vec::new();
-            for i in 0..count {
-                let s = &self.item_cats[cat].slots[i];
-                let text = format!("0x{:04X}  {}", s.id, self.item_name(s.id)).to_lowercase();
-                if text.contains(&q) {
-                    hit.push(i);
-                } else {
-                    miss.push(i);
-                }
-            }
-            hit.extend(miss);
-            hit
-        } else {
-            (0..count).collect()
-        };
+        // 物品搜索：匹配行置顶，其余行保持原顺序（不隐藏数据）。
+        let order = search_order(count, &self.item_search, |i| {
+            let s = &self.item_cats[cat].slots[i];
+            format!("0x{:04X}  {}", s.id, self.item_name(s.id))
+        });
         let mut clicked: Option<usize> = None;
         let mut blocked: Option<usize> = None;
         let mut empty_hit = false;
@@ -3736,6 +3720,10 @@ impl TrainerApp {
                 self.fill_gauges();
             }
         });
+        ui.horizontal(|ui| {
+            ui.label(t!(self, "ui.msg.search-crew"));
+            crate::ui::input::search(ui, &mut self.member_search, 300.0);
+        });
         ui.separator();
 
         let headers = [
@@ -3776,11 +3764,21 @@ impl TrainerApp {
         let mut empty_hit = false;
         let mut row_toggles: Vec<usize> = Vec::new();
         let mut field_toggles: Vec<(usize, usize)> = Vec::new();
+        let order = search_order(data::MEMBER_COUNT, &self.member_search, |i| {
+            let m = &self.members[i];
+            format!(
+                "{} 0x{:03X} Lv{}",
+                self.member_name(m.char_id),
+                m.char_id,
+                m.level
+            )
+        });
         let row_h = tall_row_height(ui) + 2.0;
         egui::ScrollArea::vertical()
             .auto_shrink([false, false])
             .show_rows(ui, row_h, data::MEMBER_COUNT, |ui, range| {
-                for i in range {
+                for pos in range {
+                    let i = order[pos];
                     let m = self.members[i];
                     let nonempty = m.char_id != 0;
                     let full = m.lock_mask == 0x7F;
@@ -3946,6 +3944,10 @@ impl TrainerApp {
                 self.write_dirty_weapons();
             }
         });
+        ui.horizontal(|ui| {
+            ui.label(t!(self, "ui.weapon.search-weapon"));
+            crate::ui::input::search(ui, &mut self.weapon_page_search, 300.0);
+        });
         ui.separator();
 
         let cat = self.weapon_cat;
@@ -3994,11 +3996,22 @@ impl TrainerApp {
         let mut empty_hit = false;
         let mut row_toggles: Vec<usize> = Vec::new();
         let mut field_toggles: Vec<(usize, usize)> = Vec::new();
+        let order = search_order(data::WEAPON_SLOTS, &self.weapon_page_search, |i| {
+            let s = &self.weapon_cats[cat].slots[i];
+            let id16 = (s.raw[0] as u32) | ((s.raw[1] as u32) << 8);
+            format!(
+                "0x{:04X}  {}  {}",
+                id16,
+                self.weapon_name(id16),
+                self.seal_list(&s.raw)
+            )
+        });
         egui::ScrollArea::vertical()
             .auto_shrink([false, false])
             .show(ui, |ui| {
                 ui.spacing_mut().item_spacing.y = 0.0;
-                for i in 0..data::WEAPON_SLOTS {
+                for pos in 0..data::WEAPON_SLOTS {
+                    let i = order[pos];
                     let s = self.weapon_cats[cat].slots[i];
                     let mut id = String::new();
                     for k in 0..6 {
@@ -4188,6 +4201,25 @@ fn stat_drag(kind: StatKind, v: &mut f64) -> egui::DragValue<'_> {
         StatKind::U16 => egui::DragValue::new(v).speed(1.0).range(0.0..=65535.0),
         StatKind::U32 => egui::DragValue::new(v).speed(1.0).range(0.0..=4_294_967_295.0),
     }
+}
+
+/// 搜索排序：匹配行置顶，未匹配行保持原顺序（不隐藏任何数据）。
+fn search_order(count: usize, query: &str, mut text: impl FnMut(usize) -> String) -> Vec<usize> {
+    if query.trim().is_empty() {
+        return (0..count).collect();
+    }
+    let q = query.to_lowercase();
+    let mut hit = Vec::new();
+    let mut miss = Vec::new();
+    for i in 0..count {
+        if text(i).to_lowercase().contains(&q) {
+            hit.push(i);
+        } else {
+            miss.push(i);
+        }
+    }
+    hit.extend(miss);
+    hit
 }
 
 /// 物品 ID → item.bin KIND。未知 ID 返回 None。
@@ -4404,6 +4436,16 @@ mod tests {
         raw[12] = 4;
         raw[13] = 1; // second slot really equipped
         assert_eq!(raw_used_seal_slots(&raw), 2);
+    }
+
+    #[test]
+    fn search_order_pins_matches_and_keeps_the_rest() {
+        let names = ["alpha", "beta", "gamma", "BETA2", "delta"];
+        assert_eq!(search_order(5, "", |i| names[i].to_owned()), vec![0, 1, 2, 3, 4]);
+        assert_eq!(
+            search_order(5, "beta", |i| names[i].to_owned()),
+            vec![1, 3, 0, 2, 4]
+        );
     }
 
     #[test]
