@@ -2330,6 +2330,7 @@ impl TrainerApp {
         let center = ctx.viewport_rect().center();
         let pos = egui::pos2(center.x - dsize.x * 0.5, center.y - dsize.y * 0.5);
         let win_rect = egui::Rect::from_min_size(pos, dsize);
+        let popup_was_open = ctx.any_popup_open();
 
         egui::Window::new(&ed.title)
             .collapsible(false)
@@ -2849,13 +2850,20 @@ impl TrainerApp {
         // 窗口打开的同一帧不算「点击别处」，否则刚点开就会被关掉。
         let first_frame = ed.just_opened;
         ed.just_opened = false;
+        let pointer_pos = ctx.input(|i| i.pointer.interact_pos());
+        // ComboBox 的弹出层是 Foreground/Tooltip；点在弹出层上不能算「点击窗口外」，
+        // 否则下拉菜单伸出编辑窗口的部分会被判定为关闭窗口。
+        let over_popup = pointer_pos.map_or(false, |p| {
+            ctx.layer_id_at(p).map_or(false, |layer| {
+                matches!(layer.order, egui::Order::Foreground | egui::Order::Tooltip)
+            })
+        });
+        let popup_open = popup_was_open || ctx.any_popup_open();
         let clicked_outside = !first_frame
-            && ctx.input(|i| {
-                i.pointer.any_pressed()
-                    && i.pointer
-                        .interact_pos()
-                        .map_or(false, |p| !win_rect.expand(6.0).contains(p))
-            });
+            && ctx.input(|i| i.pointer.any_pressed())
+            && pointer_pos.map_or(false, |p| !win_rect.expand(6.0).contains(p))
+            && !popup_open
+            && !over_popup;
 
         if delete {
             self.clear_target(ed.target);
